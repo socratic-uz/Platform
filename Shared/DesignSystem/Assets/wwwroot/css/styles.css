@@ -54,6 +54,7 @@
 @import "components/file-picker.css" layer(components);
 @import "components/markdown.css" layer(components);
 @import "components/paginator.css" layer(components);
+@import "components/pass.css" layer(components);
 @import "components/picker-trigger.css" layer(components);
 @import "components/skeleton.css" layer(components);
 @import "components/smart-checkbox.css" layer(components);
@@ -66,6 +67,7 @@
 /* 4. Smart Widgets & Composite Tools (Domain Organisms) */
 @import "widgets/ads.css" layer(widgets);
 @import "widgets/ai-blob.css" layer(widgets);
+@import "widgets/booking.css" layer(widgets);
 @import "widgets/cart.css" layer(widgets);
 @import "widgets/chat.css" layer(widgets);
 @import "widgets/checkout.css" layer(widgets);
@@ -84,6 +86,7 @@
 @import "widgets/qr-customizer.css" layer(widgets);
 @import "widgets/seat-designer.css" layer(widgets);
 @import "widgets/settings.css" layer(widgets);
+@import "widgets/shift.css" layer(widgets);
 @import "widgets/terminal.css" layer(widgets);
 
 /* 5. Page-Specific Styles (Macro Screen Contexts) */

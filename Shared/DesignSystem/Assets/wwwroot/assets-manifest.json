@@ -42,6 +42,11 @@
       "hash": "sha256-f40043e7c2f4"
     },
     {
+      "url": "_content/Assets/css/components/pass.css",
+      "size": 1661,
+      "hash": "sha256-960ee4ac0a8f"
+    },
+    {
       "url": "_content/Assets/css/components/picker-trigger.css",
       "size": 4441,
       "hash": "sha256-a76409aa487e"
@@ -173,8 +178,8 @@
     },
     {
       "url": "_content/Assets/css/foundations/scaffold.css",
-      "size": 4151,
-      "hash": "sha256-57ba3ebe1e0a"
+      "size": 4106,
+      "hash": "sha256-39817a410546"
     },
     {
       "url": "_content/Assets/css/foundations/scrollbars.css",
@@ -308,8 +313,8 @@
     },
     {
       "url": "_content/Assets/css/styles.css",
-      "size": 5230,
-      "hash": "sha256-17303954100e"
+      "size": 5369,
+      "hash": "sha256-bcca24c3a22a"
     },
     {
       "url": "_content/Assets/css/tokens/border.css",
@@ -638,8 +643,13 @@
     },
     {
       "url": "_content/Assets/css/widgets/ai-blob.css",
-      "size": 2561,
-      "hash": "sha256-bb878ce2cb14"
+      "size": 2562,
+      "hash": "sha256-f58afbc86d07"
+    },
+    {
+      "url": "_content/Assets/css/widgets/booking.css",
+      "size": 657,
+      "hash": "sha256-ac07eec429f9"
     },
     {
       "url": "_content/Assets/css/widgets/cart.css",
@@ -653,8 +663,8 @@
     },
     {
       "url": "_content/Assets/css/widgets/checkout.css",
-      "size": 3064,
-      "hash": "sha256-a10965e6a9db"
+      "size": 3953,
+      "hash": "sha256-2e8b2db4a87b"
     },
     {
       "url": "_content/Assets/css/widgets/commerce-modes.css",
@@ -730,6 +740,11 @@
       "url": "_content/Assets/css/widgets/settings.css",
       "size": 760,
       "hash": "sha256-309a5dd3ecf0"
+    },
+    {
+      "url": "_content/Assets/css/widgets/shift.css",
+      "size": 1009,
+      "hash": "sha256-3723d2b362ab"
     },
     {
       "url": "_content/Assets/css/widgets/terminal.css",

@@ -2,6 +2,33 @@
    Layer: widgets — AI Orb / Socratic Blob Widget (Pure Attribute Classless)
    ========================================================================== */
 
+body>aside:has(~ main)>nav>a>svg[ai-blob] {
+    position: absolute;
+    inset: 0;
+    margin: auto;
+    z-index: 1;
+    width: 1px;
+    height: 1px;
+    overflow: visible;
+    pointer-events: none;
+    --blob-scale: 80;
+    transition: transform var(--md-sys-motion-duration-short4) var(--md-sys-motion-easing-spring-soft);
+}
+
+body>aside:has(~ main)>nav>a:has(> svg[ai-blob]) {
+    position: relative;
+}
+
+body>aside:has(~ main)>nav>a:hover>svg[ai-blob],
+body>aside:has(~ main)>nav>a[aria-current="page"]>svg[ai-blob],
+body>aside:has(~ main)>nav>a.active>svg[ai-blob] {
+    transform: scale(1.12);
+}
+
+body>aside:has(~ main)>nav:has(svg[ai-blob]) {
+    overflow: visible;
+}
+
 figure[ai-blob],
 [data-ai-blob] {
     position: relative;
@@ -36,31 +63,16 @@ svg[ai-blob] {
     display: block;
 }
 
-body>aside:has(~ main)>nav:has(svg[ai-blob]) {
-    overflow: visible;
+svg[ai-blob] [href="#baseBlob2"][level="0"] {
+    --s0: 0.8;
+    --t0: calc((1 - var(--s0)) * 50%);
+    --tr0: translate(var(--t0), var(--t0)) scale(var(--s0));
 }
 
-body>aside:has(~ main)>nav>a:has(> svg[ai-blob]) {
-    position: relative;
-}
-
-body>aside:has(~ main)>nav>a>svg[ai-blob] {
-    position: absolute;
-    inset: 0;
-    margin: auto;
-    z-index: 1;
-    width: 1px;
-    height: 1px;
-    overflow: visible;
-    pointer-events: none;
-    --blob-scale: 80;
-    transition: transform var(--md-sys-motion-duration-short4) var(--md-sys-motion-easing-spring-soft);
-}
-
-body>aside:has(~ main)>nav>a:hover>svg[ai-blob],
-body>aside:has(~ main)>nav>a[aria-current="page"]>svg[ai-blob],
-body>aside:has(~ main)>nav>a.active>svg[ai-blob] {
-    transform: scale(1.12);
+svg[ai-blob] [href="#baseBlob3"][level="0"] {
+    --s0: 0.6;
+    --t0: calc((1 - var(--s0)) * 50%);
+    --tr0: translate(var(--t0), var(--t0)) scale(var(--s0));
 }
 
 /* --- Blob SVG Layers --- */
@@ -96,16 +108,4 @@ svg[ai-blob] use[level="4"] {
     opacity: 0.05;
     filter: url("#blur4");
     transform: var(--tr4);
-}
-
-svg[ai-blob] [href="#baseBlob2"][level="0"] {
-    --s0: 0.8;
-    --t0: calc((1 - var(--s0)) * 50%);
-    --tr0: translate(var(--t0), var(--t0)) scale(var(--s0));
-}
-
-svg[ai-blob] [href="#baseBlob3"][level="0"] {
-    --s0: 0.6;
-    --t0: calc((1 - var(--s0)) * 50%);
-    --tr0: translate(var(--t0), var(--t0)) scale(var(--s0));
 }

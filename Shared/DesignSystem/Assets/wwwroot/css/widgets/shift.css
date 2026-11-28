@@ -1,0 +1,37 @@
+/* ==========================================================================
+   Layer: widgets — POS Cash Shift X/Z Report Dialog (Pure Attribute Classless)
+   ========================================================================== */
+
+md-dialog[shift] {
+    max-width: 440px;
+    width: 100%;
+}
+
+md-dialog[shift] fieldset {
+    display: grid;
+    gap: var(--md-sys-spacing-4);
+    border: none;
+    margin: 0;
+    padding: 0;
+}
+
+md-dialog[shift] fieldset > dl {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: baseline;
+    gap: var(--md-sys-spacing-2) var(--md-sys-spacing-3);
+    margin: 0;
+    padding: var(--md-sys-spacing-3);
+    background: var(--md-sys-color-surface-container-low);
+    border-radius: var(--md-sys-shape-corner-medium, 12px);
+}
+
+md-dialog[shift] fieldset > dl > dt {
+    color: var(--md-sys-color-on-surface-variant);
+}
+
+md-dialog[shift] fieldset > dl > dd {
+    margin: 0;
+    text-align: right;
+    color: var(--md-sys-color-on-surface);
+}

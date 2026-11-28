@@ -1,0 +1,53 @@
+/* ==========================================================================
+   Layer: components — Digital Entitlement Pass Card (Pure Attribute Classless)
+   ========================================================================== */
+
+section[pass] {
+    display: grid;
+    justify-items: center;
+    gap: var(--md-sys-spacing-3);
+    padding: var(--md-sys-spacing-4);
+    background: var(--md-sys-color-surface-container-low);
+    border: 1px solid var(--md-sys-color-outline-variant);
+    border-radius: var(--md-sys-shape-corner-large, 16px);
+}
+
+section[pass] > header {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    align-items: center;
+    gap: var(--md-sys-spacing-2);
+    width: 100%;
+}
+
+section[pass] > header > mark {
+    padding: var(--md-sys-spacing-1) var(--md-sys-spacing-2);
+    border-radius: var(--md-sys-shape-corner-full);
+    background: var(--md-sys-color-primary-container);
+    color: var(--md-sys-color-on-primary-container);
+    font-size: var(--md-sys-typescale-label-small-size, 0.75rem);
+    font-weight: 600;
+}
+
+section[pass] > header > span {
+    font-weight: 600;
+    color: var(--md-sys-color-on-surface);
+    min-width: 0;
+}
+
+section[pass] > footer {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: center;
+    gap: var(--md-sys-spacing-2);
+    width: 100%;
+    font-size: var(--md-sys-typescale-body-small-size, 0.75rem);
+    color: var(--md-sys-color-on-surface-variant);
+}
+
+section[pass] > footer > code {
+    justify-self: end;
+    font-family: var(--md-ref-typeface-mono, monospace);
+    font-weight: 600;
+    color: var(--md-sys-color-on-surface);
+}
