@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
   <!-- 
     Microsoft ResX Schema 
@@ -3130,6 +3130,87 @@
   </data>
   <data name="OrderItems_OpenKds" xml:space="preserve">
     <value>Oshxona ekrani (KDS)</value>
+  </data>
+  <data name="OrderItems_CancelOrder" xml:space="preserve">
+    <value>Buyurtmani bekor qilish</value>
+  </data>
+  <data name="OrderItems_RefundOrder" xml:space="preserve">
+    <value>Pulni qaytarish</value>
+  </data>
+  <data name="OrderItems_RefundReason" xml:space="preserve">
+    <value>Qaytarish sababi</value>
+  </data>
+  <data name="OrderItems_ConfirmRefund" xml:space="preserve">
+    <value>Qaytarishni tasdiqlash</value>
+  </data>
+  <data name="Terminal_TabSplit" xml:space="preserve">
+    <value>Bo'lib to'lash</value>
+  </data>
+  <data name="Terminal_SplitCashPart" xml:space="preserve">
+    <value>Naqd qismi</value>
+  </data>
+  <data name="Terminal_SplitCardPart" xml:space="preserve">
+    <value>Karta qismi</value>
+  </data>
+  <data name="Terminal_ConfirmSplitPayment" xml:space="preserve">
+    <value>Aralash to'lovni tasdiqlash</value>
+  </data>
+  <data name="Terminal_CashShift" xml:space="preserve">
+    <value>Kassa smenasi</value>
+  </data>
+  <data name="Terminal_OpenShift" xml:space="preserve">
+    <value>Smenani ochish</value>
+  </data>
+  <data name="Terminal_CloseShift" xml:space="preserve">
+    <value>Smenani yopish (Z-hisobot)</value>
+  </data>
+  <data name="Terminal_OpeningCash" xml:space="preserve">
+    <value>Boshlang'ich naqd pul</value>
+  </data>
+  <data name="Terminal_ActualClosingCash" xml:space="preserve">
+    <value>Haqiqiy naqd pul</value>
+  </data>
+  <data name="Terminal_ExpectedCash" xml:space="preserve">
+    <value>Kutilayotgan naqd pul</value>
+  </data>
+  <data name="Terminal_TotalSales" xml:space="preserve">
+    <value>Smena tushumi</value>
+  </data>
+  <data name="Terminal_CashDiscrepancy" xml:space="preserve">
+    <value>Farq</value>
+  </data>
+  <data name="Checkout_PromoCode" xml:space="preserve">
+    <value>Promokod</value>
+  </data>
+  <data name="Checkout_ApplyPromo" xml:space="preserve">
+    <value>Qo'llash</value>
+  </data>
+  <data name="Checkout_DiscountApplied" xml:space="preserve">
+    <value>Chegirma qo'llanildi</value>
+  </data>
+  <data name="Checkout_InvalidPromo" xml:space="preserve">
+    <value>Noto'g'ri promokod</value>
+  </data>
+  <data name="Kiosk_BookSlot" xml:space="preserve">
+    <value>Vaqtni tanlash</value>
+  </data>
+  <data name="Kiosk_SelectTimeSlot" xml:space="preserve">
+    <value>Vaqt slotini tanlang</value>
+  </data>
+  <data name="Kiosk_GuestName" xml:space="preserve">
+    <value>Mijoz ismi</value>
+  </data>
+  <data name="Kiosk_ConfirmBooking" xml:space="preserve">
+    <value>Bronni tasdiqlash</value>
+  </data>
+  <data name="OrderItems_DigitalPass" xml:space="preserve">
+    <value>Raqamli chipta / QR-ruxsatnoma</value>
+  </data>
+  <data name="OrderItems_PassCode" xml:space="preserve">
+    <value>Chipta kodi</value>
+  </data>
+  <data name="OrderItems_PassActive" xml:space="preserve">
+    <value>Faol</value>
   </data>
   <data name="OrderItems_AllOrders" xml:space="preserve">
     <value>Barcha buyurtmalar</value>

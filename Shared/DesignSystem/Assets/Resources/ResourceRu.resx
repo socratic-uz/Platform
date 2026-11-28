@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
   <!-- 
     Microsoft ResX Schema 
@@ -3130,6 +3130,87 @@
   </data>
   <data name="OrderItems_OpenKds" xml:space="preserve">
     <value>Кухонный экран (КДС)</value>
+  </data>
+  <data name="OrderItems_CancelOrder" xml:space="preserve">
+    <value>Отменить заказ</value>
+  </data>
+  <data name="OrderItems_RefundOrder" xml:space="preserve">
+    <value>Оформить возврат</value>
+  </data>
+  <data name="OrderItems_RefundReason" xml:space="preserve">
+    <value>Причина возврата</value>
+  </data>
+  <data name="OrderItems_ConfirmRefund" xml:space="preserve">
+    <value>Подтвердить возврат</value>
+  </data>
+  <data name="Terminal_TabSplit" xml:space="preserve">
+    <value>Разделить</value>
+  </data>
+  <data name="Terminal_SplitCashPart" xml:space="preserve">
+    <value>Часть наличными</value>
+  </data>
+  <data name="Terminal_SplitCardPart" xml:space="preserve">
+    <value>Часть картой</value>
+  </data>
+  <data name="Terminal_ConfirmSplitPayment" xml:space="preserve">
+    <value>Подтвердить смешанную оплату</value>
+  </data>
+  <data name="Terminal_CashShift" xml:space="preserve">
+    <value>Кассовая смена</value>
+  </data>
+  <data name="Terminal_OpenShift" xml:space="preserve">
+    <value>Открыть смену</value>
+  </data>
+  <data name="Terminal_CloseShift" xml:space="preserve">
+    <value>Закрыть смену (Z-отчёт)</value>
+  </data>
+  <data name="Terminal_OpeningCash" xml:space="preserve">
+    <value>Наличные на начало</value>
+  </data>
+  <data name="Terminal_ActualClosingCash" xml:space="preserve">
+    <value>Фактические наличные</value>
+  </data>
+  <data name="Terminal_ExpectedCash" xml:space="preserve">
+    <value>Ожидаемые наличные</value>
+  </data>
+  <data name="Terminal_TotalSales" xml:space="preserve">
+    <value>Выручка за смену</value>
+  </data>
+  <data name="Terminal_CashDiscrepancy" xml:space="preserve">
+    <value>Расхождение</value>
+  </data>
+  <data name="Checkout_PromoCode" xml:space="preserve">
+    <value>Промокод</value>
+  </data>
+  <data name="Checkout_ApplyPromo" xml:space="preserve">
+    <value>Применить</value>
+  </data>
+  <data name="Checkout_DiscountApplied" xml:space="preserve">
+    <value>Скидка применена</value>
+  </data>
+  <data name="Checkout_InvalidPromo" xml:space="preserve">
+    <value>Недействительный промокод</value>
+  </data>
+  <data name="Kiosk_BookSlot" xml:space="preserve">
+    <value>Выбор времени</value>
+  </data>
+  <data name="Kiosk_SelectTimeSlot" xml:space="preserve">
+    <value>Выберите слот</value>
+  </data>
+  <data name="Kiosk_GuestName" xml:space="preserve">
+    <value>Имя клиента</value>
+  </data>
+  <data name="Kiosk_ConfirmBooking" xml:space="preserve">
+    <value>Подтвердить запись</value>
+  </data>
+  <data name="OrderItems_DigitalPass" xml:space="preserve">
+    <value>Цифровой пропуск / QR-билет</value>
+  </data>
+  <data name="OrderItems_PassCode" xml:space="preserve">
+    <value>Код пропуска</value>
+  </data>
+  <data name="OrderItems_PassActive" xml:space="preserve">
+    <value>Активен</value>
   </data>
   <data name="OrderItems_AllOrders" xml:space="preserve">
     <value>Все заказы</value>

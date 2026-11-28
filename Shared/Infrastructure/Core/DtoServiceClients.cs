@@ -96,6 +96,22 @@ public class OrderServiceClient : IServiceClient<Order>
         return result;
     }
 
+    public async Task<Order> Cancel(CancelOrderCommand cmd)
+    {
+        var rawClient = _protoClient as Ordering.Application.Protos.OrderService.OrderServiceClient;
+        if (rawClient == null) throw new InvalidOperationException("Raw client is not of type OrderServiceClient.");
+        var result = await rawClient.CancelAsync(cmd);
+        return result;
+    }
+
+    public async Task<Order> Refund(RefundOrderCommand cmd)
+    {
+        var rawClient = _protoClient as Ordering.Application.Protos.OrderService.OrderServiceClient;
+        if (rawClient == null) throw new InvalidOperationException("Raw client is not of type OrderServiceClient.");
+        var result = await rawClient.RefundAsync(cmd);
+        return result;
+    }
+
     public async Task<Order> Create(Order dto)
     {
         var result = await _protoClient.Create(dto);

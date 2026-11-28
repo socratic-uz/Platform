@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
   <!-- 
     Microsoft ResX Schema 
@@ -3130,6 +3130,87 @@
   </data>
   <data name="OrderItems_OpenKds" xml:space="preserve">
     <value>Kitchen Display System (KDS)</value>
+  </data>
+  <data name="OrderItems_CancelOrder" xml:space="preserve">
+    <value>Cancel order</value>
+  </data>
+  <data name="OrderItems_RefundOrder" xml:space="preserve">
+    <value>Refund order</value>
+  </data>
+  <data name="OrderItems_RefundReason" xml:space="preserve">
+    <value>Refund reason</value>
+  </data>
+  <data name="OrderItems_ConfirmRefund" xml:space="preserve">
+    <value>Confirm refund</value>
+  </data>
+  <data name="Terminal_TabSplit" xml:space="preserve">
+    <value>Split</value>
+  </data>
+  <data name="Terminal_SplitCashPart" xml:space="preserve">
+    <value>Cash part</value>
+  </data>
+  <data name="Terminal_SplitCardPart" xml:space="preserve">
+    <value>Card part</value>
+  </data>
+  <data name="Terminal_ConfirmSplitPayment" xml:space="preserve">
+    <value>Confirm split payment</value>
+  </data>
+  <data name="Terminal_CashShift" xml:space="preserve">
+    <value>Cash shift</value>
+  </data>
+  <data name="Terminal_OpenShift" xml:space="preserve">
+    <value>Open shift</value>
+  </data>
+  <data name="Terminal_CloseShift" xml:space="preserve">
+    <value>Close shift (Z-report)</value>
+  </data>
+  <data name="Terminal_OpeningCash" xml:space="preserve">
+    <value>Opening cash</value>
+  </data>
+  <data name="Terminal_ActualClosingCash" xml:space="preserve">
+    <value>Actual closing cash</value>
+  </data>
+  <data name="Terminal_ExpectedCash" xml:space="preserve">
+    <value>Expected cash</value>
+  </data>
+  <data name="Terminal_TotalSales" xml:space="preserve">
+    <value>Total sales</value>
+  </data>
+  <data name="Terminal_CashDiscrepancy" xml:space="preserve">
+    <value>Discrepancy</value>
+  </data>
+  <data name="Checkout_PromoCode" xml:space="preserve">
+    <value>Promo code</value>
+  </data>
+  <data name="Checkout_ApplyPromo" xml:space="preserve">
+    <value>Apply</value>
+  </data>
+  <data name="Checkout_DiscountApplied" xml:space="preserve">
+    <value>Discount applied</value>
+  </data>
+  <data name="Checkout_InvalidPromo" xml:space="preserve">
+    <value>Invalid promo code</value>
+  </data>
+  <data name="Kiosk_BookSlot" xml:space="preserve">
+    <value>Book time slot</value>
+  </data>
+  <data name="Kiosk_SelectTimeSlot" xml:space="preserve">
+    <value>Select time slot</value>
+  </data>
+  <data name="Kiosk_GuestName" xml:space="preserve">
+    <value>Guest or client name</value>
+  </data>
+  <data name="Kiosk_ConfirmBooking" xml:space="preserve">
+    <value>Confirm booking</value>
+  </data>
+  <data name="OrderItems_DigitalPass" xml:space="preserve">
+    <value>Digital pass / QR ticket</value>
+  </data>
+  <data name="OrderItems_PassCode" xml:space="preserve">
+    <value>Pass code</value>
+  </data>
+  <data name="OrderItems_PassActive" xml:space="preserve">
+    <value>Active</value>
   </data>
   <data name="OrderItems_AllOrders" xml:space="preserve">
     <value>All Orders</value>

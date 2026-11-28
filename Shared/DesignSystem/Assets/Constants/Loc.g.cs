@@ -11,7 +11,7 @@ namespace Assets.Constants
 {
     /// <summary>
     /// Strongly-typed string keys for <see cref="Microsoft.Extensions.Localization.IStringLocalizer"/>.
-    /// Total unique keys: 1692.
+    /// Total unique keys: 1719.
     /// </summary>
     public static class Loc
     {
@@ -8733,7 +8733,7 @@ namespace Assets.Constants
         }
 
         /// <summary>
-        /// Domain group: Checkout (314 keys). Use with <c>@using static Assets.Constants.Loc.Checkout;</c>.
+        /// Domain group: Checkout (326 keys). Use with <c>@using static Assets.Constants.Loc.Checkout;</c>.
         /// </summary>
         public static class Checkout
         {
@@ -8768,6 +8768,14 @@ namespace Assets.Constants
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Amount:&quot;
             /// </summary>
             public const string AmountLabel = "Checkout_AmountLabel";
+
+            /// <summary>
+            /// Key: <c>Checkout_ApplyPromo</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Применить&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Qo'llash&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Apply&quot;
+            /// </summary>
+            public const string ApplyPromo = "Checkout_ApplyPromo";
 
             /// <summary>
             /// Key: <c>Payment_AuthGoogleSso</c><br/>
@@ -8890,6 +8898,14 @@ namespace Assets.Constants
             public const string Checkout_AmountLabel = "Checkout_AmountLabel";
 
             /// <summary>
+            /// Key: <c>Checkout_ApplyPromo</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Применить&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Qo'llash&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Apply&quot;
+            /// </summary>
+            public const string Checkout_ApplyPromo = "Checkout_ApplyPromo";
+
+            /// <summary>
             /// Key: <c>Checkout_CardLabel</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Карта:&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;Karta:&quot;<br/>
@@ -8986,6 +9002,14 @@ namespace Assets.Constants
             public const string Checkout_CurrencyUzs = "Checkout_CurrencyUzs";
 
             /// <summary>
+            /// Key: <c>Checkout_DiscountApplied</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Скидка применена&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Chegirma qo'llanildi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Discount applied&quot;
+            /// </summary>
+            public const string Checkout_DiscountApplied = "Checkout_DiscountApplied";
+
+            /// <summary>
             /// Key: <c>Checkout_GeneratingUzQr</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Загрузка QR...&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;QR yuklanmoqda...&quot;<br/>
@@ -9008,6 +9032,14 @@ namespace Assets.Constants
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Select Payment Method &amp;amp; Checkout&quot;
             /// </summary>
             public const string Checkout_HeaderTitle = "Checkout_HeaderTitle";
+
+            /// <summary>
+            /// Key: <c>Checkout_InvalidPromo</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Недействительный промокод&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Noto'g'ri promokod&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Invalid promo code&quot;
+            /// </summary>
+            public const string Checkout_InvalidPromo = "Checkout_InvalidPromo";
 
             /// <summary>
             /// Key: <c>Checkout_InvoiceLabel</c><br/>
@@ -9136,6 +9168,14 @@ namespace Assets.Constants
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Insert card chip into the reader or tap contactless card / smartphone to the pin-pad antenna&quot;
             /// </summary>
             public const string Checkout_PosWaitingPrompt = "Checkout_PosWaitingPrompt";
+
+            /// <summary>
+            /// Key: <c>Checkout_PromoCode</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Промокод&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Promokod&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Promo code&quot;
+            /// </summary>
+            public const string Checkout_PromoCode = "Checkout_PromoCode";
 
             /// <summary>
             /// Key: <c>Checkout_RrnLabel</c><br/>
@@ -9298,6 +9338,14 @@ namespace Assets.Constants
             public const string CheckoutAmountLabel = "Checkout_AmountLabel";
 
             /// <summary>
+            /// Key: <c>Checkout_ApplyPromo</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Применить&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Qo'llash&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Apply&quot;
+            /// </summary>
+            public const string CheckoutApplyPromo = "Checkout_ApplyPromo";
+
+            /// <summary>
             /// Key: <c>Checkout_CardLabel</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Карта:&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;Karta:&quot;<br/>
@@ -9410,6 +9458,14 @@ namespace Assets.Constants
             public const string CheckoutCurrencyUzs = "Checkout_CurrencyUzs";
 
             /// <summary>
+            /// Key: <c>Checkout_DiscountApplied</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Скидка применена&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Chegirma qo'llanildi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Discount applied&quot;
+            /// </summary>
+            public const string CheckoutDiscountApplied = "Checkout_DiscountApplied";
+
+            /// <summary>
             /// Key: <c>Checkout_GeneratingUzQr</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Загрузка QR...&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;QR yuklanmoqda...&quot;<br/>
@@ -9432,6 +9488,14 @@ namespace Assets.Constants
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Select Payment Method &amp;amp; Checkout&quot;
             /// </summary>
             public const string CheckoutHeaderTitle = "Checkout_HeaderTitle";
+
+            /// <summary>
+            /// Key: <c>Checkout_InvalidPromo</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Недействительный промокод&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Noto'g'ri promokod&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Invalid promo code&quot;
+            /// </summary>
+            public const string CheckoutInvalidPromo = "Checkout_InvalidPromo";
 
             /// <summary>
             /// Key: <c>Checkout_InvoiceLabel</c><br/>
@@ -9584,6 +9648,14 @@ namespace Assets.Constants
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Insert card chip into the reader or tap contactless card / smartphone to the pin-pad antenna&quot;
             /// </summary>
             public const string CheckoutPosWaitingPrompt = "Checkout_PosWaitingPrompt";
+
+            /// <summary>
+            /// Key: <c>Checkout_PromoCode</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Промокод&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Promokod&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Promo code&quot;
+            /// </summary>
+            public const string CheckoutPromoCode = "Checkout_PromoCode";
 
             /// <summary>
             /// Key: <c>Checkout_RrnLabel</c><br/>
@@ -9810,6 +9882,14 @@ namespace Assets.Constants
             public const string DemoData = "Payment_DemoData";
 
             /// <summary>
+            /// Key: <c>Checkout_DiscountApplied</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Скидка применена&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Chegirma qo'llanildi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Discount applied&quot;
+            /// </summary>
+            public const string DiscountApplied = "Checkout_DiscountApplied";
+
+            /// <summary>
             /// Key: <c>Payment_DueDate</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Дата списания&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;To'lov sanasi&quot;<br/>
@@ -9888,6 +9968,14 @@ namespace Assets.Constants
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Select Payment Method &amp;amp; Checkout&quot;
             /// </summary>
             public const string HeaderTitle = "Checkout_HeaderTitle";
+
+            /// <summary>
+            /// Key: <c>Checkout_InvalidPromo</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Недействительный промокод&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Noto'g'ri promokod&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Invalid promo code&quot;
+            /// </summary>
+            public const string InvalidPromo = "Checkout_InvalidPromo";
 
             /// <summary>
             /// Key: <c>Checkout_InvoiceLabel</c><br/>
@@ -10992,6 +11080,14 @@ namespace Assets.Constants
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Progress&quot;
             /// </summary>
             public const string ProgressText = "Payment_Progress";
+
+            /// <summary>
+            /// Key: <c>Checkout_PromoCode</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Промокод&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Promokod&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Promo code&quot;
+            /// </summary>
+            public const string PromoCode = "Checkout_PromoCode";
 
             /// <summary>
             /// Key: <c>Payment_Remaining</c><br/>
@@ -14507,7 +14603,7 @@ namespace Assets.Constants
         }
 
         /// <summary>
-        /// Domain group: Kiosk (230 keys). Use with <c>@using static Assets.Constants.Loc.Kiosk;</c>.
+        /// Domain group: Kiosk (242 keys). Use with <c>@using static Assets.Constants.Loc.Kiosk;</c>.
         /// </summary>
         public static class Kiosk
         {
@@ -14640,6 +14736,14 @@ namespace Assets.Constants
             public const string AuctionMinBid = "Kiosk_Auction_MinBid";
 
             /// <summary>
+            /// Key: <c>Kiosk_BookSlot</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Выбор времени&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Vaqtni tanlash&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Book time slot&quot;
+            /// </summary>
+            public const string BookSlot = "Kiosk_BookSlot";
+
+            /// <summary>
             /// Key: <c>Kiosk_Calculator_Parametric</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Интерактивный расчёт параметров&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;Parametrlarni interaktiv hisoblash&quot;<br/>
@@ -14662,6 +14766,14 @@ namespace Assets.Constants
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Category filters&quot;
             /// </summary>
             public const string CategoryFilters = "Kiosk_CategoryFilters";
+
+            /// <summary>
+            /// Key: <c>Kiosk_ConfirmBooking</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Подтвердить запись&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Bronni tasdiqlash&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Confirm booking&quot;
+            /// </summary>
+            public const string ConfirmBooking = "Kiosk_ConfirmBooking";
 
             /// <summary>
             /// Key: <c>Kiosk_DefaultMetaDesc</c><br/>
@@ -14768,6 +14880,14 @@ namespace Assets.Constants
             public const string GroupBuyCollected = "Kiosk_GroupBuy_Collected";
 
             /// <summary>
+            /// Key: <c>Kiosk_GuestName</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Имя клиента&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Mijoz ismi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Guest or client name&quot;
+            /// </summary>
+            public const string GuestName = "Kiosk_GuestName";
+
+            /// <summary>
             /// Key: <c>Kiosk_Hotel_Balcony</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Балкон&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;Balkon&quot;<br/>
@@ -14856,6 +14976,14 @@ namespace Assets.Constants
             public const string Kiosk_Auction_MinBid = "Kiosk_Auction_MinBid";
 
             /// <summary>
+            /// Key: <c>Kiosk_BookSlot</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Выбор времени&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Vaqtni tanlash&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Book time slot&quot;
+            /// </summary>
+            public const string Kiosk_BookSlot = "Kiosk_BookSlot";
+
+            /// <summary>
             /// Key: <c>Kiosk_Calculator_Parametric</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Интерактивный расчёт параметров&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;Parametrlarni interaktiv hisoblash&quot;<br/>
@@ -14870,6 +14998,14 @@ namespace Assets.Constants
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Category filters&quot;
             /// </summary>
             public const string Kiosk_CategoryFilters = "Kiosk_CategoryFilters";
+
+            /// <summary>
+            /// Key: <c>Kiosk_ConfirmBooking</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Подтвердить запись&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Bronni tasdiqlash&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Confirm booking&quot;
+            /// </summary>
+            public const string Kiosk_ConfirmBooking = "Kiosk_ConfirmBooking";
 
             /// <summary>
             /// Key: <c>Kiosk_DefaultMetaDesc</c><br/>
@@ -14950,6 +15086,14 @@ namespace Assets.Constants
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Collected&quot;
             /// </summary>
             public const string Kiosk_GroupBuy_Collected = "Kiosk_GroupBuy_Collected";
+
+            /// <summary>
+            /// Key: <c>Kiosk_GuestName</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Имя клиента&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Mijoz ismi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Guest or client name&quot;
+            /// </summary>
+            public const string Kiosk_GuestName = "Kiosk_GuestName";
 
             /// <summary>
             /// Key: <c>Kiosk_Hotel_Balcony</c><br/>
@@ -15158,6 +15302,14 @@ namespace Assets.Constants
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Reset filters&quot;
             /// </summary>
             public const string Kiosk_ResetFilters = "Kiosk_ResetFilters";
+
+            /// <summary>
+            /// Key: <c>Kiosk_SelectTimeSlot</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Выберите слот&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Vaqt slotini tanlang&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Select time slot&quot;
+            /// </summary>
+            public const string Kiosk_SelectTimeSlot = "Kiosk_SelectTimeSlot";
 
             /// <summary>
             /// Key: <c>Kiosk_SeoMetaDescFormat</c><br/>
@@ -15400,6 +15552,14 @@ namespace Assets.Constants
             public const string KioskAuctionMinBid = "Kiosk_Auction_MinBid";
 
             /// <summary>
+            /// Key: <c>Kiosk_BookSlot</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Выбор времени&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Vaqtni tanlash&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Book time slot&quot;
+            /// </summary>
+            public const string KioskBookSlot = "Kiosk_BookSlot";
+
+            /// <summary>
             /// Key: <c>Kiosk_Calculator_Parametric</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Интерактивный расчёт параметров&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;Parametrlarni interaktiv hisoblash&quot;<br/>
@@ -15414,6 +15574,14 @@ namespace Assets.Constants
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Category filters&quot;
             /// </summary>
             public const string KioskCategoryFilters = "Kiosk_CategoryFilters";
+
+            /// <summary>
+            /// Key: <c>Kiosk_ConfirmBooking</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Подтвердить запись&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Bronni tasdiqlash&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Confirm booking&quot;
+            /// </summary>
+            public const string KioskConfirmBooking = "Kiosk_ConfirmBooking";
 
             /// <summary>
             /// Key: <c>Kiosk_DefaultMetaDesc</c><br/>
@@ -15494,6 +15662,14 @@ namespace Assets.Constants
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Collected&quot;
             /// </summary>
             public const string KioskGroupBuyCollected = "Kiosk_GroupBuy_Collected";
+
+            /// <summary>
+            /// Key: <c>Kiosk_GuestName</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Имя клиента&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Mijoz ismi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Guest or client name&quot;
+            /// </summary>
+            public const string KioskGuestName = "Kiosk_GuestName";
 
             /// <summary>
             /// Key: <c>Kiosk_Hotel_Balcony</c><br/>
@@ -15702,6 +15878,14 @@ namespace Assets.Constants
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Reset filters&quot;
             /// </summary>
             public const string KioskResetFilters = "Kiosk_ResetFilters";
+
+            /// <summary>
+            /// Key: <c>Kiosk_SelectTimeSlot</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Выберите слот&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Vaqt slotini tanlang&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Select time slot&quot;
+            /// </summary>
+            public const string KioskSelectTimeSlot = "Kiosk_SelectTimeSlot";
 
             /// <summary>
             /// Key: <c>Kiosk_SeoMetaDescFormat</c><br/>
@@ -16094,6 +16278,14 @@ namespace Assets.Constants
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Reset&quot;
             /// </summary>
             public const string ResetText = "Kiosk_Reset";
+
+            /// <summary>
+            /// Key: <c>Kiosk_SelectTimeSlot</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Выберите слот&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Vaqt slotini tanlang&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Select time slot&quot;
+            /// </summary>
+            public const string SelectTimeSlot = "Kiosk_SelectTimeSlot";
 
             /// <summary>
             /// Key: <c>Kiosk_SeoMetaDescFormat</c><br/>
@@ -22247,7 +22439,7 @@ namespace Assets.Constants
         }
 
         /// <summary>
-        /// Domain group: Orders (223 keys). Use with <c>@using static Assets.Constants.Loc.Orders;</c>.
+        /// Domain group: Orders (244 keys). Use with <c>@using static Assets.Constants.Loc.Orders;</c>.
         /// </summary>
         public static class Orders
         {
@@ -22300,6 +22492,14 @@ namespace Assets.Constants
             public const string ByRequirements = "Order_ByRequirements";
 
             /// <summary>
+            /// Key: <c>OrderItems_CancelOrder</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Отменить заказ&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Buyurtmani bekor qilish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Cancel order&quot;
+            /// </summary>
+            public const string CancelOrder = "OrderItems_CancelOrder";
+
+            /// <summary>
             /// Key: <c>Order_ChangedAt</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Изменен в&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;O'zgartirilgan vaqti&quot;<br/>
@@ -22324,12 +22524,28 @@ namespace Assets.Constants
             public const string Composition = "OrderItems_Composition";
 
             /// <summary>
+            /// Key: <c>OrderItems_ConfirmRefund</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Подтвердить возврат&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Qaytarishni tasdiqlash&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Confirm refund&quot;
+            /// </summary>
+            public const string ConfirmRefund = "OrderItems_ConfirmRefund";
+
+            /// <summary>
             /// Key: <c>Orders_CreateOrder</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Создать заказ&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;Buyurtma yaratish&quot;<br/>
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Create order&quot;
             /// </summary>
             public const string CreateOrder = "Orders_CreateOrder";
+
+            /// <summary>
+            /// Key: <c>OrderItems_DigitalPass</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Цифровой пропуск / QR-билет&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Raqamli chipta / QR-ruxsatnoma&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Digital pass / QR ticket&quot;
+            /// </summary>
+            public const string DigitalPass = "OrderItems_DigitalPass";
 
             /// <summary>
             /// Key: <c>OrderItems_EmptyDesc</c><br/>
@@ -22860,12 +23076,36 @@ namespace Assets.Constants
             public const string OrderItems_BackToOrders = "OrderItems_BackToOrders";
 
             /// <summary>
+            /// Key: <c>OrderItems_CancelOrder</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Отменить заказ&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Buyurtmani bekor qilish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Cancel order&quot;
+            /// </summary>
+            public const string OrderItems_CancelOrder = "OrderItems_CancelOrder";
+
+            /// <summary>
             /// Key: <c>OrderItems_Composition</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Состав заказа&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;Buyurtma tarkibi&quot;<br/>
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Order Composition&quot;
             /// </summary>
             public const string OrderItems_Composition = "OrderItems_Composition";
+
+            /// <summary>
+            /// Key: <c>OrderItems_ConfirmRefund</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Подтвердить возврат&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Qaytarishni tasdiqlash&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Confirm refund&quot;
+            /// </summary>
+            public const string OrderItems_ConfirmRefund = "OrderItems_ConfirmRefund";
+
+            /// <summary>
+            /// Key: <c>OrderItems_DigitalPass</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Цифровой пропуск / QR-билет&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Raqamli chipta / QR-ruxsatnoma&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Digital pass / QR ticket&quot;
+            /// </summary>
+            public const string OrderItems_DigitalPass = "OrderItems_DigitalPass";
 
             /// <summary>
             /// Key: <c>OrderItems_EmptyDesc</c><br/>
@@ -22908,6 +23148,22 @@ namespace Assets.Constants
             public const string OrderItems_OpenKds = "OrderItems_OpenKds";
 
             /// <summary>
+            /// Key: <c>OrderItems_PassActive</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Активен&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Faol&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Active&quot;
+            /// </summary>
+            public const string OrderItems_PassActive = "OrderItems_PassActive";
+
+            /// <summary>
+            /// Key: <c>OrderItems_PassCode</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Код пропуска&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Chipta kodi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Pass code&quot;
+            /// </summary>
+            public const string OrderItems_PassCode = "OrderItems_PassCode";
+
+            /// <summary>
             /// Key: <c>OrderItems_Payment</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Способ оплаты&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;To'lov usuli&quot;<br/>
@@ -22930,6 +23186,22 @@ namespace Assets.Constants
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Quantity&quot;
             /// </summary>
             public const string OrderItems_Quantity = "OrderItems_Quantity";
+
+            /// <summary>
+            /// Key: <c>OrderItems_RefundOrder</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Оформить возврат&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Pulni qaytarish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Refund order&quot;
+            /// </summary>
+            public const string OrderItems_RefundOrder = "OrderItems_RefundOrder";
+
+            /// <summary>
+            /// Key: <c>OrderItems_RefundReason</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Причина возврата&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Qaytarish sababi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Refund reason&quot;
+            /// </summary>
+            public const string OrderItems_RefundReason = "OrderItems_RefundReason";
 
             /// <summary>
             /// Key: <c>OrderItems_Status</c><br/>
@@ -23020,6 +23292,14 @@ namespace Assets.Constants
             public const string OrderItemsBackToOrders = "OrderItems_BackToOrders";
 
             /// <summary>
+            /// Key: <c>OrderItems_CancelOrder</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Отменить заказ&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Buyurtmani bekor qilish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Cancel order&quot;
+            /// </summary>
+            public const string OrderItemsCancelOrder = "OrderItems_CancelOrder";
+
+            /// <summary>
             /// Key: <c>OrderItems_Composition</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Состав заказа&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;Buyurtma tarkibi&quot;<br/>
@@ -23028,12 +23308,28 @@ namespace Assets.Constants
             public const string OrderItemsComposition = "OrderItems_Composition";
 
             /// <summary>
+            /// Key: <c>OrderItems_ConfirmRefund</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Подтвердить возврат&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Qaytarishni tasdiqlash&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Confirm refund&quot;
+            /// </summary>
+            public const string OrderItemsConfirmRefund = "OrderItems_ConfirmRefund";
+
+            /// <summary>
             /// Key: <c>Order_ItemsCount</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Позиций в заказе&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;Buyurtmadagi tovarlar&quot;<br/>
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Items in order&quot;
             /// </summary>
             public const string OrderItemsCount = "Order_ItemsCount";
+
+            /// <summary>
+            /// Key: <c>OrderItems_DigitalPass</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Цифровой пропуск / QR-билет&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Raqamli chipta / QR-ruxsatnoma&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Digital pass / QR ticket&quot;
+            /// </summary>
+            public const string OrderItemsDigitalPass = "OrderItems_DigitalPass";
 
             /// <summary>
             /// Key: <c>OrderItems_EmptyDesc</c><br/>
@@ -23076,6 +23372,22 @@ namespace Assets.Constants
             public const string OrderItemsOpenKds = "OrderItems_OpenKds";
 
             /// <summary>
+            /// Key: <c>OrderItems_PassActive</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Активен&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Faol&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Active&quot;
+            /// </summary>
+            public const string OrderItemsPassActive = "OrderItems_PassActive";
+
+            /// <summary>
+            /// Key: <c>OrderItems_PassCode</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Код пропуска&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Chipta kodi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Pass code&quot;
+            /// </summary>
+            public const string OrderItemsPassCode = "OrderItems_PassCode";
+
+            /// <summary>
             /// Key: <c>OrderItems_Payment</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Способ оплаты&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;To'lov usuli&quot;<br/>
@@ -23098,6 +23410,22 @@ namespace Assets.Constants
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Quantity&quot;
             /// </summary>
             public const string OrderItemsQuantity = "OrderItems_Quantity";
+
+            /// <summary>
+            /// Key: <c>OrderItems_RefundOrder</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Оформить возврат&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Pulni qaytarish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Refund order&quot;
+            /// </summary>
+            public const string OrderItemsRefundOrder = "OrderItems_RefundOrder";
+
+            /// <summary>
+            /// Key: <c>OrderItems_RefundReason</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Причина возврата&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Qaytarish sababi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Refund reason&quot;
+            /// </summary>
+            public const string OrderItemsRefundReason = "OrderItems_RefundReason";
 
             /// <summary>
             /// Key: <c>OrderItems_Status</c><br/>
@@ -23836,6 +24164,22 @@ namespace Assets.Constants
             public const string PaidText = "OrderStatus_Paid";
 
             /// <summary>
+            /// Key: <c>OrderItems_PassActive</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Активен&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Faol&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Active&quot;
+            /// </summary>
+            public const string PassActive = "OrderItems_PassActive";
+
+            /// <summary>
+            /// Key: <c>OrderItems_PassCode</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Код пропуска&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Chipta kodi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Pass code&quot;
+            /// </summary>
+            public const string PassCode = "OrderItems_PassCode";
+
+            /// <summary>
             /// Key: <c>OrderItems_Payment</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Способ оплаты&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;To'lov usuli&quot;<br/>
@@ -23898,6 +24242,22 @@ namespace Assets.Constants
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Ready for Pickup&quot;
             /// </summary>
             public const string ReadyTitle = "Kds_ReadyTitle";
+
+            /// <summary>
+            /// Key: <c>OrderItems_RefundOrder</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Оформить возврат&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Pulni qaytarish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Refund order&quot;
+            /// </summary>
+            public const string RefundOrder = "OrderItems_RefundOrder";
+
+            /// <summary>
+            /// Key: <c>OrderItems_RefundReason</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Причина возврата&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Qaytarish sababi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Refund reason&quot;
+            /// </summary>
+            public const string RefundReason = "OrderItems_RefundReason";
 
             /// <summary>
             /// Key: <c>OrderStatus_Shipping</c><br/>
@@ -30060,7 +30420,7 @@ namespace Assets.Constants
         }
 
         /// <summary>
-        /// Domain group: Terminal (81 keys). Use with <c>@using static Assets.Constants.Loc.Terminal;</c>.
+        /// Domain group: Terminal (117 keys). Use with <c>@using static Assets.Constants.Loc.Terminal;</c>.
         /// </summary>
         public static class Terminal
         {
@@ -30071,6 +30431,14 @@ namespace Assets.Constants
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Activate Bank Terminal&quot;
             /// </summary>
             public const string ActivatePinPad = "Terminal_ActivatePinPad";
+
+            /// <summary>
+            /// Key: <c>Terminal_ActualClosingCash</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Фактические наличные&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Haqiqiy naqd pul&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Actual closing cash&quot;
+            /// </summary>
+            public const string ActualClosingCash = "Terminal_ActualClosingCash";
 
             /// <summary>
             /// Key: <c>Terminal_AddToCartPrefix</c><br/>
@@ -30105,12 +30473,36 @@ namespace Assets.Constants
             public const string CardNumberPan = "Terminal_CardNumberPan";
 
             /// <summary>
+            /// Key: <c>Terminal_CashDiscrepancy</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Расхождение&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Farq&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Discrepancy&quot;
+            /// </summary>
+            public const string CashDiscrepancy = "Terminal_CashDiscrepancy";
+
+            /// <summary>
+            /// Key: <c>Terminal_CashShift</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Кассовая смена&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Kassa smenasi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Cash shift&quot;
+            /// </summary>
+            public const string CashShift = "Terminal_CashShift";
+
+            /// <summary>
             /// Key: <c>Terminal_ChangeToCustomer</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Сдача покупателю:&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;Xaridorga qaytim:&quot;<br/>
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Change to customer:&quot;
             /// </summary>
             public const string ChangeToCustomer = "Terminal_ChangeToCustomer";
+
+            /// <summary>
+            /// Key: <c>Terminal_CloseShift</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Закрыть смену (Z-отчёт)&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Smenani yopish (Z-hisobot)&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Close shift (Z-report)&quot;
+            /// </summary>
+            public const string CloseShift = "Terminal_CloseShift";
 
             /// <summary>
             /// Key: <c>Terminal_ConfirmAndCharge</c><br/>
@@ -30127,6 +30519,14 @@ namespace Assets.Constants
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Confirm Cash Payment&quot;
             /// </summary>
             public const string ConfirmCashPayment = "Terminal_ConfirmCashPayment";
+
+            /// <summary>
+            /// Key: <c>Terminal_ConfirmSplitPayment</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Подтвердить смешанную оплату&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Aralash to'lovni tasdiqlash&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Confirm split payment&quot;
+            /// </summary>
+            public const string ConfirmSplitPayment = "Terminal_ConfirmSplitPayment";
 
             /// <summary>
             /// Key: <c>Terminal_ConfirmUzQr</c><br/>
@@ -30161,6 +30561,14 @@ namespace Assets.Constants
             public const string Exact = "Terminal_Exact";
 
             /// <summary>
+            /// Key: <c>Terminal_ExpectedCash</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Ожидаемые наличные&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Kutilayotgan naqd pul&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Expected cash&quot;
+            /// </summary>
+            public const string ExpectedCash = "Terminal_ExpectedCash";
+
+            /// <summary>
             /// Key: <c>Terminal_ExpiryDate</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Срок действия (ММ/ГГ):&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;Amal qilish muddati (OO/YY):&quot;<br/>
@@ -30191,6 +30599,22 @@ namespace Assets.Constants
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Nothing found&quot;
             /// </summary>
             public const string NothingFound = "Terminal_NothingFound";
+
+            /// <summary>
+            /// Key: <c>Terminal_OpeningCash</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Наличные на начало&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Boshlang'ich naqd pul&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Opening cash&quot;
+            /// </summary>
+            public const string OpeningCash = "Terminal_OpeningCash";
+
+            /// <summary>
+            /// Key: <c>Terminal_OpenShift</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Открыть смену&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Smenani ochish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Open shift&quot;
+            /// </summary>
+            public const string OpenShift = "Terminal_OpenShift";
 
             /// <summary>
             /// Key: <c>Terminal_OrderPayment</c><br/>
@@ -30273,6 +30697,22 @@ namespace Assets.Constants
             public const string SmsOtpCode = "Terminal_SmsOtpCode";
 
             /// <summary>
+            /// Key: <c>Terminal_SplitCardPart</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Часть картой&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Karta qismi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Card part&quot;
+            /// </summary>
+            public const string SplitCardPart = "Terminal_SplitCardPart";
+
+            /// <summary>
+            /// Key: <c>Terminal_SplitCashPart</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Часть наличными&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Naqd qismi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Cash part&quot;
+            /// </summary>
+            public const string SplitCashPart = "Terminal_SplitCashPart";
+
+            /// <summary>
             /// Key: <c>Terminal_SumToCharge</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Сумма к списанию:&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yechib olinadigan summa:&quot;<br/>
@@ -30281,12 +30721,28 @@ namespace Assets.Constants
             public const string SumToCharge = "Terminal_SumToCharge";
 
             /// <summary>
+            /// Key: <c>Terminal_TabSplit</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Разделить&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Bo'lib to'lash&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Split&quot;
+            /// </summary>
+            public const string TabSplit = "Terminal_TabSplit";
+
+            /// <summary>
             /// Key: <c>Terminal_ActivatePinPad</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Отправить сумму на пин-пад&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;Summani pin-padga yuborish&quot;<br/>
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Activate Bank Terminal&quot;
             /// </summary>
             public const string Terminal_ActivatePinPad = "Terminal_ActivatePinPad";
+
+            /// <summary>
+            /// Key: <c>Terminal_ActualClosingCash</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Фактические наличные&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Haqiqiy naqd pul&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Actual closing cash&quot;
+            /// </summary>
+            public const string Terminal_ActualClosingCash = "Terminal_ActualClosingCash";
 
             /// <summary>
             /// Key: <c>Terminal_AddToCartPrefix</c><br/>
@@ -30321,12 +30777,36 @@ namespace Assets.Constants
             public const string Terminal_CardNumberPan = "Terminal_CardNumberPan";
 
             /// <summary>
+            /// Key: <c>Terminal_CashDiscrepancy</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Расхождение&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Farq&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Discrepancy&quot;
+            /// </summary>
+            public const string Terminal_CashDiscrepancy = "Terminal_CashDiscrepancy";
+
+            /// <summary>
+            /// Key: <c>Terminal_CashShift</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Кассовая смена&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Kassa smenasi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Cash shift&quot;
+            /// </summary>
+            public const string Terminal_CashShift = "Terminal_CashShift";
+
+            /// <summary>
             /// Key: <c>Terminal_ChangeToCustomer</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Сдача покупателю:&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;Xaridorga qaytim:&quot;<br/>
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Change to customer:&quot;
             /// </summary>
             public const string Terminal_ChangeToCustomer = "Terminal_ChangeToCustomer";
+
+            /// <summary>
+            /// Key: <c>Terminal_CloseShift</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Закрыть смену (Z-отчёт)&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Smenani yopish (Z-hisobot)&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Close shift (Z-report)&quot;
+            /// </summary>
+            public const string Terminal_CloseShift = "Terminal_CloseShift";
 
             /// <summary>
             /// Key: <c>Terminal_ConfirmAndCharge</c><br/>
@@ -30343,6 +30823,14 @@ namespace Assets.Constants
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Confirm Cash Payment&quot;
             /// </summary>
             public const string Terminal_ConfirmCashPayment = "Terminal_ConfirmCashPayment";
+
+            /// <summary>
+            /// Key: <c>Terminal_ConfirmSplitPayment</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Подтвердить смешанную оплату&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Aralash to'lovni tasdiqlash&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Confirm split payment&quot;
+            /// </summary>
+            public const string Terminal_ConfirmSplitPayment = "Terminal_ConfirmSplitPayment";
 
             /// <summary>
             /// Key: <c>Terminal_ConfirmUzQr</c><br/>
@@ -30377,6 +30865,14 @@ namespace Assets.Constants
             public const string Terminal_Exact = "Terminal_Exact";
 
             /// <summary>
+            /// Key: <c>Terminal_ExpectedCash</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Ожидаемые наличные&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Kutilayotgan naqd pul&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Expected cash&quot;
+            /// </summary>
+            public const string Terminal_ExpectedCash = "Terminal_ExpectedCash";
+
+            /// <summary>
             /// Key: <c>Terminal_ExpiryDate</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Срок действия (ММ/ГГ):&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;Amal qilish muddati (OO/YY):&quot;<br/>
@@ -30407,6 +30903,22 @@ namespace Assets.Constants
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Nothing found&quot;
             /// </summary>
             public const string Terminal_NothingFound = "Terminal_NothingFound";
+
+            /// <summary>
+            /// Key: <c>Terminal_OpeningCash</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Наличные на начало&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Boshlang'ich naqd pul&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Opening cash&quot;
+            /// </summary>
+            public const string Terminal_OpeningCash = "Terminal_OpeningCash";
+
+            /// <summary>
+            /// Key: <c>Terminal_OpenShift</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Открыть смену&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Smenani ochish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Open shift&quot;
+            /// </summary>
+            public const string Terminal_OpenShift = "Terminal_OpenShift";
 
             /// <summary>
             /// Key: <c>Terminal_OrderPayment</c><br/>
@@ -30489,6 +31001,22 @@ namespace Assets.Constants
             public const string Terminal_SmsOtpCode = "Terminal_SmsOtpCode";
 
             /// <summary>
+            /// Key: <c>Terminal_SplitCardPart</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Часть картой&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Karta qismi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Card part&quot;
+            /// </summary>
+            public const string Terminal_SplitCardPart = "Terminal_SplitCardPart";
+
+            /// <summary>
+            /// Key: <c>Terminal_SplitCashPart</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Часть наличными&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Naqd qismi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Cash part&quot;
+            /// </summary>
+            public const string Terminal_SplitCashPart = "Terminal_SplitCashPart";
+
+            /// <summary>
             /// Key: <c>Terminal_SumToCharge</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Сумма к списанию:&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yechib olinadigan summa:&quot;<br/>
@@ -30497,12 +31025,36 @@ namespace Assets.Constants
             public const string Terminal_SumToCharge = "Terminal_SumToCharge";
 
             /// <summary>
+            /// Key: <c>Terminal_TabSplit</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Разделить&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Bo'lib to'lash&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Split&quot;
+            /// </summary>
+            public const string Terminal_TabSplit = "Terminal_TabSplit";
+
+            /// <summary>
+            /// Key: <c>Terminal_TotalSales</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Выручка за смену&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Smena tushumi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Total sales&quot;
+            /// </summary>
+            public const string Terminal_TotalSales = "Terminal_TotalSales";
+
+            /// <summary>
             /// Key: <c>Terminal_ActivatePinPad</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Отправить сумму на пин-пад&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;Summani pin-padga yuborish&quot;<br/>
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Activate Bank Terminal&quot;
             /// </summary>
             public const string TerminalActivatePinPad = "Terminal_ActivatePinPad";
+
+            /// <summary>
+            /// Key: <c>Terminal_ActualClosingCash</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Фактические наличные&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Haqiqiy naqd pul&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Actual closing cash&quot;
+            /// </summary>
+            public const string TerminalActualClosingCash = "Terminal_ActualClosingCash";
 
             /// <summary>
             /// Key: <c>Terminal_AddToCartPrefix</c><br/>
@@ -30537,12 +31089,36 @@ namespace Assets.Constants
             public const string TerminalCardNumberPan = "Terminal_CardNumberPan";
 
             /// <summary>
+            /// Key: <c>Terminal_CashDiscrepancy</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Расхождение&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Farq&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Discrepancy&quot;
+            /// </summary>
+            public const string TerminalCashDiscrepancy = "Terminal_CashDiscrepancy";
+
+            /// <summary>
+            /// Key: <c>Terminal_CashShift</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Кассовая смена&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Kassa smenasi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Cash shift&quot;
+            /// </summary>
+            public const string TerminalCashShift = "Terminal_CashShift";
+
+            /// <summary>
             /// Key: <c>Terminal_ChangeToCustomer</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Сдача покупателю:&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;Xaridorga qaytim:&quot;<br/>
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Change to customer:&quot;
             /// </summary>
             public const string TerminalChangeToCustomer = "Terminal_ChangeToCustomer";
+
+            /// <summary>
+            /// Key: <c>Terminal_CloseShift</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Закрыть смену (Z-отчёт)&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Smenani yopish (Z-hisobot)&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Close shift (Z-report)&quot;
+            /// </summary>
+            public const string TerminalCloseShift = "Terminal_CloseShift";
 
             /// <summary>
             /// Key: <c>Terminal_ConfirmAndCharge</c><br/>
@@ -30559,6 +31135,14 @@ namespace Assets.Constants
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Confirm Cash Payment&quot;
             /// </summary>
             public const string TerminalConfirmCashPayment = "Terminal_ConfirmCashPayment";
+
+            /// <summary>
+            /// Key: <c>Terminal_ConfirmSplitPayment</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Подтвердить смешанную оплату&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Aralash to'lovni tasdiqlash&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Confirm split payment&quot;
+            /// </summary>
+            public const string TerminalConfirmSplitPayment = "Terminal_ConfirmSplitPayment";
 
             /// <summary>
             /// Key: <c>Terminal_ConfirmUzQr</c><br/>
@@ -30593,6 +31177,14 @@ namespace Assets.Constants
             public const string TerminalExact = "Terminal_Exact";
 
             /// <summary>
+            /// Key: <c>Terminal_ExpectedCash</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Ожидаемые наличные&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Kutilayotgan naqd pul&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Expected cash&quot;
+            /// </summary>
+            public const string TerminalExpectedCash = "Terminal_ExpectedCash";
+
+            /// <summary>
             /// Key: <c>Terminal_ExpiryDate</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Срок действия (ММ/ГГ):&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;Amal qilish muddati (OO/YY):&quot;<br/>
@@ -30623,6 +31215,22 @@ namespace Assets.Constants
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Nothing found&quot;
             /// </summary>
             public const string TerminalNothingFound = "Terminal_NothingFound";
+
+            /// <summary>
+            /// Key: <c>Terminal_OpeningCash</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Наличные на начало&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Boshlang'ich naqd pul&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Opening cash&quot;
+            /// </summary>
+            public const string TerminalOpeningCash = "Terminal_OpeningCash";
+
+            /// <summary>
+            /// Key: <c>Terminal_OpenShift</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Открыть смену&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Smenani ochish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Open shift&quot;
+            /// </summary>
+            public const string TerminalOpenShift = "Terminal_OpenShift";
 
             /// <summary>
             /// Key: <c>Terminal_OrderPayment</c><br/>
@@ -30705,12 +31313,52 @@ namespace Assets.Constants
             public const string TerminalSmsOtpCode = "Terminal_SmsOtpCode";
 
             /// <summary>
+            /// Key: <c>Terminal_SplitCardPart</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Часть картой&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Karta qismi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Card part&quot;
+            /// </summary>
+            public const string TerminalSplitCardPart = "Terminal_SplitCardPart";
+
+            /// <summary>
+            /// Key: <c>Terminal_SplitCashPart</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Часть наличными&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Naqd qismi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Cash part&quot;
+            /// </summary>
+            public const string TerminalSplitCashPart = "Terminal_SplitCashPart";
+
+            /// <summary>
             /// Key: <c>Terminal_SumToCharge</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Сумма к списанию:&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yechib olinadigan summa:&quot;<br/>
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Sum to charge:&quot;
             /// </summary>
             public const string TerminalSumToCharge = "Terminal_SumToCharge";
+
+            /// <summary>
+            /// Key: <c>Terminal_TabSplit</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Разделить&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Bo'lib to'lash&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Split&quot;
+            /// </summary>
+            public const string TerminalTabSplit = "Terminal_TabSplit";
+
+            /// <summary>
+            /// Key: <c>Terminal_TotalSales</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Выручка за смену&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Smena tushumi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Total sales&quot;
+            /// </summary>
+            public const string TerminalTotalSales = "Terminal_TotalSales";
+
+            /// <summary>
+            /// Key: <c>Terminal_TotalSales</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Выручка за смену&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Smena tushumi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Total sales&quot;
+            /// </summary>
+            public const string TotalSales = "Terminal_TotalSales";
 
         }
 
@@ -36748,6 +37396,14 @@ namespace Assets.Constants
         public const string Checkout_AmountLabel = "Checkout_AmountLabel";
 
         /// <summary>
+        /// Key: <c>Checkout_ApplyPromo</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Применить&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Qo'llash&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Apply&quot;
+        /// </summary>
+        public const string Checkout_ApplyPromo = "Checkout_ApplyPromo";
+
+        /// <summary>
         /// Key: <c>Checkout_CardLabel</c><br/>
         /// &#x1F1F7;&#x1F1FA; RU: &quot;Карта:&quot;<br/>
         /// &#x1F1FA;&#x1F1FF; UZ: &quot;Karta:&quot;<br/>
@@ -36844,6 +37500,14 @@ namespace Assets.Constants
         public const string Checkout_CurrencyUzs = "Checkout_CurrencyUzs";
 
         /// <summary>
+        /// Key: <c>Checkout_DiscountApplied</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Скидка применена&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Chegirma qo'llanildi&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Discount applied&quot;
+        /// </summary>
+        public const string Checkout_DiscountApplied = "Checkout_DiscountApplied";
+
+        /// <summary>
         /// Key: <c>Checkout_GeneratingUzQr</c><br/>
         /// &#x1F1F7;&#x1F1FA; RU: &quot;Загрузка QR...&quot;<br/>
         /// &#x1F1FA;&#x1F1FF; UZ: &quot;QR yuklanmoqda...&quot;<br/>
@@ -36866,6 +37530,14 @@ namespace Assets.Constants
         /// &#x1F1EC;&#x1F1E7; EN: &quot;Select Payment Method &amp;amp; Checkout&quot;
         /// </summary>
         public const string Checkout_HeaderTitle = "Checkout_HeaderTitle";
+
+        /// <summary>
+        /// Key: <c>Checkout_InvalidPromo</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Недействительный промокод&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Noto'g'ri promokod&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Invalid promo code&quot;
+        /// </summary>
+        public const string Checkout_InvalidPromo = "Checkout_InvalidPromo";
 
         /// <summary>
         /// Key: <c>Checkout_InvoiceLabel</c><br/>
@@ -36994,6 +37666,14 @@ namespace Assets.Constants
         /// &#x1F1EC;&#x1F1E7; EN: &quot;Insert card chip into the reader or tap contactless card / smartphone to the pin-pad antenna&quot;
         /// </summary>
         public const string Checkout_PosWaitingPrompt = "Checkout_PosWaitingPrompt";
+
+        /// <summary>
+        /// Key: <c>Checkout_PromoCode</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Промокод&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Promokod&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Promo code&quot;
+        /// </summary>
+        public const string Checkout_PromoCode = "Checkout_PromoCode";
 
         /// <summary>
         /// Key: <c>Checkout_RrnLabel</c><br/>
@@ -37156,6 +37836,14 @@ namespace Assets.Constants
         public const string CheckoutAmountLabel = "Checkout_AmountLabel";
 
         /// <summary>
+        /// Key: <c>Checkout_ApplyPromo</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Применить&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Qo'llash&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Apply&quot;
+        /// </summary>
+        public const string CheckoutApplyPromo = "Checkout_ApplyPromo";
+
+        /// <summary>
         /// Key: <c>Checkout_CardLabel</c><br/>
         /// &#x1F1F7;&#x1F1FA; RU: &quot;Карта:&quot;<br/>
         /// &#x1F1FA;&#x1F1FF; UZ: &quot;Karta:&quot;<br/>
@@ -37252,6 +37940,14 @@ namespace Assets.Constants
         public const string CheckoutCurrencyUzs = "Checkout_CurrencyUzs";
 
         /// <summary>
+        /// Key: <c>Checkout_DiscountApplied</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Скидка применена&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Chegirma qo'llanildi&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Discount applied&quot;
+        /// </summary>
+        public const string CheckoutDiscountApplied = "Checkout_DiscountApplied";
+
+        /// <summary>
         /// Key: <c>Checkout_GeneratingUzQr</c><br/>
         /// &#x1F1F7;&#x1F1FA; RU: &quot;Загрузка QR...&quot;<br/>
         /// &#x1F1FA;&#x1F1FF; UZ: &quot;QR yuklanmoqda...&quot;<br/>
@@ -37274,6 +37970,14 @@ namespace Assets.Constants
         /// &#x1F1EC;&#x1F1E7; EN: &quot;Select Payment Method &amp;amp; Checkout&quot;
         /// </summary>
         public const string CheckoutHeaderTitle = "Checkout_HeaderTitle";
+
+        /// <summary>
+        /// Key: <c>Checkout_InvalidPromo</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Недействительный промокод&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Noto'g'ri promokod&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Invalid promo code&quot;
+        /// </summary>
+        public const string CheckoutInvalidPromo = "Checkout_InvalidPromo";
 
         /// <summary>
         /// Key: <c>Checkout_InvoiceLabel</c><br/>
@@ -37402,6 +38106,14 @@ namespace Assets.Constants
         /// &#x1F1EC;&#x1F1E7; EN: &quot;Insert card chip into the reader or tap contactless card / smartphone to the pin-pad antenna&quot;
         /// </summary>
         public const string CheckoutPosWaitingPrompt = "Checkout_PosWaitingPrompt";
+
+        /// <summary>
+        /// Key: <c>Checkout_PromoCode</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Промокод&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Promokod&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Promo code&quot;
+        /// </summary>
+        public const string CheckoutPromoCode = "Checkout_PromoCode";
 
         /// <summary>
         /// Key: <c>Checkout_RrnLabel</c><br/>
@@ -42425,6 +43137,14 @@ namespace Assets.Constants
         public const string Kiosk_Auction_MinBid = "Kiosk_Auction_MinBid";
 
         /// <summary>
+        /// Key: <c>Kiosk_BookSlot</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Выбор времени&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Vaqtni tanlash&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Book time slot&quot;
+        /// </summary>
+        public const string Kiosk_BookSlot = "Kiosk_BookSlot";
+
+        /// <summary>
         /// Key: <c>Kiosk_Calculator_Parametric</c><br/>
         /// &#x1F1F7;&#x1F1FA; RU: &quot;Интерактивный расчёт параметров&quot;<br/>
         /// &#x1F1FA;&#x1F1FF; UZ: &quot;Parametrlarni interaktiv hisoblash&quot;<br/>
@@ -42439,6 +43159,14 @@ namespace Assets.Constants
         /// &#x1F1EC;&#x1F1E7; EN: &quot;Category filters&quot;
         /// </summary>
         public const string Kiosk_CategoryFilters = "Kiosk_CategoryFilters";
+
+        /// <summary>
+        /// Key: <c>Kiosk_ConfirmBooking</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Подтвердить запись&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Bronni tasdiqlash&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Confirm booking&quot;
+        /// </summary>
+        public const string Kiosk_ConfirmBooking = "Kiosk_ConfirmBooking";
 
         /// <summary>
         /// Key: <c>Kiosk_DefaultMetaDesc</c><br/>
@@ -42519,6 +43247,14 @@ namespace Assets.Constants
         /// &#x1F1EC;&#x1F1E7; EN: &quot;Collected&quot;
         /// </summary>
         public const string Kiosk_GroupBuy_Collected = "Kiosk_GroupBuy_Collected";
+
+        /// <summary>
+        /// Key: <c>Kiosk_GuestName</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Имя клиента&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Mijoz ismi&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Guest or client name&quot;
+        /// </summary>
+        public const string Kiosk_GuestName = "Kiosk_GuestName";
 
         /// <summary>
         /// Key: <c>Kiosk_Hotel_Balcony</c><br/>
@@ -42727,6 +43463,14 @@ namespace Assets.Constants
         /// &#x1F1EC;&#x1F1E7; EN: &quot;Reset filters&quot;
         /// </summary>
         public const string Kiosk_ResetFilters = "Kiosk_ResetFilters";
+
+        /// <summary>
+        /// Key: <c>Kiosk_SelectTimeSlot</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Выберите слот&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Vaqt slotini tanlang&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Select time slot&quot;
+        /// </summary>
+        public const string Kiosk_SelectTimeSlot = "Kiosk_SelectTimeSlot";
 
         /// <summary>
         /// Key: <c>Kiosk_SeoMetaDescFormat</c><br/>
@@ -42969,6 +43713,14 @@ namespace Assets.Constants
         public const string KioskAuctionMinBid = "Kiosk_Auction_MinBid";
 
         /// <summary>
+        /// Key: <c>Kiosk_BookSlot</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Выбор времени&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Vaqtni tanlash&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Book time slot&quot;
+        /// </summary>
+        public const string KioskBookSlot = "Kiosk_BookSlot";
+
+        /// <summary>
         /// Key: <c>Kiosk_Calculator_Parametric</c><br/>
         /// &#x1F1F7;&#x1F1FA; RU: &quot;Интерактивный расчёт параметров&quot;<br/>
         /// &#x1F1FA;&#x1F1FF; UZ: &quot;Parametrlarni interaktiv hisoblash&quot;<br/>
@@ -42983,6 +43735,14 @@ namespace Assets.Constants
         /// &#x1F1EC;&#x1F1E7; EN: &quot;Category filters&quot;
         /// </summary>
         public const string KioskCategoryFilters = "Kiosk_CategoryFilters";
+
+        /// <summary>
+        /// Key: <c>Kiosk_ConfirmBooking</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Подтвердить запись&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Bronni tasdiqlash&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Confirm booking&quot;
+        /// </summary>
+        public const string KioskConfirmBooking = "Kiosk_ConfirmBooking";
 
         /// <summary>
         /// Key: <c>Kiosk_DefaultMetaDesc</c><br/>
@@ -43063,6 +43823,14 @@ namespace Assets.Constants
         /// &#x1F1EC;&#x1F1E7; EN: &quot;Collected&quot;
         /// </summary>
         public const string KioskGroupBuyCollected = "Kiosk_GroupBuy_Collected";
+
+        /// <summary>
+        /// Key: <c>Kiosk_GuestName</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Имя клиента&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Mijoz ismi&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Guest or client name&quot;
+        /// </summary>
+        public const string KioskGuestName = "Kiosk_GuestName";
 
         /// <summary>
         /// Key: <c>Kiosk_Hotel_Balcony</c><br/>
@@ -43271,6 +44039,14 @@ namespace Assets.Constants
         /// &#x1F1EC;&#x1F1E7; EN: &quot;Reset filters&quot;
         /// </summary>
         public const string KioskResetFilters = "Kiosk_ResetFilters";
+
+        /// <summary>
+        /// Key: <c>Kiosk_SelectTimeSlot</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Выберите слот&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Vaqt slotini tanlang&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Select time slot&quot;
+        /// </summary>
+        public const string KioskSelectTimeSlot = "Kiosk_SelectTimeSlot";
 
         /// <summary>
         /// Key: <c>Kiosk_SeoMetaDescFormat</c><br/>
@@ -47033,12 +47809,36 @@ namespace Assets.Constants
         public const string OrderItems_BackToOrders = "OrderItems_BackToOrders";
 
         /// <summary>
+        /// Key: <c>OrderItems_CancelOrder</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Отменить заказ&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Buyurtmani bekor qilish&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Cancel order&quot;
+        /// </summary>
+        public const string OrderItems_CancelOrder = "OrderItems_CancelOrder";
+
+        /// <summary>
         /// Key: <c>OrderItems_Composition</c><br/>
         /// &#x1F1F7;&#x1F1FA; RU: &quot;Состав заказа&quot;<br/>
         /// &#x1F1FA;&#x1F1FF; UZ: &quot;Buyurtma tarkibi&quot;<br/>
         /// &#x1F1EC;&#x1F1E7; EN: &quot;Order Composition&quot;
         /// </summary>
         public const string OrderItems_Composition = "OrderItems_Composition";
+
+        /// <summary>
+        /// Key: <c>OrderItems_ConfirmRefund</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Подтвердить возврат&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Qaytarishni tasdiqlash&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Confirm refund&quot;
+        /// </summary>
+        public const string OrderItems_ConfirmRefund = "OrderItems_ConfirmRefund";
+
+        /// <summary>
+        /// Key: <c>OrderItems_DigitalPass</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Цифровой пропуск / QR-билет&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Raqamli chipta / QR-ruxsatnoma&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Digital pass / QR ticket&quot;
+        /// </summary>
+        public const string OrderItems_DigitalPass = "OrderItems_DigitalPass";
 
         /// <summary>
         /// Key: <c>OrderItems_EmptyDesc</c><br/>
@@ -47081,6 +47881,22 @@ namespace Assets.Constants
         public const string OrderItems_OpenKds = "OrderItems_OpenKds";
 
         /// <summary>
+        /// Key: <c>OrderItems_PassActive</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Активен&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Faol&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Active&quot;
+        /// </summary>
+        public const string OrderItems_PassActive = "OrderItems_PassActive";
+
+        /// <summary>
+        /// Key: <c>OrderItems_PassCode</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Код пропуска&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Chipta kodi&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Pass code&quot;
+        /// </summary>
+        public const string OrderItems_PassCode = "OrderItems_PassCode";
+
+        /// <summary>
         /// Key: <c>OrderItems_Payment</c><br/>
         /// &#x1F1F7;&#x1F1FA; RU: &quot;Способ оплаты&quot;<br/>
         /// &#x1F1FA;&#x1F1FF; UZ: &quot;To'lov usuli&quot;<br/>
@@ -47103,6 +47919,22 @@ namespace Assets.Constants
         /// &#x1F1EC;&#x1F1E7; EN: &quot;Quantity&quot;
         /// </summary>
         public const string OrderItems_Quantity = "OrderItems_Quantity";
+
+        /// <summary>
+        /// Key: <c>OrderItems_RefundOrder</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Оформить возврат&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Pulni qaytarish&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Refund order&quot;
+        /// </summary>
+        public const string OrderItems_RefundOrder = "OrderItems_RefundOrder";
+
+        /// <summary>
+        /// Key: <c>OrderItems_RefundReason</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Причина возврата&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Qaytarish sababi&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Refund reason&quot;
+        /// </summary>
+        public const string OrderItems_RefundReason = "OrderItems_RefundReason";
 
         /// <summary>
         /// Key: <c>OrderItems_Status</c><br/>
@@ -47193,6 +48025,14 @@ namespace Assets.Constants
         public const string OrderItemsBackToOrders = "OrderItems_BackToOrders";
 
         /// <summary>
+        /// Key: <c>OrderItems_CancelOrder</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Отменить заказ&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Buyurtmani bekor qilish&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Cancel order&quot;
+        /// </summary>
+        public const string OrderItemsCancelOrder = "OrderItems_CancelOrder";
+
+        /// <summary>
         /// Key: <c>OrderItems_Composition</c><br/>
         /// &#x1F1F7;&#x1F1FA; RU: &quot;Состав заказа&quot;<br/>
         /// &#x1F1FA;&#x1F1FF; UZ: &quot;Buyurtma tarkibi&quot;<br/>
@@ -47201,12 +48041,28 @@ namespace Assets.Constants
         public const string OrderItemsComposition = "OrderItems_Composition";
 
         /// <summary>
+        /// Key: <c>OrderItems_ConfirmRefund</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Подтвердить возврат&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Qaytarishni tasdiqlash&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Confirm refund&quot;
+        /// </summary>
+        public const string OrderItemsConfirmRefund = "OrderItems_ConfirmRefund";
+
+        /// <summary>
         /// Key: <c>Order_ItemsCount</c><br/>
         /// &#x1F1F7;&#x1F1FA; RU: &quot;Позиций в заказе&quot;<br/>
         /// &#x1F1FA;&#x1F1FF; UZ: &quot;Buyurtmadagi tovarlar&quot;<br/>
         /// &#x1F1EC;&#x1F1E7; EN: &quot;Items in order&quot;
         /// </summary>
         public const string OrderItemsCount = "Order_ItemsCount";
+
+        /// <summary>
+        /// Key: <c>OrderItems_DigitalPass</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Цифровой пропуск / QR-билет&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Raqamli chipta / QR-ruxsatnoma&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Digital pass / QR ticket&quot;
+        /// </summary>
+        public const string OrderItemsDigitalPass = "OrderItems_DigitalPass";
 
         /// <summary>
         /// Key: <c>OrderItems_EmptyDesc</c><br/>
@@ -47249,6 +48105,22 @@ namespace Assets.Constants
         public const string OrderItemsOpenKds = "OrderItems_OpenKds";
 
         /// <summary>
+        /// Key: <c>OrderItems_PassActive</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Активен&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Faol&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Active&quot;
+        /// </summary>
+        public const string OrderItemsPassActive = "OrderItems_PassActive";
+
+        /// <summary>
+        /// Key: <c>OrderItems_PassCode</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Код пропуска&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Chipta kodi&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Pass code&quot;
+        /// </summary>
+        public const string OrderItemsPassCode = "OrderItems_PassCode";
+
+        /// <summary>
         /// Key: <c>OrderItems_Payment</c><br/>
         /// &#x1F1F7;&#x1F1FA; RU: &quot;Способ оплаты&quot;<br/>
         /// &#x1F1FA;&#x1F1FF; UZ: &quot;To'lov usuli&quot;<br/>
@@ -47271,6 +48143,22 @@ namespace Assets.Constants
         /// &#x1F1EC;&#x1F1E7; EN: &quot;Quantity&quot;
         /// </summary>
         public const string OrderItemsQuantity = "OrderItems_Quantity";
+
+        /// <summary>
+        /// Key: <c>OrderItems_RefundOrder</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Оформить возврат&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Pulni qaytarish&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Refund order&quot;
+        /// </summary>
+        public const string OrderItemsRefundOrder = "OrderItems_RefundOrder";
+
+        /// <summary>
+        /// Key: <c>OrderItems_RefundReason</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Причина возврата&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Qaytarish sababi&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Refund reason&quot;
+        /// </summary>
+        public const string OrderItemsRefundReason = "OrderItems_RefundReason";
 
         /// <summary>
         /// Key: <c>OrderItems_Status</c><br/>
@@ -54825,6 +55713,14 @@ namespace Assets.Constants
         public const string Terminal_ActivatePinPad = "Terminal_ActivatePinPad";
 
         /// <summary>
+        /// Key: <c>Terminal_ActualClosingCash</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Фактические наличные&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Haqiqiy naqd pul&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Actual closing cash&quot;
+        /// </summary>
+        public const string Terminal_ActualClosingCash = "Terminal_ActualClosingCash";
+
+        /// <summary>
         /// Key: <c>Terminal_AddToCartPrefix</c><br/>
         /// &#x1F1F7;&#x1F1FA; RU: &quot;Добавить {0} в заказ&quot;<br/>
         /// &#x1F1FA;&#x1F1FF; UZ: &quot;{0}ni buyurtmaga qo‘shish&quot;<br/>
@@ -54857,12 +55753,36 @@ namespace Assets.Constants
         public const string Terminal_CardNumberPan = "Terminal_CardNumberPan";
 
         /// <summary>
+        /// Key: <c>Terminal_CashDiscrepancy</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Расхождение&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Farq&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Discrepancy&quot;
+        /// </summary>
+        public const string Terminal_CashDiscrepancy = "Terminal_CashDiscrepancy";
+
+        /// <summary>
+        /// Key: <c>Terminal_CashShift</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Кассовая смена&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Kassa smenasi&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Cash shift&quot;
+        /// </summary>
+        public const string Terminal_CashShift = "Terminal_CashShift";
+
+        /// <summary>
         /// Key: <c>Terminal_ChangeToCustomer</c><br/>
         /// &#x1F1F7;&#x1F1FA; RU: &quot;Сдача покупателю:&quot;<br/>
         /// &#x1F1FA;&#x1F1FF; UZ: &quot;Xaridorga qaytim:&quot;<br/>
         /// &#x1F1EC;&#x1F1E7; EN: &quot;Change to customer:&quot;
         /// </summary>
         public const string Terminal_ChangeToCustomer = "Terminal_ChangeToCustomer";
+
+        /// <summary>
+        /// Key: <c>Terminal_CloseShift</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Закрыть смену (Z-отчёт)&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Smenani yopish (Z-hisobot)&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Close shift (Z-report)&quot;
+        /// </summary>
+        public const string Terminal_CloseShift = "Terminal_CloseShift";
 
         /// <summary>
         /// Key: <c>Terminal_ConfirmAndCharge</c><br/>
@@ -54879,6 +55799,14 @@ namespace Assets.Constants
         /// &#x1F1EC;&#x1F1E7; EN: &quot;Confirm Cash Payment&quot;
         /// </summary>
         public const string Terminal_ConfirmCashPayment = "Terminal_ConfirmCashPayment";
+
+        /// <summary>
+        /// Key: <c>Terminal_ConfirmSplitPayment</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Подтвердить смешанную оплату&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Aralash to'lovni tasdiqlash&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Confirm split payment&quot;
+        /// </summary>
+        public const string Terminal_ConfirmSplitPayment = "Terminal_ConfirmSplitPayment";
 
         /// <summary>
         /// Key: <c>Terminal_ConfirmUzQr</c><br/>
@@ -54913,6 +55841,14 @@ namespace Assets.Constants
         public const string Terminal_Exact = "Terminal_Exact";
 
         /// <summary>
+        /// Key: <c>Terminal_ExpectedCash</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Ожидаемые наличные&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Kutilayotgan naqd pul&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Expected cash&quot;
+        /// </summary>
+        public const string Terminal_ExpectedCash = "Terminal_ExpectedCash";
+
+        /// <summary>
         /// Key: <c>Terminal_ExpiryDate</c><br/>
         /// &#x1F1F7;&#x1F1FA; RU: &quot;Срок действия (ММ/ГГ):&quot;<br/>
         /// &#x1F1FA;&#x1F1FF; UZ: &quot;Amal qilish muddati (OO/YY):&quot;<br/>
@@ -54943,6 +55879,22 @@ namespace Assets.Constants
         /// &#x1F1EC;&#x1F1E7; EN: &quot;Nothing found&quot;
         /// </summary>
         public const string Terminal_NothingFound = "Terminal_NothingFound";
+
+        /// <summary>
+        /// Key: <c>Terminal_OpeningCash</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Наличные на начало&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Boshlang'ich naqd pul&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Opening cash&quot;
+        /// </summary>
+        public const string Terminal_OpeningCash = "Terminal_OpeningCash";
+
+        /// <summary>
+        /// Key: <c>Terminal_OpenShift</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Открыть смену&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Smenani ochish&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Open shift&quot;
+        /// </summary>
+        public const string Terminal_OpenShift = "Terminal_OpenShift";
 
         /// <summary>
         /// Key: <c>Terminal_OrderPayment</c><br/>
@@ -55025,6 +55977,22 @@ namespace Assets.Constants
         public const string Terminal_SmsOtpCode = "Terminal_SmsOtpCode";
 
         /// <summary>
+        /// Key: <c>Terminal_SplitCardPart</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Часть картой&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Karta qismi&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Card part&quot;
+        /// </summary>
+        public const string Terminal_SplitCardPart = "Terminal_SplitCardPart";
+
+        /// <summary>
+        /// Key: <c>Terminal_SplitCashPart</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Часть наличными&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Naqd qismi&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Cash part&quot;
+        /// </summary>
+        public const string Terminal_SplitCashPart = "Terminal_SplitCashPart";
+
+        /// <summary>
         /// Key: <c>Terminal_SumToCharge</c><br/>
         /// &#x1F1F7;&#x1F1FA; RU: &quot;Сумма к списанию:&quot;<br/>
         /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yechib olinadigan summa:&quot;<br/>
@@ -55033,12 +56001,36 @@ namespace Assets.Constants
         public const string Terminal_SumToCharge = "Terminal_SumToCharge";
 
         /// <summary>
+        /// Key: <c>Terminal_TabSplit</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Разделить&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Bo'lib to'lash&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Split&quot;
+        /// </summary>
+        public const string Terminal_TabSplit = "Terminal_TabSplit";
+
+        /// <summary>
+        /// Key: <c>Terminal_TotalSales</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Выручка за смену&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Smena tushumi&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Total sales&quot;
+        /// </summary>
+        public const string Terminal_TotalSales = "Terminal_TotalSales";
+
+        /// <summary>
         /// Key: <c>Terminal_ActivatePinPad</c><br/>
         /// &#x1F1F7;&#x1F1FA; RU: &quot;Отправить сумму на пин-пад&quot;<br/>
         /// &#x1F1FA;&#x1F1FF; UZ: &quot;Summani pin-padga yuborish&quot;<br/>
         /// &#x1F1EC;&#x1F1E7; EN: &quot;Activate Bank Terminal&quot;
         /// </summary>
         public const string TerminalActivatePinPad = "Terminal_ActivatePinPad";
+
+        /// <summary>
+        /// Key: <c>Terminal_ActualClosingCash</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Фактические наличные&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Haqiqiy naqd pul&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Actual closing cash&quot;
+        /// </summary>
+        public const string TerminalActualClosingCash = "Terminal_ActualClosingCash";
 
         /// <summary>
         /// Key: <c>Terminal_AddToCartPrefix</c><br/>
@@ -55073,12 +56065,36 @@ namespace Assets.Constants
         public const string TerminalCardNumberPan = "Terminal_CardNumberPan";
 
         /// <summary>
+        /// Key: <c>Terminal_CashDiscrepancy</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Расхождение&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Farq&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Discrepancy&quot;
+        /// </summary>
+        public const string TerminalCashDiscrepancy = "Terminal_CashDiscrepancy";
+
+        /// <summary>
+        /// Key: <c>Terminal_CashShift</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Кассовая смена&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Kassa smenasi&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Cash shift&quot;
+        /// </summary>
+        public const string TerminalCashShift = "Terminal_CashShift";
+
+        /// <summary>
         /// Key: <c>Terminal_ChangeToCustomer</c><br/>
         /// &#x1F1F7;&#x1F1FA; RU: &quot;Сдача покупателю:&quot;<br/>
         /// &#x1F1FA;&#x1F1FF; UZ: &quot;Xaridorga qaytim:&quot;<br/>
         /// &#x1F1EC;&#x1F1E7; EN: &quot;Change to customer:&quot;
         /// </summary>
         public const string TerminalChangeToCustomer = "Terminal_ChangeToCustomer";
+
+        /// <summary>
+        /// Key: <c>Terminal_CloseShift</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Закрыть смену (Z-отчёт)&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Smenani yopish (Z-hisobot)&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Close shift (Z-report)&quot;
+        /// </summary>
+        public const string TerminalCloseShift = "Terminal_CloseShift";
 
         /// <summary>
         /// Key: <c>Terminal_ConfirmAndCharge</c><br/>
@@ -55095,6 +56111,14 @@ namespace Assets.Constants
         /// &#x1F1EC;&#x1F1E7; EN: &quot;Confirm Cash Payment&quot;
         /// </summary>
         public const string TerminalConfirmCashPayment = "Terminal_ConfirmCashPayment";
+
+        /// <summary>
+        /// Key: <c>Terminal_ConfirmSplitPayment</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Подтвердить смешанную оплату&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Aralash to'lovni tasdiqlash&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Confirm split payment&quot;
+        /// </summary>
+        public const string TerminalConfirmSplitPayment = "Terminal_ConfirmSplitPayment";
 
         /// <summary>
         /// Key: <c>Terminal_ConfirmUzQr</c><br/>
@@ -55129,6 +56153,14 @@ namespace Assets.Constants
         public const string TerminalExact = "Terminal_Exact";
 
         /// <summary>
+        /// Key: <c>Terminal_ExpectedCash</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Ожидаемые наличные&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Kutilayotgan naqd pul&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Expected cash&quot;
+        /// </summary>
+        public const string TerminalExpectedCash = "Terminal_ExpectedCash";
+
+        /// <summary>
         /// Key: <c>Terminal_ExpiryDate</c><br/>
         /// &#x1F1F7;&#x1F1FA; RU: &quot;Срок действия (ММ/ГГ):&quot;<br/>
         /// &#x1F1FA;&#x1F1FF; UZ: &quot;Amal qilish muddati (OO/YY):&quot;<br/>
@@ -55159,6 +56191,22 @@ namespace Assets.Constants
         /// &#x1F1EC;&#x1F1E7; EN: &quot;Nothing found&quot;
         /// </summary>
         public const string TerminalNothingFound = "Terminal_NothingFound";
+
+        /// <summary>
+        /// Key: <c>Terminal_OpeningCash</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Наличные на начало&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Boshlang'ich naqd pul&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Opening cash&quot;
+        /// </summary>
+        public const string TerminalOpeningCash = "Terminal_OpeningCash";
+
+        /// <summary>
+        /// Key: <c>Terminal_OpenShift</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Открыть смену&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Smenani ochish&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Open shift&quot;
+        /// </summary>
+        public const string TerminalOpenShift = "Terminal_OpenShift";
 
         /// <summary>
         /// Key: <c>Terminal_OrderPayment</c><br/>
@@ -55241,6 +56289,22 @@ namespace Assets.Constants
         public const string TerminalSmsOtpCode = "Terminal_SmsOtpCode";
 
         /// <summary>
+        /// Key: <c>Terminal_SplitCardPart</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Часть картой&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Karta qismi&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Card part&quot;
+        /// </summary>
+        public const string TerminalSplitCardPart = "Terminal_SplitCardPart";
+
+        /// <summary>
+        /// Key: <c>Terminal_SplitCashPart</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Часть наличными&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Naqd qismi&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Cash part&quot;
+        /// </summary>
+        public const string TerminalSplitCashPart = "Terminal_SplitCashPart";
+
+        /// <summary>
         /// Key: <c>Terminal_SumToCharge</c><br/>
         /// &#x1F1F7;&#x1F1FA; RU: &quot;Сумма к списанию:&quot;<br/>
         /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yechib olinadigan summa:&quot;<br/>
@@ -55249,12 +56313,28 @@ namespace Assets.Constants
         public const string TerminalSumToCharge = "Terminal_SumToCharge";
 
         /// <summary>
+        /// Key: <c>Terminal_TabSplit</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Разделить&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Bo'lib to'lash&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Split&quot;
+        /// </summary>
+        public const string TerminalTabSplit = "Terminal_TabSplit";
+
+        /// <summary>
         /// Key: <c>Terminal</c><br/>
         /// &#x1F1F7;&#x1F1FA; RU: &quot;Терминал&quot;<br/>
         /// &#x1F1FA;&#x1F1FF; UZ: &quot;Terminal&quot;<br/>
         /// &#x1F1EC;&#x1F1E7; EN: &quot;Terminal&quot;
         /// </summary>
         public const string TerminalText = "Terminal";
+
+        /// <summary>
+        /// Key: <c>Terminal_TotalSales</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Выручка за смену&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Smena tushumi&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Total sales&quot;
+        /// </summary>
+        public const string TerminalTotalSales = "Terminal_TotalSales";
 
         /// <summary>
         /// Key: <c>ThemeColor</c><br/>
