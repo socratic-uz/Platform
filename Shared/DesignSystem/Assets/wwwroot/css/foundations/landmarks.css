@@ -81,6 +81,17 @@ body > main {
     transition: background-color var(--md-sys-motion-duration-medium1) var(--md-sys-motion-easing-standard);
 }
 
+@media screen and (max-width: 599.98px) {
+    body > main {
+        padding: var(--md-sys-gutter-page);
+        padding-bottom: calc(var(--aside-bar-h, 60px) + env(safe-area-inset-bottom, 0px) + var(--md-sys-spacing-4));
+    }
+
+    body > footer {
+        padding: var(--md-sys-spacing-4) var(--md-sys-gutter-page);
+    }
+}
+
 body > main ~ aside {
     padding: 0;
     border-radius: 0;

@@ -31,7 +31,9 @@
 
 @media (max-width: 599.98px) {
     :root {
-        --md-sys-gutter-page: 1rem;
-        --md-sys-gutter-section: 1.5rem;
+        --md-sys-gutter-page: 0.75rem;
+        --md-sys-gutter-section: 1rem;
+        --md-sys-spacing-bottom-nav: 60px;
+        --md-sys-spacing-header: 56px;
     }
 }

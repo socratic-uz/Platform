@@ -460,8 +460,24 @@ main[terminal] > section > header {
 
 main[terminal] > section > section {
         grid-template-columns: repeat(auto-fill, minmax(min(100%, 168px), 1fr));
-        gap: 10px;
-        padding-bottom: var(--md-sys-spacing-6);
+        gap: 8px;
+        padding-bottom: var(--md-sys-spacing-4);
+    }
+
+main[terminal] > section > section > md-filled-card {
+        min-height: 112px;
+        padding: var(--md-sys-spacing-2);
+    }
+
+main[terminal] > section > section > md-filled-card > section {
+        grid-template-columns: 40px minmax(0, 1fr);
+        gap: var(--md-sys-spacing-2);
+    }
+
+main[terminal] > section > section > md-filled-card > section > img,
+    main[terminal] > section > section > md-filled-card > section > md-icon {
+        width: 40px;
+        height: 40px;
     }
 
 aside > md-dialog[terminal] > footer[slot="actions"] {

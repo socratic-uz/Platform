@@ -39,3 +39,10 @@
     --md-sys-viewport-height-small: 100svh;
     --tg-viewport-height: 100dvh;
 }
+
+@media (max-width: 599.98px) {
+    :root {
+        --md-sys-touch-target-kiosk: 44px;
+        --md-sys-touch-target-min: 44px;
+    }
+}
