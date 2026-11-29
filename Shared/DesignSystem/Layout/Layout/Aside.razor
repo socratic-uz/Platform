@@ -55,11 +55,16 @@
 			}
 			@if (DialogContent != null)
 			{
-				@DialogContent
+				<CascadingValue Name="InsideAside" Value=@true IsFixed=@true>
+					@DialogContent
+				</CascadingValue>
 			}
 			@if (!Secondary)
 			{
-				<Avatar RenderButton=@false RenderDialog=@true />
+				<CascadingValue Name="InsideAside" Value=@true IsFixed=@true>
+					<Avatar RenderButton=@false RenderDialog=@true />
+				</CascadingValue>
+				<DialogPortalHost />
 			}
 		</aside>
 	</SectionContent>

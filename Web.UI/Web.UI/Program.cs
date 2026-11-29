@@ -223,6 +223,7 @@ builder.Services.AddHttpContextAccessor();
 builder.Services.AddCascadingAuthenticationState();
 builder.Services.AddScoped<AuthenticationStateProvider, RevalidatingAuthenticationStateProvider>();
 builder.Services.AddScoped<ISettingsManager, Web.UI.Services.ServerSettingsManager>();
+builder.Services.AddScoped<Material.Web.Services.DialogPortalService>();
 builder.Services.AddScoped<Infrastructure.Gateways.Identity.IPasskeyService, Infrastructure.Gateways.Identity.PasskeyService>();
 builder.Services.AddScoped<Infrastructure.Gateways.Identity.IExternalAuthBrowser, Infrastructure.Gateways.Identity.DefaultExternalAuthBrowser>();
 builder.Services.AddScoped<Domain.Interfaces.Identity.IUserAccountGateway, Infrastructure.Gateways.Identity.UserAccountGateway>();

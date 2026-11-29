@@ -252,14 +252,14 @@ body>main~aside>md-dialog:not([docked]) {
 
     body>aside:has(~ main)>md-dialog[right][data-closing],
     body>aside:has(~ main)>md-dialog[order][data-closing],
-    body>aside:has(~ main)>md-dialog:is([detector], [qr], [payment], [order-items], [qr-designer], [toolbar])[data-closing],
+    body>aside:has(~ main)>md-dialog:is([detector], [qr], [payment], [order-items], [qr-designer], [toolbar]):not([center])[data-closing],
     body>main~aside>md-dialog:is([terminal], [right])[data-closing] {
         animation: slide-out-right 220ms cubic-bezier(0.3, 0, 0.8, 0.15) forwards;
     }
 
     body>aside:has(~ main)>md-dialog[right][open],
     body>aside:has(~ main)>md-dialog[order][open],
-    body>aside:has(~ main)>md-dialog:is([detector], [qr], [payment], [order-items], [qr-designer], [toolbar])[open],
+    body>aside:has(~ main)>md-dialog:is([detector], [qr], [payment], [order-items], [qr-designer], [toolbar]):not([center])[open],
     body>main~aside>md-dialog:is([terminal], [right])[open] {
         animation: slide-in-right 320ms cubic-bezier(0.05, 0.7, 0.1, 1) forwards;
     }
@@ -293,7 +293,7 @@ body>main~aside>md-dialog:not([docked]) {
     }
 
     /* ?�N????�N�???�NZN�?�N? ?�?�???�N? ?�?????????�N? ???�???�?�N? a�� ?????�???�N? ??N�N???N�?� 100dvh */
-    body:not(:has(> aside:not(main ~ aside) > nav))>aside:has(~ main)>md-dialog:not([right], [profile], [bottom]),
+    body:not(:has(> aside:not(main ~ aside) > nav))>aside:has(~ main)>md-dialog:not([right], [profile], [bottom], [center]),
     body>aside:has(~ main)>md-dialog[left],
     body>aside:has(~ main)>md-dialog:is([chat], [docs]) {
         position: fixed;
@@ -313,13 +313,13 @@ body>main~aside>md-dialog:not([docked]) {
         --md-dialog-container-max-block-size: 100dvh;
     }
 
-    body:not(:has(> aside:not(main ~ aside) > nav))>aside:has(~ main)>md-dialog:not([right], [profile], [bottom])[open],
+    body:not(:has(> aside:not(main ~ aside) > nav))>aside:has(~ main)>md-dialog:not([right], [profile], [bottom], [center])[open],
     body>aside:has(~ main)>md-dialog[left][open],
     body>aside:has(~ main)>md-dialog:is([chat], [docs])[open] {
         animation: slide-in-left 320ms cubic-bezier(0.05, 0.7, 0.1, 1) forwards;
     }
 
-    body:not(:has(> aside:not(main ~ aside) > nav))>aside:has(~ main)>md-dialog:not([right], [profile], [bottom])[data-closing],
+    body:not(:has(> aside:not(main ~ aside) > nav))>aside:has(~ main)>md-dialog:not([right], [profile], [bottom], [center])[data-closing],
     body>aside:has(~ main)>md-dialog[left][data-closing],
     body>aside:has(~ main)>md-dialog:is([chat], [docs])[data-closing] {
         animation: slide-out-left 220ms cubic-bezier(0.3, 0, 0.8, 0.15) forwards;
@@ -473,7 +473,7 @@ body>main~aside>md-dialog:not([docked]) {
     }
 
     /* Landing Layout Mode: ???� ???�N???N�?????� ?????�???�N??????� ???�??NZ ???�???????�N�???? N???N�N�N�?? */
-    body:has(> header[landing])>aside:has(~ main)>md-dialog:not([profile]) {
+    body:has(> header[landing])>aside:has(~ main)>md-dialog:not([profile], [center]) {
         display: none;
     }
 
@@ -481,4 +481,40 @@ body>main~aside>md-dialog:not([docked]) {
     body:has(> aside > md-dialog[docked])>main>md-fab {
         display: none;
     }
+}
+
+/* ==========================================================================
+   Center Modal Dialogs inside First Aside (body > aside:has(~ main) > md-dialog[center])
+   Supports popup-over-popup stacking above left/right/bottom sheets (z-index: 1002+)
+   ========================================================================== */
+body>aside:has(~ main)>md-dialog[center] {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    width: min(560px, calc(100vw - var(--md-sys-spacing-6, 24px)));
+    max-width: min(560px, calc(100vw - var(--md-sys-spacing-6, 24px)));
+    height: max-content;
+    max-height: calc(100dvh - var(--md-sys-spacing-6, 24px));
+    z-index: 1002;
+    border-radius: var(--md-sys-shape-corner-extra-large, 28px);
+    background: var(--md-sys-color-surface-container-high);
+    --md-dialog-container-color: var(--md-sys-color-surface-container-high);
+    --md-dialog-container-shape: var(--md-sys-shape-corner-extra-large, 28px);
+    --md-dialog-container-max-inline-size: min(560px, calc(100vw - var(--md-sys-spacing-6, 24px)));
+    --md-dialog-container-max-block-size: calc(100dvh - var(--md-sys-spacing-6, 24px));
+}
+
+body>aside:has(~ main)>md-dialog[center][open],
+body>aside:has(~ main)>md-dialog[center][data-closing] {
+    animation: none;
+}
+
+body>aside:has(~ main)>md-dialog[center]:is([large], [wide]) {
+    width: min(760px, calc(100vw - var(--md-sys-spacing-6, 24px)));
+    max-width: min(760px, calc(100vw - var(--md-sys-spacing-6, 24px)));
+    --md-dialog-container-max-inline-size: min(760px, calc(100vw - var(--md-sys-spacing-6, 24px)));
+}
+
+body>aside:has(~ main)>md-dialog[center] ~ md-dialog[center] {
+    z-index: 1003;
 }

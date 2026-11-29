@@ -1,6 +1,7 @@
 using Microsoft.AspNetCore.Components.Authorization;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.DependencyInjection.Extensions;
+using Material.Web.Services;
 using SharedKernel.Abstractions;
 using Shared.Services;
 
@@ -16,6 +17,7 @@ namespace Socratic.Platform.Layout.Extensions
             // Core Client Infrastructure
             services.TryAddScoped<ISettingsManager, SettingsManager>();
             services.TryAddScoped<IFormFactor, WebFormFactor>();
+            services.TryAddScoped<DialogPortalService>();
 
             // Standalone Mocks for Sandbox hosts (overridable by production apps)
             services.AddAuthorizationCore();

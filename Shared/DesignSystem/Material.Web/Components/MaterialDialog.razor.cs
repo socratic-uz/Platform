@@ -1,12 +1,20 @@
 using System;
 using System.Collections.Generic;
 using System.Threading.Tasks;
+using Material.Web.Services;
 using Microsoft.AspNetCore.Components;
 
 namespace Material.Web.Components;
 
-public partial class MaterialDialog : ComponentBase
+public partial class MaterialDialog : ComponentBase, IDisposable
 {
+    private readonly Guid _portalId = Guid.NewGuid();
+
+    [Inject] private DialogPortalService? Portal { get; set; }
+
+    [CascadingParameter(Name = "InsideAside")] public bool IsInsideAside { get; set; }
+    [CascadingParameter(Name = "IsPortalRender")] public bool IsPortalRender { get; set; }
+
     [Parameter] public bool Open { get; set; } = false;
     [Parameter] public string Type { get; set; } = "standard"; // standard, alert
     [Parameter] public bool NoFocusTrap { get; set; } = false;
@@ -24,6 +32,45 @@ public partial class MaterialDialog : ComponentBase
 
     protected bool IsDocked => AdditionalAttributes != null && AdditionalAttributes.ContainsKey("docked");
 
+    protected bool ShouldPortal =>
+        Portal is { HasHost: true } && !IsInsideAside && !IsPortalRender && !IsDocked;
+
+    protected IDictionary<string, object>? EffectiveAttributes
+    {
+        get
+        {
+            if (IsDocked || (AdditionalAttributes != null &&
+                (AdditionalAttributes.ContainsKey("center") ||
+                 AdditionalAttributes.ContainsKey("left") ||
+                 AdditionalAttributes.ContainsKey("right") ||
+                 AdditionalAttributes.ContainsKey("bottom") ||
+                 AdditionalAttributes.ContainsKey("profile") ||
+                 AdditionalAttributes.ContainsKey("map-controls"))))
+            {
+                return AdditionalAttributes;
+            }
+
+            if (!IsInsideAside || IsPortalRender)
+            {
+                var merged = AdditionalAttributes != null
+                    ? new Dictionary<string, object>(AdditionalAttributes)
+                    : new Dictionary<string, object>();
+                merged["center"] = true;
+                return merged;
+            }
+
+            return AdditionalAttributes;
+        }
+    }
+
+    protected override void OnParametersSet()
+    {
+        if (ShouldPortal)
+        {
+            Portal!.Upsert(_portalId, RenderDialogFragment(), Open);
+        }
+    }
+
     protected async Task HandleClose(EventArgs e)
     {
         Open = false;
@@ -36,5 +83,10 @@ public partial class MaterialDialog : ComponentBase
         Open = false;
         await OpenChanged.InvokeAsync(false);
         await OnCancel.InvokeAsync(e);
+    }
+
+    public void Dispose()
+    {
+        Portal?.Remove(_portalId);
     }
 }
