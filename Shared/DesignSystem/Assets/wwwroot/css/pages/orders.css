@@ -437,6 +437,11 @@ header[orders] > nav > hgroup > a > span {
         display: none;
     }
 
+header[orders] > md-outlined-button {
+        min-inline-size: 40px;
+        padding-inline: 12px;
+    }
+
 header[orders] > md-outlined-button > span {
         display: none;
     }

@@ -67,3 +67,14 @@ main[terminal] {
         padding-left: max(var(--md-sys-spacing-3), env(safe-area-inset-left, 0px));
     }
 }
+
+@media screen and (max-width: 599.98px) {
+header[terminal] > md-filled-button {
+        min-inline-size: 40px;
+        padding-inline: 12px;
+    }
+
+header[terminal] > md-filled-button > span {
+        display: none;
+    }
+}

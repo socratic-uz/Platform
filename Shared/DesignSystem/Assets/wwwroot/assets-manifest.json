@@ -248,8 +248,8 @@
     },
     {
       "url": "_content/Assets/css/pages/kiosk.css",
-      "size": 1180,
-      "hash": "sha256-7f82e788dfd8"
+      "size": 1161,
+      "hash": "sha256-efd026658145"
     },
     {
       "url": "_content/Assets/css/pages/landing.css",
@@ -268,8 +268,8 @@
     },
     {
       "url": "_content/Assets/css/pages/orders.css",
-      "size": 13469,
-      "hash": "sha256-d6fc3c22f13d"
+      "size": 13578,
+      "hash": "sha256-771ff2c223b0"
     },
     {
       "url": "_content/Assets/css/pages/payment.css",
@@ -303,8 +303,8 @@
     },
     {
       "url": "_content/Assets/css/pages/terminal.css",
-      "size": 2090,
-      "hash": "sha256-600600ff6e5c"
+      "size": 2315,
+      "hash": "sha256-c0a25146e56c"
     },
     {
       "url": "_content/Assets/css/pages/wishlist.css",
@@ -663,8 +663,8 @@
     },
     {
       "url": "_content/Assets/css/widgets/checkout.css",
-      "size": 3953,
-      "hash": "sha256-2e8b2db4a87b"
+      "size": 4842,
+      "hash": "sha256-ec70de911684"
     },
     {
       "url": "_content/Assets/css/widgets/commerce-modes.css",
@@ -704,7 +704,7 @@
     {
       "url": "_content/Assets/css/widgets/kiosk.css",
       "size": 20842,
-      "hash": "sha256-0e20d13c6be0"
+      "hash": "sha256-847d78774ac8"
     },
     {
       "url": "_content/Assets/css/widgets/lang-selector.css",
@@ -748,8 +748,8 @@
     },
     {
       "url": "_content/Assets/css/widgets/terminal.css",
-      "size": 12473,
-      "hash": "sha256-eb75306ce215"
+      "size": 12872,
+      "hash": "sha256-269b1b22dd31"
     },
     {
       "url": "_content/Assets/fonts/MaterialSymbolsOutlined/Material-Symbols-Outlined.woff2",
