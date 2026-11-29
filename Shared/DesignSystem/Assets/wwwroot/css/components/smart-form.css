@@ -11,63 +11,63 @@ md-dialog[smart-form] {
     max-height: min(92vh, 920px);
 }
 
-md-dialog[smart-form]>section[slot="content"] {
+md-dialog[smart-form] > section[slot="content"] {
     overflow-x: hidden;
     overflow-y: auto;
     padding: var(--md-sys-spacing-4) var(--md-sys-spacing-6);
 }
 
-md-dialog[smart-form]>section[slot="content"]>form {
+md-dialog[smart-form] > section[slot="content"] > form {
     gap: var(--md-sys-spacing-4);
 }
 
-md-dialog[smart-form]>section[slot="content"]>form>fieldset {
+md-dialog[smart-form] > section[slot="content"] > form > fieldset {
     border-radius: var(--md-sys-shape-corner-medium);
-    padding: 14px;
-    margin: 0 0 10px 0;
+    padding: var(--md-sys-spacing-4);
+    margin: 0 0 var(--md-sys-spacing-2) 0;
     gap: var(--md-sys-spacing-3);
     background: rgb(from var(--md-sys-color-surface-container) r g b / 0.5);
 }
 
-md-dialog[smart-form]>section[slot="content"]>form>fieldset>legend {
+md-dialog[smart-form] > section[slot="content"] > form > fieldset > legend {
     font-weight: 700;
     font-size: 0.95rem;
-    padding: 0 8px;
+    padding: 0 var(--md-sys-spacing-2);
     color: var(--md-sys-color-primary);
     word-break: break-word;
 }
 
-md-dialog[smart-form]>section[slot="content"]>form>label,
-md-dialog[smart-form]>section[slot="content"]>form>fieldset>label {
+md-dialog[smart-form] > section[slot="content"] > form > label,
+md-dialog[smart-form] > section[slot="content"] > form > fieldset > label {
     grid-template-columns: minmax(0, 1fr) auto;
     align-items: center;
     gap: var(--md-sys-spacing-4);
-    padding: 10px 14px;
+    padding: var(--md-sys-spacing-2) var(--md-sys-spacing-4);
     background: var(--md-sys-color-surface-container-low);
     border-radius: var(--md-sys-shape-corner-medium);
 }
 
-md-dialog[smart-form]>section[slot="content"]>form>label>span,
-md-dialog[smart-form]>section[slot="content"]>form>fieldset>label>span {
+md-dialog[smart-form] > section[slot="content"] > form > label > span,
+md-dialog[smart-form] > section[slot="content"] > form > fieldset > label > span {
     font-size: 0.9rem;
     font-weight: 600;
     color: var(--md-sys-color-on-surface);
     word-break: break-word;
 }
 
-md-dialog[smart-form]>section[slot="content"]>form>menu {
+md-dialog[smart-form] > section[slot="content"] > form > menu {
     grid-auto-flow: column;
     grid-auto-columns: max-content;
     gap: var(--md-sys-spacing-2);
     align-items: center;
 }
 
-md-dialog[smart-form]>footer[slot="actions"] {
+md-dialog[smart-form] > footer[slot="actions"] {
     grid-auto-flow: column;
     grid-auto-columns: max-content;
     align-items: center;
     justify-content: end;
-    gap: 10px;
+    gap: var(--md-sys-spacing-2);
     padding: var(--md-sys-spacing-4) var(--md-sys-spacing-6);
 }
 
@@ -79,7 +79,7 @@ md-dialog[smart-form] {
         --md-dialog-container-max-inline-size: 96vw;
     }
 
-md-dialog[smart-form]>section[slot="content"] {
-        padding: 14px 10px;
+md-dialog[smart-form] > section[slot="content"] {
+        padding: var(--md-sys-spacing-3) var(--md-sys-spacing-2);
     }
 }
