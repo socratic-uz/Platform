@@ -35,34 +35,6 @@ public partial class MaterialDialog : ComponentBase, IDisposable
     protected bool ShouldPortal =>
         Portal is { HasHost: true } && !IsInsideAside && !IsPortalRender && !IsDocked;
 
-    protected IDictionary<string, object>? EffectiveAttributes
-    {
-        get
-        {
-            if (IsDocked || (AdditionalAttributes != null &&
-                (AdditionalAttributes.ContainsKey("center") ||
-                 AdditionalAttributes.ContainsKey("left") ||
-                 AdditionalAttributes.ContainsKey("right") ||
-                 AdditionalAttributes.ContainsKey("bottom") ||
-                 AdditionalAttributes.ContainsKey("profile") ||
-                 AdditionalAttributes.ContainsKey("map-controls"))))
-            {
-                return AdditionalAttributes;
-            }
-
-            if (!IsInsideAside || IsPortalRender)
-            {
-                var merged = AdditionalAttributes != null
-                    ? new Dictionary<string, object>(AdditionalAttributes)
-                    : new Dictionary<string, object>();
-                merged["center"] = true;
-                return merged;
-            }
-
-            return AdditionalAttributes;
-        }
-    }
-
     protected override void OnParametersSet()
     {
         if (ShouldPortal)

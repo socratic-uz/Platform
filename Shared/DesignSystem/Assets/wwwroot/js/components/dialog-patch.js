@@ -69,15 +69,10 @@ export function patchDialog() {
         if (typeof document === 'undefined' || !document.body) return;
         if (!isFloatingModalSheet(activeInstance)) return;
 
+        // Scrim blocks simultaneous triggers on the main page; allow stacked popups triggered from inside an open popup
         document.body.querySelectorAll(':scope > aside > md-dialog[open]').forEach((other) => {
             if (other === activeInstance) return;
-            if (isFloatingModalSheet(other)) {
-                if (typeof other.close === 'function') {
-                    other.close();
-                } else {
-                    other.removeAttribute('open');
-                }
-            } else if (isMobileViewport() && isPermanentSheet(other)) {
+            if (isMobileViewport() && isPermanentSheet(other)) {
                 setSheetSnap(other, 'peek');
             }
         });
@@ -151,7 +146,8 @@ export function patchDialog() {
             targetParent.insertBefore(scrim, owner);
         }
         scrim.style.inset = '0';
-        scrim.style.zIndex = '1000';
+        const ownerZ = parseInt(getComputedStyle(owner).zIndex, 10);
+        scrim.style.zIndex = Number.isFinite(ownerZ) && ownerZ > 1001 ? String(ownerZ - 1) : '1000';
 
         scrim.onclick = () => {
             const currentOwner = findActiveScrimOwner() || owner;

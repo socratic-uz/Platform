@@ -56,7 +56,10 @@
            - Уровни наложения: активный `<aside>` с открытым диалогом получает `z-index: 1000` (`body > aside:has(> md-dialog[open]:not([map-controls]))`), скрим `#sheet-scrim` — `z-index: 1000` (`inset: 0`), а сам `<md-dialog>` возвышается на `z-index: 1001`. Нижний бар мобилки — `z-index: 90`.
            - **Где скрим ЕСТЬ**: для всех всплывающих панелей на Mobile и Desktop (`Вспл. лев.`, `Вспл. прав.`, `Вспл. ниж.`).
            - **Где скрима НЕТ**: для встроенных панелей на Desktop (`[docked]`) и контролов карты (`[map-controls]`), сохраняя интерактивность рабочей области.
-           - **Взаимное исключение (Mutual Exclusion)**: одновременно может быть открыта только **одна** всплывающая панель (открытие новой автоматически закрывает предыдущую).
+           - **Единый портал диалогов в первом `<aside>` и стек поверхностей**:
+             - На первом уровне `<body>` допускаются только ориентиры (`aside` до `main`, `header`, `main`, `aside` после `main`, `footer`) — прямые `<md-dialog>` в `body` или `main` запрещены. Все всплывающие `MaterialDialog` автоматически порталируются в первый `<aside>` (`body > aside:has(~ main)`) через `DialogPortalService` + `DialogPortalHost`.
+             - **Стек поверхностей (Всплывающие поверх всплывающих)**: на основной странице скрим `#sheet-scrim` не даёт нажать два триггера одновременно. Если же триггер находится **внутри** открытой шторки или диалога, поверх неё допускается открытие следующей всплывающей поверхности (центрального диалога или другой шторки) внутри первого `<aside>`.
+           - **Глобальный компактный масштаб для малых экранов (`<= 599.98px`)**: переопределяется централизованно в `tokens/typography.css`, `tokens/spacing.css` и `tokens/sizing.css` (`--md-sys-gutter-page: 0.75rem`, `--md-sys-gutter-section: 1rem`, `--md-sys-spacing-bottom-nav: 60px`, `--md-sys-touch-target-kiosk: 44px`, `clamp()`-типографика без изменения `html { font-size }`).
          - **Чистые имена и GPU-анимации**:
            - Полный отказ от префикса `socratic-` в именах keyframes, ID и атрибутов: `#sheet-scrim`, `data-aside-sheet`, `data-closing`.
            - Аппаратные плавные анимации выдвижения на CSS transforms: `@keyframes slide-in-right`, `slide-out-right`, `slide-in-left`, `slide-out-left`, `slide-in-bottom`, `slide-out-bottom`.

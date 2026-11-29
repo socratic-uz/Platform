@@ -11,7 +11,7 @@ body:has(aside[drawer]) {
 }
 
 /* --- ?�?�?�????N�?� ???????�?�N???N�?� ???????�N�N�????N?N�?? (md-dialog) --- */
-body>aside:has(~ main)>md-dialog,
+body>aside:has(~ main)>md-dialog:is([left], [right], [bottom], [docked], [profile], [map-controls], [landing], [chat], [docs], [order], [detector], [qr], [qr-designer], [toolbar]),
 body>main~aside>md-dialog {
     display: none;
     position: fixed;
@@ -252,14 +252,14 @@ body>main~aside>md-dialog:not([docked]) {
 
     body>aside:has(~ main)>md-dialog[right][data-closing],
     body>aside:has(~ main)>md-dialog[order][data-closing],
-    body>aside:has(~ main)>md-dialog:is([detector], [qr], [payment], [order-items], [qr-designer], [toolbar]):not([center])[data-closing],
+    body>aside:has(~ main)>md-dialog:is([detector], [qr], [payment][docked], [order-items][docked], [qr-designer], [toolbar])[data-closing],
     body>main~aside>md-dialog:is([terminal], [right])[data-closing] {
         animation: slide-out-right 220ms cubic-bezier(0.3, 0, 0.8, 0.15) forwards;
     }
 
     body>aside:has(~ main)>md-dialog[right][open],
     body>aside:has(~ main)>md-dialog[order][open],
-    body>aside:has(~ main)>md-dialog:is([detector], [qr], [payment], [order-items], [qr-designer], [toolbar]):not([center])[open],
+    body>aside:has(~ main)>md-dialog:is([detector], [qr], [payment][docked], [order-items][docked], [qr-designer], [toolbar])[open],
     body>main~aside>md-dialog:is([terminal], [right])[open] {
         animation: slide-in-right 320ms cubic-bezier(0.05, 0.7, 0.1, 1) forwards;
     }
@@ -293,7 +293,7 @@ body>main~aside>md-dialog:not([docked]) {
     }
 
     /* ?�N????�N�???�NZN�?�N? ?�?�???�N? ?�?????????�N? ???�???�?�N? a�� ?????�???�N? ??N�N???N�?� 100dvh */
-    body:not(:has(> aside:not(main ~ aside) > nav))>aside:has(~ main)>md-dialog:not([right], [profile], [bottom], [center]),
+    body:not(:has(> aside:not(main ~ aside) > nav))>aside:has(~ main)>md-dialog:is([left], [landing], [chat], [docs]),
     body>aside:has(~ main)>md-dialog[left],
     body>aside:has(~ main)>md-dialog:is([chat], [docs]) {
         position: fixed;
@@ -313,13 +313,13 @@ body>main~aside>md-dialog:not([docked]) {
         --md-dialog-container-max-block-size: 100dvh;
     }
 
-    body:not(:has(> aside:not(main ~ aside) > nav))>aside:has(~ main)>md-dialog:not([right], [profile], [bottom], [center])[open],
+    body:not(:has(> aside:not(main ~ aside) > nav))>aside:has(~ main)>md-dialog:is([left], [landing], [chat], [docs])[open],
     body>aside:has(~ main)>md-dialog[left][open],
     body>aside:has(~ main)>md-dialog:is([chat], [docs])[open] {
         animation: slide-in-left 320ms cubic-bezier(0.05, 0.7, 0.1, 1) forwards;
     }
 
-    body:not(:has(> aside:not(main ~ aside) > nav))>aside:has(~ main)>md-dialog:not([right], [profile], [bottom], [center])[data-closing],
+    body:not(:has(> aside:not(main ~ aside) > nav))>aside:has(~ main)>md-dialog:is([left], [landing], [chat], [docs])[data-closing],
     body>aside:has(~ main)>md-dialog[left][data-closing],
     body>aside:has(~ main)>md-dialog:is([chat], [docs])[data-closing] {
         animation: slide-out-left 220ms cubic-bezier(0.3, 0, 0.8, 0.15) forwards;
@@ -333,7 +333,7 @@ body>main~aside>md-dialog:not([docked]) {
 @media screen and (min-width: 840px) {
 
     /* ?�N????�N�???�NZN�?�N? ?�?????????�N? N?N�??N�???� N? N??�???????? ?�?�???????? ??N�?�N? (left: 0) */
-    body>aside:has(~ main)>md-dialog {
+    body>aside:has(~ main)>md-dialog:is([left], [right], [bottom], [docked], [profile], [map-controls], [landing], [chat], [docs], [order], [detector], [qr], [qr-designer], [toolbar]) {
         position: fixed;
         top: 0;
         bottom: 0;
@@ -367,7 +367,7 @@ body>main~aside>md-dialog:not([docked]) {
         --md-dialog-container-max-block-size: 85dvh;
     }
 
-    body>aside:has(~ main)>md-dialog[data-closing]:not([docked]) {
+    body>aside:has(~ main)>md-dialog:is([left], [right], [bottom], [docked], [profile], [map-controls], [landing], [chat], [docs], [order], [detector], [qr], [qr-designer], [toolbar])[data-closing]:not([docked]) {
         animation: slide-out-left 220ms cubic-bezier(0.3, 0, 0.8, 0.15) forwards;
     }
 
@@ -412,7 +412,7 @@ body>main~aside>md-dialog:not([docked]) {
         --md-dialog-container-max-block-size: calc(100dvh - 32px);
     }
 
-    body>aside:has(~ main)>md-dialog[open]:not([docked]) {
+    body>aside:has(~ main)>md-dialog:is([left], [right], [bottom], [docked], [profile], [map-controls], [landing], [chat], [docs], [order], [detector], [qr], [qr-designer], [toolbar])[open]:not([docked]) {
         animation: slide-in-left 320ms cubic-bezier(0.05, 0.7, 0.1, 1) forwards;
     }
 
@@ -473,7 +473,7 @@ body>main~aside>md-dialog:not([docked]) {
     }
 
     /* Landing Layout Mode: ???� ???�N???N�?????� ?????�???�N??????� ???�??NZ ???�???????�N�???? N???N�N�N�?? */
-    body:has(> header[landing])>aside:has(~ main)>md-dialog:not([profile], [center]) {
+    body:has(> header[landing])>aside:has(~ main)>md-dialog([profile]) {
         display: none;
     }
 
@@ -484,10 +484,10 @@ body>main~aside>md-dialog:not([docked]) {
 }
 
 /* ==========================================================================
-   Center Modal Dialogs inside First Aside (body > aside:has(~ main) > md-dialog[center])
+   Default Center Modal Dialogs inside First Aside (no sheet attribute needed)
    Supports popup-over-popup stacking above left/right/bottom sheets (z-index: 1002+)
    ========================================================================== */
-body>aside:has(~ main)>md-dialog[center] {
+body>aside:has(~ main)>md-dialog:not([left], [right], [bottom], [docked], [profile], [map-controls], [landing], [chat], [docs], [order], [detector], [qr], [qr-designer], [toolbar]) {
     position: fixed;
     inset: 0;
     margin: auto;
@@ -504,17 +504,17 @@ body>aside:has(~ main)>md-dialog[center] {
     --md-dialog-container-max-block-size: calc(100dvh - var(--md-sys-spacing-6, 24px));
 }
 
-body>aside:has(~ main)>md-dialog[center][open],
-body>aside:has(~ main)>md-dialog[center][data-closing] {
+body>aside:has(~ main)>md-dialog:not([left], [right], [bottom], [docked], [profile], [map-controls], [landing], [chat], [docs], [order], [detector], [qr], [qr-designer], [toolbar])[open],
+body>aside:has(~ main)>md-dialog:not([left], [right], [bottom], [docked], [profile], [map-controls], [landing], [chat], [docs], [order], [detector], [qr], [qr-designer], [toolbar])[data-closing] {
     animation: none;
 }
 
-body>aside:has(~ main)>md-dialog[center]:is([large], [wide]) {
+body>aside:has(~ main)>md-dialog:not([left], [right], [bottom], [docked], [profile], [map-controls], [landing], [chat], [docs], [order], [detector], [qr], [qr-designer], [toolbar]):is([large], [wide]) {
     width: min(760px, calc(100vw - var(--md-sys-spacing-6, 24px)));
     max-width: min(760px, calc(100vw - var(--md-sys-spacing-6, 24px)));
     --md-dialog-container-max-inline-size: min(760px, calc(100vw - var(--md-sys-spacing-6, 24px)));
 }
 
-body>aside:has(~ main)>md-dialog[center] ~ md-dialog[center] {
+body>aside:has(~ main)>md-dialog:not([left], [right], [bottom], [docked], [profile], [map-controls], [landing], [chat], [docs], [order], [detector], [qr], [qr-designer], [toolbar]) ~ md-dialog:not([left], [right], [bottom], [docked], [profile], [map-controls], [landing], [chat], [docs], [order], [detector], [qr], [qr-designer], [toolbar]) {
     z-index: 1003;
 }
