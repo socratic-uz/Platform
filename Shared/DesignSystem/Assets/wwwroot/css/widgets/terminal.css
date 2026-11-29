@@ -485,3 +485,51 @@ aside > md-dialog[terminal] > footer[slot="actions"] {
         grid-template-columns: minmax(0, 1fr);
     }
 }
+
+@media print {
+body:has(main[terminal]) {
+        display: block;
+        background: transparent;
+    }
+
+body:has(main[terminal]) > header,
+    body:has(main[terminal]) > aside:has(~ main),
+    body:has(main[terminal]) > main,
+    body:has(main[terminal]) > footer,
+    aside > md-dialog[terminal] > header[slot="headline"],
+    aside > md-dialog[terminal] > footer[slot="actions"] {
+        display: none;
+    }
+
+body:has(main[terminal]) > main ~ aside {
+        display: block;
+        position: static;
+        width: 100%;
+        max-width: 80mm;
+        margin: 0 auto;
+    }
+
+body:has(main[terminal]) > main ~ aside > md-dialog[terminal] {
+        display: block;
+        position: static;
+        width: 100%;
+        max-width: 80mm;
+        height: auto;
+        max-height: none;
+        overflow: visible;
+        background: transparent;
+    }
+
+aside > md-dialog[terminal] > section[slot="content"] {
+        padding: 0;
+        overflow: visible;
+        max-height: none;
+    }
+
+aside > md-dialog[terminal] article[invoice] {
+        max-width: 80mm;
+        padding: 0;
+        background: transparent;
+        border-radius: 0;
+    }
+}

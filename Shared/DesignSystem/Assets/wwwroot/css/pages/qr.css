@@ -210,13 +210,22 @@ main[qr] > section > section:has(> article) > article {
 }
 
 @media print {
-body > aside,
-    header[qr],
-    main[qr] > section {
+body:has(main[qr]) > header,
+    body:has(main[qr]) > aside,
+    body:has(main[qr]) > footer,
+    main[qr] > section,
+    main[qr] > md-fab {
         display: none;
     }
 
+main[qr] {
+        padding: 0;
+        min-height: 0;
+        background: transparent;
+    }
+
 main[qr] > aside {
+        display: grid;
         grid-template-columns: repeat(auto-fill, minmax(60mm, 1fr));
         gap: 10mm;
         padding: 10mm;

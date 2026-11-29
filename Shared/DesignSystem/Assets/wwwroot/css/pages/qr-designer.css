@@ -171,3 +171,33 @@ main[qr-designer]>header>nav {
         grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
     }
 }
+
+@media print {
+body:has(main[qr-designer]) > header,
+    body:has(main[qr-designer]) > aside,
+    body:has(main[qr-designer]) > footer,
+    main[qr-designer] > header,
+    main[qr-designer] > article > header,
+    main[qr-designer] > article > footer,
+    main[qr-designer] > md-fab {
+        display: none;
+    }
+
+main[qr-designer] {
+        padding: 0;
+        min-height: 0;
+        background: transparent;
+        place-items: center;
+    }
+
+main[qr-designer] > article {
+        padding: 0;
+        background: transparent;
+        box-shadow: none;
+    }
+
+main[qr-designer] > article > figure {
+        padding: 0;
+        background: transparent;
+    }
+}
