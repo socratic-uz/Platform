@@ -30,7 +30,7 @@ main[payment] > section:last-of-type {
 }
 
 main[payment]>section:last-of-type>h2 {
-    font-size: 1.25rem;
+    font-size: clamp(0.9375rem, 1.5vw, 1.25rem);
     font-weight: 700;
     color: var(--md-sys-color-on-surface);
 }

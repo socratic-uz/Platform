@@ -233,11 +233,11 @@ main[landing]>section>article>section>mark {
     align-items: center;
     width: fit-content;
     max-width: 100%;
-    padding: 0.35rem 0.85rem;
+    padding: 0.3rem 0.65rem;
     border-radius: 9999px;
     background: color-mix(in srgb, var(--landing-surface) 80%, transparent);
     color: var(--md-sys-color-primary);
-    font-size: 0.825rem;
+    font-size: clamp(0.6875rem, 1.5vw, 0.825rem);
     font-weight: 600;
     letter-spacing: 0.04em;
     text-transform: uppercase;
@@ -253,7 +253,7 @@ main[landing]>section>article>section>mark:has(> :nth-child(3)) {
 }
 
 main[landing]>section>header>hgroup>h2 {
-    font-size: clamp(2rem, 4vw, 3rem);
+    font-size: clamp(1.375rem, 3.5vw, 3rem);
     font-weight: 800;
     line-height: 1.2;
     letter-spacing: -0.02em;
@@ -325,7 +325,7 @@ main[landing]>section:nth-of-type(1)>section:first-of-type>article:first-child {
 main[landing]>section:nth-of-type(1)>section:first-of-type>article:first-child>h1 {
     display: grid;
     gap: 0.35rem;
-    font-size: clamp(2.5rem, 5vw, 4.25rem);
+    font-size: clamp(1.75rem, 4.5vw, 4.25rem);
     font-weight: 800;
     line-height: 1.15;
     letter-spacing: -0.03em;
@@ -342,7 +342,7 @@ main[landing]>section:nth-of-type(1)>section:first-of-type>article:first-child>h
 }
 
 main[landing]>section:nth-of-type(1)>section:first-of-type>article:first-child>p {
-    font-size: clamp(1.05rem, 1.8vw, 1.25rem);
+    font-size: clamp(0.9375rem, 1.8vw, 1.25rem);
     line-height: 1.6;
     color: var(--landing-text-sub);
     max-width: 580px;
@@ -766,7 +766,7 @@ main[landing]>section:nth-of-type(5)>section:first-of-type>article>p {
 
 main[landing]>section:nth-of-type(5)>section:first-of-type>article>menu {
     gap: var(--md-sys-spacing-1);
-    font-size: 0.825rem;
+    font-size: clamp(0.6875rem, 1.5vw, 0.825rem);
     color: var(--landing-text-muted);
 }
 
