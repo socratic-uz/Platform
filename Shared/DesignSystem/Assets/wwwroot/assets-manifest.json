@@ -228,8 +228,8 @@
     },
     {
       "url": "_content/Assets/css/pages/detector.css",
-      "size": 13920,
-      "hash": "sha256-1f34c4fefc1e"
+      "size": 13953,
+      "hash": "sha256-551e5f49611c"
     },
     {
       "url": "_content/Assets/css/pages/docs.css",
@@ -288,8 +288,8 @@
     },
     {
       "url": "_content/Assets/css/pages/qr-designer.css",
-      "size": 4228,
-      "hash": "sha256-8f57195f8d18"
+      "size": 4660,
+      "hash": "sha256-4d4d87ddd7c9"
     },
     {
       "url": "_content/Assets/css/pages/qr.css",
@@ -298,8 +298,8 @@
     },
     {
       "url": "_content/Assets/css/pages/seat-designer.css",
-      "size": 4200,
-      "hash": "sha256-de15f27c6ac3"
+      "size": 4616,
+      "hash": "sha256-c4f0bda8076c"
     },
     {
       "url": "_content/Assets/css/pages/terminal.css",

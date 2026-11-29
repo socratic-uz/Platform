@@ -104,6 +104,10 @@ aside>md-dialog[toolbar]>section[slot="content"]>fieldset>menu {
     gap: 0.5rem;
 }
 
+aside>md-dialog[toolbar]>section[slot="content"]>fieldset:first-of-type>menu {
+    grid-template-columns: minmax(0, 1fr);
+}
+
 aside>md-dialog[toolbar]>section[slot="content"]>aside[card] {
     grid-template-columns: auto minmax(0, 1fr);
     gap: 0.75rem;
@@ -132,7 +136,7 @@ aside>md-dialog[toolbar]>section[slot="content"]>aside[card]>md-icon {
 @media screen and (max-width: 839.98px) {
 main[seat-designer] {
         gap: 1.25rem;
-        padding: 1.25rem 1rem;
+        padding: 1.25rem 1rem calc(var(--aside-bar-h, 60px) + env(safe-area-inset-bottom, 0px) + 72px);
         padding-right: max(1rem, env(safe-area-inset-right, 0px));
         padding-left: max(1rem, env(safe-area-inset-left, 0px));
     }
@@ -144,5 +148,13 @@ main[seat-designer]>header {
 main[seat-designer]>header>nav {
         overflow-x: auto;
         scrollbar-width: none;
+    }
+}
+
+@media screen and (max-width: 599.98px) {
+main[seat-designer]>header>nav {
+        grid-auto-flow: row;
+        grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+        overflow-x: visible;
     }
 }

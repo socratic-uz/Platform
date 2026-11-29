@@ -24,24 +24,27 @@
                    ValueChanged=@OnHexTextChangedAsync
                    ValueExpression=@(() => RawHexValue) />
 
-        <IconButton Disabled=@Disabled
+        <IconButton Icon=@(isCopied ? Check : ContentCopy)
+                    Disabled=@Disabled
                     AriaLabel=@(isCopied ? L[ColorPickerCopied] : L[ColorPickerCopyHex])
-                    OnClick=@CopyColorAsync>@(isCopied ? Check : ContentCopy)</IconButton>
+                    OnClick=@CopyColorAsync />
 
         @if (ShowPresets)
         {
-            <IconButton Disabled=@Disabled
+            <IconButton Icon=@Palette
+                        Disabled=@Disabled
                         Selected=@isPaletteOpen
                         Toggle=@true
                         AriaLabel=@L[ColorPickerPalettePresets]
-                        OnClick=@TogglePalette>@Palette</IconButton>
+                        OnClick=@TogglePalette />
         }
 
         @if (HasValue)
         {
-            <IconButton Disabled=@Disabled
+            <IconButton Icon=@Close
+                        Disabled=@Disabled
                         AriaLabel=@L[ColorPickerResetColor]
-                        OnClick=@Clear>@Close</IconButton>
+                        OnClick=@Clear />
         }
     </section>
 }

@@ -75,6 +75,13 @@ main[qr-designer]>article>figure {
     background: var(--md-sys-color-surface-container-lowest);
 }
 
+main[qr-designer]>article>figure>svg {
+    display: block;
+    width: min(100%, 280px);
+    height: auto;
+    aspect-ratio: 1 / 1;
+}
+
 main[qr-designer]>article>header {
     grid-template-columns: minmax(0, 1fr) auto;
     gap: 1rem;
@@ -113,9 +120,18 @@ main[qr-designer]>article>footer>md-icon {
     font-size: 1.1rem;
 }
 
+main[qr-designer]>article>md-icon {
+    width: 160px;
+    height: 160px;
+    color: var(--md-sys-color-on-surface-variant);
+    font-size: 160px;
+    opacity: 0.35;
+}
+
 aside>md-dialog[qr-designer]>section[slot="content"] {
     gap: 1.25rem;
     align-content: start;
+    padding-bottom: var(--md-sys-spacing-6);
 }
 
 aside>md-dialog[qr-designer]>section[slot="content"]>fieldset {
@@ -141,7 +157,7 @@ aside>md-dialog[qr-designer]>section[slot="content"]>fieldset>label {
 @media screen and (max-width: 839.98px) {
 main[qr-designer] {
         gap: 1.25rem;
-        padding: 1.25rem 1rem;
+        padding: 1.25rem 1rem calc(var(--aside-bar-h, 60px) + env(safe-area-inset-bottom, 0px) + 72px);
         padding-right: max(1rem, env(safe-area-inset-right, 0px));
         padding-left: max(1rem, env(safe-area-inset-left, 0px));
     }
