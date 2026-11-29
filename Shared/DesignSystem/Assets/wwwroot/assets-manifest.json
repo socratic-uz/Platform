@@ -228,8 +228,8 @@
     },
     {
       "url": "_content/Assets/css/pages/detector.css",
-      "size": 13891,
-      "hash": "sha256-ddf53bccda94"
+      "size": 13920,
+      "hash": "sha256-1f34c4fefc1e"
     },
     {
       "url": "_content/Assets/css/pages/docs.css",
@@ -253,8 +253,8 @@
     },
     {
       "url": "_content/Assets/css/pages/landing.css",
-      "size": 49489,
-      "hash": "sha256-483012d12097"
+      "size": 49467,
+      "hash": "sha256-236a12fabbb5"
     },
     {
       "url": "_content/Assets/css/pages/map.css",
@@ -273,8 +273,8 @@
     },
     {
       "url": "_content/Assets/css/pages/payment.css",
-      "size": 9321,
-      "hash": "sha256-519dbf0d153a"
+      "size": 9647,
+      "hash": "sha256-dee51a927406"
     },
     {
       "url": "_content/Assets/css/pages/player.css",

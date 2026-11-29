@@ -292,6 +292,22 @@ footer[payment] {
 }
 
 @media (max-width: 599.98px) {
+header[payment] > nav {
+        min-inline-size: 0;
+    }
+
+header[payment] > nav > h1 {
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+header[payment] > md-outlined-button,
+header[payment] > md-filled-button {
+        min-inline-size: 40px;
+        padding-inline: 12px;
+    }
+
 header[payment] > md-outlined-button > span,
 header[payment] > md-filled-button > span {
         display: none;

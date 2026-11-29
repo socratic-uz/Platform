@@ -1404,9 +1404,8 @@ mark>span:first-child {
 }
 
 mark>span:last-child {
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
+    white-space: normal;
+    overflow-wrap: anywhere;
 }
 
 mark>md-icon {

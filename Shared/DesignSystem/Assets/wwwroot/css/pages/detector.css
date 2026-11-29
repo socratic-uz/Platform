@@ -60,7 +60,7 @@ main[detector] > article > figure > figure > section > span {
     border: 2px solid color-mix(in srgb, var(--md-sys-color-primary) 90%, transparent);
     border-radius: var(--md-sys-shape-corner-small);
     background: color-mix(in srgb, var(--md-sys-color-primary) 8%, transparent);
-    box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.25);
+    box-shadow: 0 0 0 1px rgb(from var(--md-sys-color-scrim) r g b / 0.25);
     transition: left 180ms ease-out, top 180ms ease-out, width 180ms ease-out, height 180ms ease-out;
     pointer-events: none;
     left: var(--x);
