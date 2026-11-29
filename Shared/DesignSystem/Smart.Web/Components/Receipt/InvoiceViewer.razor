@@ -70,11 +70,11 @@
 
     <table totals>
         <tr>
-            <td>@L[VatIncluded]:</td>
+            <td>@($"{L[VatIncluded].Value.TrimEnd(':')}:")</td>
             <td>@vat.ToString("N0") @L[Common.CurrencyUzs]</td>
         </tr>
         <tr>
-            <td>@L[Receipt.InvoiceTotalToPay]:</td>
+            <td>@($"{L[Receipt.InvoiceTotalToPay].Value.TrimEnd(':')}:")</td>
             <td>@total.ToString("N0") @L[Common.CurrencyUzs]</td>
         </tr>
     </table>

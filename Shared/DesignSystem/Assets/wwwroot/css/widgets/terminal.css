@@ -320,10 +320,11 @@ aside > md-dialog[terminal] > header[slot="headline"] > md-tabs {
 aside > md-dialog[terminal] > section[slot="content"] {
     align-content: start;
     min-height: 0;
+    padding: var(--md-sys-spacing-3);
 }
 
 aside > md-dialog[terminal] > footer[slot="actions"] {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
+    grid-template-columns: auto minmax(0, 1fr);
     gap: 0.75rem;
     padding-top: var(--md-sys-spacing-3);
 }

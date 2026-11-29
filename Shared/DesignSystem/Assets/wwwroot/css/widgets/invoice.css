@@ -59,7 +59,7 @@ article[invoice] > table:first-of-type > tbody > tr > td,
 article[invoice] > table:first-of-type > tr > td,
 article[receipt] > table:first-of-type > tbody > tr > td,
 article[receipt] > table:first-of-type > tr > td {
-    padding: 2px 0;
+    padding: calc(var(--md-sys-spacing-1) / 2) var(--md-sys-spacing-1);
 }
 
 article[invoice] > table:last-of-type,
@@ -98,12 +98,12 @@ article[receipt] > table:nth-of-type(2) > thead > tr > th {
     font-weight: 700;
     font-size: 0.7rem;
     text-transform: uppercase;
-    padding: 6px 0;
+    padding: var(--md-sys-spacing-1) var(--md-sys-spacing-1);
 }
 
 article[invoice] > table:nth-of-type(2) > tbody > tr > td,
 article[receipt] > table:nth-of-type(2) > tbody > tr > td {
-    padding: 6px 0;
+    padding: var(--md-sys-spacing-1) var(--md-sys-spacing-1);
 }
 
 article[invoice] > table:nth-of-type(2) > tbody > tr:hover,

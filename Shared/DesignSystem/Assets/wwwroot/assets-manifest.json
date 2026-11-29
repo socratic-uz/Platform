@@ -18,8 +18,8 @@
     },
     {
       "url": "_content/Assets/css/components/color-picker.css",
-      "size": 1437,
-      "hash": "sha256-ea90bca15331"
+      "size": 1705,
+      "hash": "sha256-c4b840e92a68"
     },
     {
       "url": "_content/Assets/css/components/counter.css",
@@ -73,8 +73,8 @@
     },
     {
       "url": "_content/Assets/css/components/smart-form.css",
-      "size": 2587,
-      "hash": "sha256-5f4d43f0ce4b"
+      "size": 2795,
+      "hash": "sha256-edef7f46259e"
     },
     {
       "url": "_content/Assets/css/components/smart-grid.css",
@@ -118,13 +118,13 @@
     },
     {
       "url": "_content/Assets/css/foundations/drawer.css",
-      "size": 23198,
-      "hash": "sha256-4607efa4cd31"
+      "size": 22363,
+      "hash": "sha256-109bf7ab4e04"
     },
     {
       "url": "_content/Assets/css/foundations/footer.css",
-      "size": 5735,
-      "hash": "sha256-fb44e44b9341"
+      "size": 5575,
+      "hash": "sha256-19292c53904a"
     },
     {
       "url": "_content/Assets/css/foundations/forms.css",
@@ -288,8 +288,8 @@
     },
     {
       "url": "_content/Assets/css/pages/qr-designer.css",
-      "size": 4660,
-      "hash": "sha256-4d4d87ddd7c9"
+      "size": 4664,
+      "hash": "sha256-c12ad9463967"
     },
     {
       "url": "_content/Assets/css/pages/qr.css",
@@ -298,8 +298,8 @@
     },
     {
       "url": "_content/Assets/css/pages/seat-designer.css",
-      "size": 4616,
-      "hash": "sha256-c4f0bda8076c"
+      "size": 4652,
+      "hash": "sha256-a8d37ee9d393"
     },
     {
       "url": "_content/Assets/css/pages/terminal.css",
@@ -693,8 +693,8 @@
     },
     {
       "url": "_content/Assets/css/widgets/invoice.css",
-      "size": 4031,
-      "hash": "sha256-d255f327cf4b"
+      "size": 4167,
+      "hash": "sha256-e7eb2cb9e580"
     },
     {
       "url": "_content/Assets/css/widgets/kanban.css",
@@ -748,8 +748,8 @@
     },
     {
       "url": "_content/Assets/css/widgets/terminal.css",
-      "size": 13369,
-      "hash": "sha256-708982322616"
+      "size": 13396,
+      "hash": "sha256-bf0732f3dc90"
     },
     {
       "url": "_content/Assets/fonts/MaterialSymbolsOutlined/Material-Symbols-Outlined.woff2",

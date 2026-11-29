@@ -5,7 +5,7 @@
 
 section[color-picker],
 section[color-picker-compact] {
-    grid-template-columns: var(--md-sys-touch-target-min) minmax(72px, 1fr) repeat(3, auto);
+    grid-template-columns: var(--md-sys-touch-target-min) minmax(calc(var(--md-sys-touch-target-min) * 2.5), 1fr) repeat(3, auto);
     align-items: center;
     gap: var(--md-sys-spacing-1);
     position: relative;
