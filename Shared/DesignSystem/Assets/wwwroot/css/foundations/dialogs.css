@@ -21,10 +21,6 @@ md-dialog {
     --md-dialog-container-max-block-size: calc(100dvh - var(--md-sys-spacing-6, 24px));
 }
 
-body>md-dialog[open] {
-    z-index: 1002;
-}
-
 /* --------------------------------------------------------------------------
    3. Headline Slot & Header Landmark
    -------------------------------------------------------------------------- */

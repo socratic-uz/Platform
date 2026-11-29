@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Socratic Design System â€” COMPONENTS / color-picker.css
+   Socratic Design System — COMPONENTS / color-picker.css
    Color Picker Compact & Popover (section[color-picker], section[color-picker-compact])
    ========================================================================== */
 
@@ -23,23 +23,23 @@ section[color-picker-compact] > input {
     cursor: pointer;
 }
 
-md-dialog[color-picker] > div:first-child,
-md-dialog[color-picker-popover] > div:first-child {
+md-dialog[color-picker] > header[slot="headline"],
+md-dialog[color-picker-popover] > header[slot="headline"] {
     grid-template-columns: minmax(0, 1fr) auto;
     align-items: center;
     gap: var(--space-sm);
 }
 
-md-dialog[color-picker] > div:last-child,
-md-dialog[color-picker-popover] > div:last-child {
-    grid-template-columns: minmax(0, 1fr) auto;
-    align-items: center;
-    gap: var(--space-sm);
-}
-
-md-dialog[color-picker] > div:nth-child(2) > menu,
-md-dialog[color-picker-popover] > div:nth-child(2) > menu {
-    grid-template-columns: repeat(auto-fill, minmax(44px, 1fr));
+md-dialog[color-picker] > section[slot="content"] > menu,
+md-dialog[color-picker-popover] > section[slot="content"] > menu {
+    grid-template-columns: repeat(auto-fill, minmax(48px, 1fr));
     grid-auto-flow: row;
     gap: var(--space-xs);
+}
+
+md-dialog[color-picker] > footer[slot="actions"],
+md-dialog[color-picker-popover] > footer[slot="actions"] {
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: var(--space-sm);
 }
