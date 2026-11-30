@@ -1,9 +1,9 @@
 @namespace Shared.Layout
 @using Material.Web
 
-@if (!string.IsNullOrEmpty(Height) || !string.IsNullOrEmpty(Width))
+@if (ProductImage || FillWidth)
 {
-    <span skeleton style=@GetCustomStyle() @attributes=@AdditionalAttributes></span>
+    <span skeleton product-image=@ProductImage fill-width=@FillWidth @attributes=@AdditionalAttributes></span>
 }
 else
 {
@@ -13,24 +13,24 @@ else
             @if (Type == "card")
             {
                 <article>
-                    <figure style="height: 140px; border-radius: var(--md-sys-shape-corner-medium);"></figure>
-                    <section style="display: grid; gap: 8px; align-content: space-between;">
-                        <span style="width: 70%; height: 18px;"></span>
-                        <span style="width: 90%;"></span>
-                        <section style="display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center;">
-                            <span style="width: 40%; height: 20px;"></span>
-                            <span style="width: 80px; height: 36px; border-radius: 18px;"></span>
+                    <figure card-image></figure>
+                    <section card-lines>
+                        <span line-wide></span>
+                        <span line-full></span>
+                        <section card-footer>
+                            <span line-price></span>
+                            <span line-action></span>
                         </section>
                     </section>
                 </article>
             }
             else if (Type == "list")
             {
-                <article style="display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 12px; align-items: center; padding: 12px;">
+                <article list-item>
                     <figure circle></figure>
-                    <section style="display: grid; gap: 8px;">
-                        <span style="width: 70%; height: 18px;"></span>
-                        <span style="width: 90%;"></span>
+                    <section list-lines>
+                        <span line-wide></span>
+                        <span line-full></span>
                     </section>
                 </article>
             }

@@ -3,11 +3,21 @@
    Skeleton Loading State ([skeleton])
    ========================================================================== */
 
+span[skeleton] {
+    display: block;
+}
+
 [skeleton] {
     position: relative;
     border-radius: var(--md-sys-shape-corner-medium);
     background: var(--md-sys-color-surface-container);
     overflow: hidden;
+}
+
+[skeleton] > span {
+    height: 1rem;
+    margin-bottom: 0.5rem;
+    border-radius: var(--md-sys-shape-corner-extra-small);
 }
 
 [skeleton] > span {
@@ -22,6 +32,26 @@
     border-radius: 50%;
 }
 
+[skeleton] span[line-action] {
+    width: 80px;
+    height: 36px;
+    border-radius: 18px;
+}
+
+[skeleton] span[line-full] {
+    width: 90%;
+}
+
+[skeleton] span[line-price] {
+    width: 40%;
+    height: 20px;
+}
+
+[skeleton] span[line-wide] {
+    width: 70%;
+    height: 18px;
+}
+
 [skeleton]::after {
     position: absolute;
     inset: 0;
@@ -34,4 +64,55 @@
     transform: translateX(-100%);
     animation: m3-shimmer 1.8s var(--md-sys-motion-easing-expressive-standard) infinite;
     content: '';
+}
+
+[skeleton]::after {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        transparent 0%,
+        rgb(from var(--md-sys-color-surface-container-highest) r g b / 0.45) 50%,
+        transparent 100%
+    );
+    transform: translateX(-100%);
+    animation: m3-shimmer 1.8s var(--md-sys-motion-easing-expressive-standard) infinite;
+    content: '';
+}
+
+[skeleton][fill-width] {
+    width: 100%;
+}
+
+[skeleton][product-image] {
+    height: 400px;
+}
+
+[skeleton][type="card"] > article > figure[card-image] {
+    height: 140px;
+    border-radius: var(--md-sys-shape-corner-medium);
+}
+
+[skeleton][type="card"] > article > section[card-lines],
+[skeleton][type="list"] > article > section[list-lines] {
+    display: grid;
+    gap: 8px;
+}
+
+[skeleton][type="card"] > article > section[card-lines] {
+    align-content: space-between;
+}
+
+[skeleton][type="card"] > article > section[card-lines] > section[card-footer] {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+}
+
+[skeleton][type="list"] > article[list-item] {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 12px;
+    align-items: center;
+    padding: 12px;
 }

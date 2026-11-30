@@ -8,7 +8,6 @@ public partial class MarkdownSection : ComponentBase
 {
     [Parameter] public string? Id { get; set; }
     [Parameter] public string? Class { get; set; }
-    [Parameter] public string? Style { get; set; }
     [Parameter(CaptureUnmatchedValues = true)] public IReadOnlyDictionary<string, object>? AdditionalAttributes { get; set; }
     private IJSObjectReference _jsModule = default!;
     private string ComputeClass() => string.IsNullOrWhiteSpace(Class) ? "markdown-body" : $"markdown-body {Class}";

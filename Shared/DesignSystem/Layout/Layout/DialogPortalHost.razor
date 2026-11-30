@@ -1,7 +1,6 @@
 @namespace Shared.Layout
-@using Material.Web.Services
 @implements IDisposable
-@inject DialogPortalService Portal
+@using Material.Web.Services
 
 <CascadingValue Name="IsPortalRender" Value=@true IsFixed=@true>
     @foreach (var entry in Portal.Entries)
@@ -12,28 +11,3 @@
         }
     }
 </CascadingValue>
-
-@code {
-    protected override void OnInitialized()
-    {
-        Portal.RegisterHost();
-        Portal.Changed += OnPortalChanged;
-    }
-
-    private async void OnPortalChanged()
-    {
-        try
-        {
-            await InvokeAsync(StateHasChanged);
-        }
-        catch (ObjectDisposedException)
-        {
-        }
-    }
-
-    public void Dispose()
-    {
-        Portal.Changed -= OnPortalChanged;
-        Portal.UnregisterHost();
-    }
-}

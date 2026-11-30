@@ -11,24 +11,25 @@
 
 @keyframes avatarPulse {
     0% {
-        box-shadow: 0 0 0 0 var(--md-sys-color-primary-container);
+        transform: scale(1);
+        opacity: 1;
     }
     70% {
-        box-shadow: 0 0 0 20px transparent;
+        transform: scale(1.05);
+        opacity: 0.85;
     }
     100% {
-        box-shadow: 0 0 0 0 transparent;
+        transform: scale(1);
+        opacity: 1;
     }
 }
 
 @keyframes bboxPulse {
     from {
-        box-shadow: 0 0 8px var(--md-sys-color-primary-container);
-        border-color: var(--md-sys-color-primary);
+        opacity: 0.8;
     }
     to {
-        box-shadow: 0 0 16px var(--md-sys-color-primary);
-        border-color: var(--md-sys-color-primary);
+        opacity: 1;
     }
 }
 

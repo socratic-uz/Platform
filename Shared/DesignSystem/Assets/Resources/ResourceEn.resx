@@ -5269,4 +5269,131 @@
   <data name="Apartment" xml:space="preserve">
     <value>Apartment / Office</value>
   </data>
+  <data name="DetectionControls" xml:space="preserve">
+    <value>Detection controls</value>
+  </data>
+  <data name="SmartFormRenderFieldError" xml:space="preserve">
+    <value>Unable to render field '{0}': {1}</value>
+  </data>
+  <data name="SmartFormCannotCreateType" xml:space="preserve">
+    <value>Unable to create an instance of {0}</value>
+  </data>
+  <data name="SmartFormCheckboxReadError" xml:space="preserve">
+    <value>Unable to read the value for checkbox '{0}'</value>
+  </data>
+  <data name="SmartFormEnumFallback" xml:space="preserve">
+    <value>Unable to display '{0}' as chips; using a select control instead</value>
+  </data>
+  <data name="SmartFormEnumInvalidType" xml:space="preserve">
+    <value>'{0}' is not an enum type</value>
+  </data>
+  <data name="SmartFormSmartCheckboxFallback" xml:space="preserve">
+    <value>Unable to display '{0}' as smart checkboxes; using a select control instead</value>
+  </data>
+  <data name="SmartFormEnumRenderError" xml:space="preserve">
+    <value>Unable to render the enum selector for '{0}'</value>
+  </data>
+  <data name="Vision_PageTitle" xml:space="preserve"><value>AI detector and stream processor</value></data>
+  <data name="Vision_Title" xml:space="preserve"><value>AI Detector</value></data>
+  <data name="Vision_Controls" xml:space="preserve"><value>Detection controls</value></data>
+  <data name="Vision_StreamModes" xml:space="preserve"><value>Stream modes</value></data>
+  <data name="Vision_Webcam" xml:space="preserve"><value>Webcam</value></data>
+  <data name="Vision_FaceId" xml:space="preserve"><value>Face ID</value></data>
+  <data name="Vision_Support" xml:space="preserve"><value>Support</value></data>
+  <data name="Vision_Call" xml:space="preserve"><value>Call</value></data>
+  <data name="Vision_CameraRationale" xml:space="preserve"><value>Camera access is used only for AI object detection and Face ID biometrics. Video is processed locally and securely.</value></data>
+  <data name="Vision_WebcamControls" xml:space="preserve"><value>Webcam controls</value></data>
+  <data name="Vision_WebcamActive" xml:space="preserve"><value>Webcam active</value></data>
+  <data name="Vision_Stopped" xml:space="preserve"><value>Stopped</value></data>
+  <data name="Vision_CameraDevice" xml:space="preserve"><value>Camera device</value></data>
+  <data name="Vision_StartWebcam" xml:space="preserve"><value>Start webcam</value></data>
+  <data name="Vision_Stop" xml:space="preserve"><value>Stop</value></data>
+  <data name="Vision_CaptureFrame" xml:space="preserve"><value>Capture frame</value></data>
+  <data name="Vision_FaceIdBiometrics" xml:space="preserve"><value>Face ID biometrics</value></data>
+  <data name="Vision_FaceScannerActive" xml:space="preserve"><value>Face scanner active</value></data>
+  <data name="Vision_ScannerStopped" xml:space="preserve"><value>Scanner stopped</value></data>
+  <data name="Vision_RegistrationName" xml:space="preserve"><value>Registration name</value></data>
+  <data name="Vision_EnterUserName" xml:space="preserve"><value>Enter the user's name to register...</value></data>
+  <data name="Vision_MatchThresholdFormat" xml:space="preserve"><value>Match threshold ({0:F2})</value></data>
+  <data name="Vision_StartScan" xml:space="preserve"><value>Start scan</value></data>
+  <data name="Vision_StopScan" xml:space="preserve"><value>Stop scan</value></data>
+  <data name="Vision_RegisterFaceVector" xml:space="preserve"><value>Register face vector</value></data>
+  <data name="Vision_ScannerDiagnostics" xml:space="preserve"><value>Scanner diagnostics</value></data>
+  <data name="Vision_EmulatorMode" xml:space="preserve"><value>Emulator mode (no ONNX models found)</value></data>
+  <data name="Vision_FfmpegConfiguration" xml:space="preserve"><value>FFmpeg configuration</value></data>
+  <data name="Vision_FfmpegStreaming" xml:space="preserve"><value>FFmpeg streaming</value></data>
+  <data name="Vision_StreamSourceFilePath" xml:space="preserve"><value>Stream source / file path</value></data>
+  <data name="Vision_StreamSourcePlaceholder" xml:space="preserve"><value>RTSP or HTTP URL, or local file path</value></data>
+  <data name="Vision_StreamSourceHelp" xml:space="preserve"><value>Try public video stream URLs or local MP4 paths.</value></data>
+  <data name="Vision_MaxFps" xml:space="preserve"><value>Maximum FPS</value></data>
+  <data name="Vision_Format" xml:space="preserve"><value>Format</value></data>
+  <data name="Vision_Width" xml:space="preserve"><value>Width</value></data>
+  <data name="Vision_Height" xml:space="preserve"><value>Height</value></data>
+  <data name="Vision_FfmpegPathOptional" xml:space="preserve"><value>FFmpeg path (optional)</value></data>
+  <data name="Vision_FfprobePathOptional" xml:space="preserve"><value>FFprobe path (optional)</value></data>
+  <data name="Vision_StartStream" xml:space="preserve"><value>Start stream</value></data>
+  <data name="Vision_SessionConfig" xml:space="preserve"><value>Session configuration</value></data>
+  <data name="Vision_ActiveSessionId" xml:space="preserve"><value>Active session ID</value></data>
+  <data name="Vision_ConnectionStatus" xml:space="preserve"><value>Connection status</value></data>
+  <data name="Vision_ChooseRole" xml:space="preserve"><value>Choose a role</value></data>
+  <data name="Vision_Client" xml:space="preserve"><value>Client</value></data>
+  <data name="Vision_Operator" xml:space="preserve"><value>Operator</value></data>
+  <data name="Vision_ConnectSession" xml:space="preserve"><value>Connect session</value></data>
+  <data name="Vision_Disconnect" xml:space="preserve"><value>Disconnect</value></data>
+  <data name="Vision_ActiveAgents" xml:space="preserve"><value>Active agents</value></data>
+  <data name="Vision_Refresh" xml:space="preserve"><value>Refresh</value></data>
+  <data name="Vision_NoActiveAgents" xml:space="preserve"><value>No active desktop agent sessions detected.</value></data>
+  <data name="Vision_Online" xml:space="preserve"><value>Online</value></data>
+  <data name="Vision_Connect" xml:space="preserve"><value>Connect</value></data>
+  <data name="Vision_CallConfiguration" xml:space="preserve"><value>Call configuration</value></data>
+  <data name="Vision_CallRoomId" xml:space="preserve"><value>Call room ID</value></data>
+  <data name="Vision_StartVideoCall" xml:space="preserve"><value>Start video call</value></data>
+  <data name="Vision_StartAudioCall" xml:space="preserve"><value>Start audio call</value></data>
+  <data name="Vision_HangUp" xml:space="preserve"><value>Hang up</value></data>
+  <data name="Vision_WebRtcDiagnostics" xml:space="preserve"><value>WebRTC diagnostics</value></data>
+  <data name="Vision_AwaitingConnection" xml:space="preserve"><value>Awaiting connection...</value></data>
+  <data name="Vision_FfmpegDiagnostics" xml:space="preserve"><value>FFmpeg diagnostics</value></data>
+  <data name="Vision_ClearLogs" xml:space="preserve"><value>Clear logs</value></data>
+  <data name="Vision_Breadcrumb" xml:space="preserve"><value>Breadcrumb</value></data>
+  <data name="Vision_LiveDetectionPreview" xml:space="preserve"><value>Live detection preview</value></data>
+  <data name="Vision_Frames" xml:space="preserve"><value>Frames:</value></data>
+  <data name="Vision_Fps" xml:space="preserve"><value>FPS:</value></data>
+  <data name="Vision_Inference" xml:space="preserve"><value>Inference:</value></data>
+  <data name="Vision_PartnerConnected" xml:space="preserve"><value>Partner is connected</value></data>
+  <data name="Vision_RemoteOperatorWaiting" xml:space="preserve"><value>Your remote operator is waiting. Start sharing to send your screen.</value></data>
+  <data name="Vision_StartShare" xml:space="preserve"><value>Start share</value></data>
+  <data name="Vision_AwaitingOperator" xml:space="preserve"><value>Awaiting operator...</value></data>
+  <data name="Vision_OpenRoomOnOperatorPc" xml:space="preserve"><value>Open this room on the operator's PC to start communication.</value></data>
+  <data name="Vision_RemoteSupportInactive" xml:space="preserve"><value>Remote support is inactive. Select Connect to capture the stream.</value></data>
+  <data name="Vision_VoiceCallActive" xml:space="preserve"><value>Voice call active</value></data>
+  <data name="Vision_NoActiveCalls" xml:space="preserve"><value>No active calls. Select a room and start an audio or video call.</value></data>
+  <data name="Vision_StreamNotStarted" xml:space="preserve"><value>Stream not started. Configure the settings and select Start.</value></data>
+  <data name="Vision_SessionFormat" xml:space="preserve"><value>Session: {0}</value></data>
+  <data name="Vision_RoomFormat" xml:space="preserve"><value>Room: {0}</value></data>
+  <data name="Vision_DefaultCamera" xml:space="preserve"><value>Default camera</value></data>
+  <data name="Vision_DetectionOverlay" xml:space="preserve"><value>Detected objects and their bounding boxes</value></data>
+  <data name="Vision_ReadyToScan" xml:space="preserve"><value>Ready to scan a face.</value></data>
+  <data name="Vision_LivenessUnverified" xml:space="preserve"><value>Liveness: Unverified</value></data>
+  <data name="Vision_EnterUserNameFirst" xml:space="preserve"><value>Enter a user name first.</value></data>
+  <data name="Vision_ScanToRegisterUserFormat" xml:space="preserve"><value>Scan a face to register user '{0}'...</value></data>
+  <data name="Vision_NoRecognizedFaces" xml:space="preserve"><value>No recognized faces in frame.</value></data>
+  <data name="Vision_LowFaceConfidence" xml:space="preserve"><value>Low face detection confidence. Look directly at the camera.</value></data>
+  <data name="Vision_FaceTooFar" xml:space="preserve"><value>Face is too far from the camera.</value></data>
+  <data name="Vision_FaceOutOfFrame" xml:space="preserve"><value>Face is partially out of frame.</value></data>
+  <data name="Vision_RegistrationFailedFormat" xml:space="preserve"><value>Registration failed: {0}</value></data>
+  <data name="Vision_RegistrationSucceededFormat" xml:space="preserve"><value>Successfully registered user '{0}'!</value></data>
+  <data name="Vision_SaveFaceFailed" xml:space="preserve"><value>Failed to save face in the vector database.</value></data>
+  <data name="Vision_RecognizedFormat" xml:space="preserve"><value>Recognized: {0}</value></data>
+  <data name="Vision_NoFaceDetected" xml:space="preserve"><value>No face detected. Position your face clearly in front of the camera.</value></data>
+  <data name="Vision_RemoteDetectionActive" xml:space="preserve"><value>Remote detection active</value></data>
+  <data name="Vision_LivenessNoFace" xml:space="preserve"><value>Liveness: No face detected</value></data>
+  <data name="Vision_LivenessSpoofingFormat" xml:space="preserve"><value>Liveness: Spoofing detected ({0})</value></data>
+  <data name="Vision_LivenessStaticSpoof" xml:space="preserve"><value>Liveness: Spoofing detected (static or emulated face)</value></data>
+  <data name="Vision_LivenessVerified" xml:space="preserve"><value>Liveness: Verified (micro-movements detected)</value></data>
+  <data name="Vision_LivenessVerifying" xml:space="preserve"><value>Liveness: Verifying (keep still...)</value></data>
+  <data name="Vision_LivenessUnverifiedRemote" xml:space="preserve"><value>Liveness: Unverified (remote)</value></data>
+  <data name="Vision_FfmpegAnalysisStarting" xml:space="preserve"><value>Starting native video player and server-side analysis stream...</value></data>
+  <data name="Vision_FfmpegAnalysisCancelled" xml:space="preserve"><value>FFmpeg stream analysis cancelled by user.</value></data>
+  <data name="Vision_FfmpegAnalysisStopped" xml:space="preserve"><value>FFmpeg stream analysis stopped.</value></data>
+  <data name="Vision_FfmpegStandaloneDisabled" xml:space="preserve"><value>FFmpeg stream analysis is disabled in standalone mode without FFmpegProcessor.</value></data>
 </root>

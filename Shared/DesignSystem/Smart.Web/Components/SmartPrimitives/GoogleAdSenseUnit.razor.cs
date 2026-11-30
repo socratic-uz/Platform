@@ -29,9 +29,6 @@ namespace Smart.Web.Components
         /// </summary>
         [Parameter] public bool FullWidthResponsive { get; set; } = true;
 
-        [Parameter] public string? Style { get; set; }
-        [Parameter] public string? InsStyle { get; set; } = "display:block;";
-        [Parameter] public string? Class { get; set; }
         [Parameter] public bool Visible { get; set; } = true;
 
         private bool _isInitialized;

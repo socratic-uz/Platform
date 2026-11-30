@@ -17,7 +17,7 @@ md-outlined-card,
     padding: var(--md-sys-spacing-4);
     background: var(--md-sys-color-surface-container-low);
     color: var(--md-sys-color-on-surface);
-    border-radius: var(--md-sys-shape-corner-large);
+    border-radius: var(--md-sys-shape-expressive-card);
     overflow: hidden;
     transition:
         transform var(--md-sys-motion-duration-short4) var(--md-sys-motion-easing-spring),

@@ -21,11 +21,11 @@
                    OnReset=@ClearSchedule
                    Disabled=@Disabled>
     <CustomPreview>
-        <span style="display: grid; grid-auto-flow: column; gap: 4px; align-items: center;">
+        <span days-preview>
             @foreach (DayOfWeek day in new[] { DayOfWeek.Monday, DayOfWeek.Tuesday, DayOfWeek.Wednesday, DayOfWeek.Thursday, DayOfWeek.Friday, DayOfWeek.Saturday, DayOfWeek.Sunday })
             {
                 var active = IsDayActive(day);
-                <span active=@active style=@(active ? "color: var(--md-sys-color-primary); font-weight: 700;" : "color: var(--md-sys-color-outline);") title=@string.Format("{0} {1}", GetDayName(day), active ? L[WorkingDay] : L[DayOff])>
+                <span active=@active title=@string.Format("{0} {1}", GetDayName(day), active ? L[WorkingDay] : L[DayOff])>
                     @GetDayShort(day)
                 </span>
             }
@@ -43,9 +43,9 @@
 
     <Content>
         <!-- Quick Presets Bar -->
-        <section presets style="display: grid; gap: 8px;">
-            <span style="font-size: 13px; font-weight: 700; color: var(--md-sys-color-on-surface-variant); text-transform: uppercase;">@L[QuickPresets]</span>
-            <menu style="display: grid; grid-auto-flow: column; grid-auto-columns: max-content; gap: 8px; padding: 0; margin: 0; list-style: none;">
+        <section presets>
+            <span label>@L[QuickPresets]</span>
+            <menu preset-actions>
                 <Button Variant=@Outlined OnClick=@ApplyWeekdaysPreset Icon=@Work>
                     @L[Weekdays]
                 </Button>
@@ -61,8 +61,8 @@
             </menu>
         </section>
 
-        <header style="display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 12px; align-items: center; margin-top: 12px;">
-            <span style="font-size: 13px; font-weight: 700; color: var(--md-sys-color-on-surface-variant); text-transform: uppercase;">@L[WorkingDays]</span>
+        <header timezone-header>
+            <span label>@L[WorkingDays]</span>
             <TextField TValue="string"
                        Variant=@(TextField<string>.TextFieldVariant.Outlined)
                        Label=@L[Timezone]
@@ -74,7 +74,7 @@
         </header>
 
         <!-- Days List -->
-        <ul days style="display: grid; gap: 8px; padding: 0; margin: 12px 0 0; list-style: none;">
+        <ul days>
             @foreach (DayOfWeek day in new[] { DayOfWeek.Monday, DayOfWeek.Tuesday, DayOfWeek.Wednesday, DayOfWeek.Thursday, DayOfWeek.Friday, DayOfWeek.Saturday, DayOfWeek.Sunday })
             {
                 var item = GetOrCreateItem(day);
@@ -103,7 +103,7 @@
                     }
                     else
                     {
-                        <span style="display: grid; grid-auto-flow: column; grid-auto-columns: max-content; gap: 4px; align-items: center; color: var(--md-sys-color-outline);">
+                        <span day-off>
                             <Icon Name=@Block />
                             <span>@L[DayOff]</span>
                         </span>
@@ -117,7 +117,7 @@
         <Button Variant=@Text OnClick=@ClearSchedule Icon=@RestartAlt>
             @L[ResetScheduleAction]
         </Button>
-        <menu style="display: grid; grid-auto-flow: column; grid-auto-columns: max-content; gap: 8px; padding: 0; margin: 0; list-style: none;">
+        <menu dialog-actions>
             <Button Variant=@Text OnClick=@CloseDialog>@L[CancelAction]</Button>
             <Button Variant=@Filled OnClick=@SaveAndClose Icon=@Check>
                 @L[SaveAction]

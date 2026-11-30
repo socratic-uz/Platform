@@ -1,0 +1,75 @@
+/* ==========================================================================
+   Layer: widgets — Work Schedule Picker
+   ========================================================================== */
+
+span[days-preview] {
+    display: grid;
+    grid-auto-flow: column;
+    gap: var(--md-sys-spacing-1);
+    align-items: center;
+}
+
+span[days-preview] > span {
+    color: var(--md-sys-color-outline);
+}
+
+span[days-preview] > span[active] {
+    color: var(--md-sys-color-primary);
+    font-weight: 700;
+}
+
+md-dialog[schedule] header[timezone-header] {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: var(--md-sys-spacing-3);
+    align-items: center;
+    margin-top: var(--md-sys-spacing-3);
+}
+
+md-dialog[schedule] menu[preset-actions],
+md-dialog[schedule] menu[dialog-actions] {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: max-content;
+    gap: var(--md-sys-spacing-2);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+md-dialog[schedule] section[presets] {
+    display: grid;
+    gap: var(--md-sys-spacing-2);
+}
+
+md-dialog[schedule] span[day-off] {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: max-content;
+    gap: var(--md-sys-spacing-1);
+    align-items: center;
+    color: var(--md-sys-color-outline);
+}
+
+md-dialog[schedule] span[label] {
+    color: var(--md-sys-color-on-surface-variant);
+    font-size: 0.8125rem;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+md-dialog[schedule] ul[days] {
+    display: grid;
+    gap: var(--md-sys-spacing-2);
+    margin: var(--md-sys-spacing-3) 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+md-dialog[schedule] ul[days] > li > menu[times] {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(0, 1fr);
+    gap: var(--md-sys-spacing-2);
+    align-items: center;
+}

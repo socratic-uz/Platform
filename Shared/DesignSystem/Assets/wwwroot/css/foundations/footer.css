@@ -88,7 +88,6 @@ body > footer > section > article > aside > span:first-child {
     height: 8px;
     border-radius: 50%;
     background: var(--md-sys-color-primary);
-    box-shadow: 0 0 8px var(--md-sys-color-primary);
 }
 
 body > footer > section > article > a {

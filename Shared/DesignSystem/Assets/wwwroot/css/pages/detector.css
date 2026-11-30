@@ -49,39 +49,36 @@ main[detector] > article > figure > figure > img {
     object-fit: contain;
 }
 
-main[detector] > article > figure > figure > section {
+main[detector] > article > figure > figure > section[detection-overlay] {
     position: absolute;
     inset: 0;
     pointer-events: none;
 }
 
-main[detector] > article > figure > figure > section > span {
-    position: absolute;
-    border: 2px solid color-mix(in srgb, var(--md-sys-color-primary) 90%, transparent);
-    border-radius: var(--md-sys-shape-corner-small);
-    background: color-mix(in srgb, var(--md-sys-color-primary) 8%, transparent);
-    box-shadow: 0 0 0 1px rgb(from var(--md-sys-color-scrim) r g b / 0.25);
-    transition: left 180ms ease-out, top 180ms ease-out, width 180ms ease-out, height 180ms ease-out;
-    pointer-events: none;
-    left: var(--x);
-    top: var(--y);
-    width: var(--w);
-    height: var(--h);
+main[detector] > article > figure > figure > section[detection-overlay] > svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+    overflow: visible;
 }
 
-main[detector] > article > figure > figure > section > span > span {
-    position: absolute;
-    top: 6px;
-    left: 6px;
-    padding: 3px 8px;
-    border-radius: 999px;
-    background: color-mix(in srgb, var(--md-sys-color-surface-container-highest) 82%, transparent);
-    backdrop-filter: blur(6px);
+main[detector] > article > figure > figure > section[detection-overlay] rect[detection-box] {
+    fill: color-mix(in srgb, var(--md-sys-color-primary) 8%, transparent);
+    stroke: color-mix(in srgb, var(--md-sys-color-primary) 90%, transparent);
+    stroke-width: 2px;
+    vector-effect: non-scaling-stroke;
+}
+
+main[detector] > article > figure > figure > section[detection-overlay] rect[detection-label] {
+    fill: color-mix(in srgb, var(--md-sys-color-surface-container-highest) 92%, transparent);
+}
+
+main[detector] > article > figure > figure > section[detection-overlay] text[detection-label] {
     color: var(--md-sys-color-primary);
-    font-size: 0.72rem;
+    fill: var(--md-sys-color-primary);
+    font-size: 12px;
     font-weight: 600;
     letter-spacing: 0.02em;
-    white-space: nowrap;
 }
 
 main[detector] > article > figure > figure:has(audio) {
@@ -398,6 +395,22 @@ aside > md-dialog[detector] > section[slot="content"] > form > aside > output {
     font-size: 0.8rem;
     font-weight: 600;
     margin-bottom: 0.5rem;
+}
+
+aside > md-dialog[detector] output[data-tone="error"] {
+    color: var(--md-sys-color-error);
+}
+
+aside > md-dialog[detector] output[data-tone="neutral"] {
+    color: var(--md-sys-color-outline);
+}
+
+aside > md-dialog[detector] output[data-tone="success"] {
+    color: var(--md-sys-color-primary);
+}
+
+aside > md-dialog[detector] output[data-tone="warning"] {
+    color: var(--md-sys-color-tertiary);
 }
 
 data[value="active"] {

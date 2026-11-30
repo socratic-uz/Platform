@@ -71,6 +71,23 @@ md-dialog[smart-form] > footer[slot="actions"] {
     padding: var(--md-sys-spacing-4) var(--md-sys-spacing-6);
 }
 
+md-dialog[smart-form] p[form-error],
+md-dialog[smart-form] p[form-warning] {
+    margin: 0;
+    padding: var(--md-sys-spacing-2);
+    border-radius: var(--md-sys-shape-corner-small);
+}
+
+md-dialog[smart-form] p[form-error] {
+    background: var(--md-sys-color-error-container);
+    color: var(--md-sys-color-on-error-container);
+}
+
+md-dialog[smart-form] p[form-warning] {
+    background: var(--md-sys-color-tertiary-container);
+    color: var(--md-sys-color-on-tertiary-container);
+}
+
 @media (max-width: 600px) {
 md-dialog[smart-form] {
         max-width: 98vw;

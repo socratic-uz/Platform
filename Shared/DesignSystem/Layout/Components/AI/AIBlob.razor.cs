@@ -6,7 +6,6 @@ namespace Shared.Components
     public partial class AIBlob: ComponentBase
     {
         [Parameter] public EventCallback<MouseEventArgs> OnClick { get; set; }
-        [Parameter] public string Style { get; set; }
 
         const string d1 = @"
 M411,259.5Q359,279,395,329Q431,379,388.5,383Q346,387,314,377.5Q282,368,261,375Q240,382,220,373.5Q200,365,149.5,399.5Q99,434,118.5,374Q138,314,101.5,305.5Q65,297,37.5,268.5Q10,240,49,215.5Q88,191,101,169.5Q114,148,108.5,99.5Q103,51,142.5,56.5Q182,62,211,36.5Q240,11,260,63.5Q280,116,300.5,122Q321,128,373.5,116.5Q426,105,444.5,136Q463,167,463,203.5Q463,240,411,259.5Z

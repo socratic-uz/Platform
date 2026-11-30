@@ -48,6 +48,7 @@
 
 /* 3. Material 3 Component Primitives (Protected UI Units) */
 @import "components/avatar.css" layer(components);
+@import "components/camera-streamer.css" layer(components);
 @import "components/card.css" layer(components);
 @import "components/color-picker.css" layer(components);
 @import "components/counter.css" layer(components);
@@ -83,7 +84,9 @@
 @import "widgets/map.css" layer(widgets);
 @import "widgets/merchant-settings.css" layer(widgets);
 @import "widgets/pricing-tiers.css" layer(widgets);
+@import "widgets/promotion.css" layer(widgets);
 @import "widgets/qr-customizer.css" layer(widgets);
+@import "widgets/schedule-picker.css" layer(widgets);
 @import "widgets/seat-designer.css" layer(widgets);
 @import "widgets/settings.css" layer(widgets);
 @import "widgets/shift.css" layer(widgets);

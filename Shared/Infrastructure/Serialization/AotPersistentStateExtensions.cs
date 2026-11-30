@@ -7,7 +7,9 @@ using System.Text.Json;
 using System.Text.Json.Serialization.Metadata;
 using Domain.Entities;
 using Google.Protobuf;
+using Identifying.Application.Protos;
 using Microsoft.AspNetCore.Components;
+using Ordering.Application.Protos;
 using Shopping.Application.Protos;
 
 namespace Shared.Serialization;
@@ -87,4 +89,28 @@ public static class AotPersistentStateExtensions
 
     public static bool TryTakeProducts(this PersistentComponentState s, string k, [NotNullWhen(true)] out List<Product>? v) =>
         TryTakeList(s, k, static b => (Product)ProductDto.Parser.ParseFrom(b), out v);
+
+    public static void PersistOrders(this PersistentComponentState s, string k, IReadOnlyList<Order> v) =>
+        PersistList(s, k, v, static x => (OrderDto)x);
+
+    public static bool TryTakeOrders(this PersistentComponentState s, string k, [NotNullWhen(true)] out List<Order>? v) =>
+        TryTakeList(s, k, static b => (Order)OrderDto.Parser.ParseFrom(b), out v);
+
+    public static void PersistOrderItems(this PersistentComponentState s, string k, IReadOnlyList<OrderItem> v) =>
+        PersistList(s, k, v, static x => (OrderItemDto)x);
+
+    public static bool TryTakeOrderItems(this PersistentComponentState s, string k, [NotNullWhen(true)] out List<OrderItem>? v) =>
+        TryTakeList(s, k, static b => (OrderItem)OrderItemDto.Parser.ParseFrom(b), out v);
+
+    public static void PersistUsers(this PersistentComponentState s, string k, IReadOnlyList<User> v) =>
+        PersistList(s, k, v, static x => (UserDto)x);
+
+    public static bool TryTakeUsers(this PersistentComponentState s, string k, [NotNullWhen(true)] out List<User>? v) =>
+        TryTakeList(s, k, static b => (User)UserDto.Parser.ParseFrom(b), out v);
+
+    public static void PersistRoles(this PersistentComponentState s, string k, IReadOnlyList<Role> v) =>
+        PersistList(s, k, v, static x => (RoleDto)x);
+
+    public static bool TryTakeRoles(this PersistentComponentState s, string k, [NotNullWhen(true)] out List<Role>? v) =>
+        TryTakeList(s, k, static b => (Role)RoleDto.Parser.ParseFrom(b), out v);
 }

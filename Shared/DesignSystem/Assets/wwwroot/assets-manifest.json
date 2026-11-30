@@ -12,6 +12,11 @@
       "hash": "sha256-effe5b291a0e"
     },
     {
+      "url": "_content/Assets/css/components/camera-streamer.css",
+      "size": 342,
+      "hash": "sha256-1a3ca64033dd"
+    },
+    {
       "url": "_content/Assets/css/components/card.css",
       "size": 4641,
       "hash": "sha256-30a94cf323cf"
@@ -53,8 +58,8 @@
     },
     {
       "url": "_content/Assets/css/components/skeleton.css",
-      "size": 1085,
-      "hash": "sha256-2f745a641d5e"
+      "size": 2740,
+      "hash": "sha256-6d64669bf275"
     },
     {
       "url": "_content/Assets/css/components/smart-checkbox.css",
@@ -73,13 +78,13 @@
     },
     {
       "url": "_content/Assets/css/components/smart-form.css",
-      "size": 2795,
-      "hash": "sha256-edef7f46259e"
+      "size": 3279,
+      "hash": "sha256-479186c769a3"
     },
     {
       "url": "_content/Assets/css/components/smart-grid.css",
-      "size": 4229,
-      "hash": "sha256-4909a131cb65"
+      "size": 7600,
+      "hash": "sha256-9812ca040baf"
     },
     {
       "url": "_content/Assets/css/components/smart-toasts.css",
@@ -103,8 +108,8 @@
     },
     {
       "url": "_content/Assets/css/foundations/animations.css",
-      "size": 5407,
-      "hash": "sha256-e065194931ba"
+      "size": 5223,
+      "hash": "sha256-f9f290c13864"
     },
     {
       "url": "_content/Assets/css/foundations/buttons.css",
@@ -123,8 +128,8 @@
     },
     {
       "url": "_content/Assets/css/foundations/footer.css",
-      "size": 5575,
-      "hash": "sha256-19292c53904a"
+      "size": 5521,
+      "hash": "sha256-c58e73ec248e"
     },
     {
       "url": "_content/Assets/css/foundations/forms.css",
@@ -173,8 +178,8 @@
     },
     {
       "url": "_content/Assets/css/foundations/runtime.css",
-      "size": 993,
-      "hash": "sha256-9727ede176e9"
+      "size": 1463,
+      "hash": "sha256-3a8426f3ba1b"
     },
     {
       "url": "_content/Assets/css/foundations/scaffold.css",
@@ -228,8 +233,8 @@
     },
     {
       "url": "_content/Assets/css/pages/detector.css",
-      "size": 13953,
-      "hash": "sha256-551e5f49611c"
+      "size": 14240,
+      "hash": "sha256-1ed58358bc4c"
     },
     {
       "url": "_content/Assets/css/pages/docs.css",
@@ -293,8 +298,8 @@
     },
     {
       "url": "_content/Assets/css/pages/qr.css",
-      "size": 6798,
-      "hash": "sha256-a57da7ae5daf"
+      "size": 15782,
+      "hash": "sha256-0d00c33000f1"
     },
     {
       "url": "_content/Assets/css/pages/seat-designer.css",
@@ -313,8 +318,8 @@
     },
     {
       "url": "_content/Assets/css/styles.css",
-      "size": 5369,
-      "hash": "sha256-bcca24c3a22a"
+      "size": 5531,
+      "hash": "sha256-e441075c657a"
     },
     {
       "url": "_content/Assets/css/tokens/border.css",
@@ -638,13 +643,13 @@
     },
     {
       "url": "_content/Assets/css/widgets/ads.css",
-      "size": 1735,
-      "hash": "sha256-4e723bbaafbc"
+      "size": 1411,
+      "hash": "sha256-8f928338eb46"
     },
     {
       "url": "_content/Assets/css/widgets/ai-blob.css",
-      "size": 2562,
-      "hash": "sha256-f58afbc86d07"
+      "size": 2625,
+      "hash": "sha256-fce27cad45a4"
     },
     {
       "url": "_content/Assets/css/widgets/booking.css",
@@ -727,9 +732,19 @@
       "hash": "sha256-8610711e72f5"
     },
     {
+      "url": "_content/Assets/css/widgets/promotion.css",
+      "size": 1278,
+      "hash": "sha256-32671df97242"
+    },
+    {
       "url": "_content/Assets/css/widgets/qr-customizer.css",
       "size": 2398,
       "hash": "sha256-5dc961fbd11d"
+    },
+    {
+      "url": "_content/Assets/css/widgets/schedule-picker.css",
+      "size": 1879,
+      "hash": "sha256-9ba5953a25dc"
     },
     {
       "url": "_content/Assets/css/widgets/seat-designer.css",

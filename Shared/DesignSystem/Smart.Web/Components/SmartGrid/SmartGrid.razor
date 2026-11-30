@@ -67,7 +67,7 @@
 
                                 if (selectedValues.Any())
                                 {
-                                    <span style="display: grid; grid-auto-flow: column; grid-auto-columns: max-content; gap: 4px;">
+                                    <span enum-values>
                                         @foreach (var value in selectedValues)
                                         {
                                             <Chip ChipType=@InputChipType Label=@value Disabled=@true />
@@ -120,7 +120,7 @@
 
         <TemplateColumn Context="item" TGridItem="TItem">
             <HeaderTemplate>
-                <Fab Variant="primary" Lowered=@true Icon=@Add aria-label=@L[CreateAction] OnClick=@(e => OpenCreateDialog()) />
+                <Fab Variant=@("primary") Lowered=@true Icon=@Add aria-label=@L[CreateAction] OnClick=@(e => OpenCreateDialog()) />
             </HeaderTemplate>
             <ChildContent>
                 <IconButton Variant=@FilledTonal Icon=@Edit title=@L[EditAction] AriaLabel=@L[EditAction] OnClick=@(e => OpenEditDialog(item)) />

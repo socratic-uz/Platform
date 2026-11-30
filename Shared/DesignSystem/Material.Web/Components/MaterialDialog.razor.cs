@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.Threading.Tasks;
+using Microsoft.AspNetCore.Components.Rendering;
 using Material.Web.Services;
 using Microsoft.AspNetCore.Components;
 
@@ -34,6 +35,61 @@ public partial class MaterialDialog : ComponentBase, IDisposable
 
     protected bool ShouldPortal =>
         Portal is { HasHost: true } && !IsInsideAside && !IsPortalRender && !IsDocked;
+
+    private RenderFragment RenderDialogFragment() => builder =>
+    {
+        var sequence = 0;
+        builder.OpenElement(sequence++, "md-dialog");
+        builder.AddAttribute(sequence++, "open", Open);
+        builder.AddAttribute(sequence++, "type", Type);
+        builder.AddAttribute(sequence++, "no-focus-trap", NoFocusTrap);
+        builder.AddAttribute(sequence++, "onclose", EventCallback.Factory.Create<EventArgs>(this, HandleClose));
+        builder.AddAttribute(sequence++, "oncancel", EventCallback.Factory.Create<EventArgs>(this, HandleCancel));
+        if (AdditionalAttributes is not null)
+            builder.AddMultipleAttributes(sequence++, AdditionalAttributes);
+
+        builder.OpenComponent<CascadingValue<bool>>(sequence++);
+        builder.AddAttribute(sequence++, "Name", "InsideAside");
+        builder.AddAttribute(sequence++, "Value", false);
+        builder.AddAttribute(sequence++, "IsFixed", true);
+        builder.AddAttribute(sequence++, "ChildContent", (RenderFragment)(insideAsideBuilder =>
+        {
+            var innerSequence = 0;
+            insideAsideBuilder.OpenComponent<CascadingValue<bool>>(innerSequence++);
+            insideAsideBuilder.AddAttribute(innerSequence++, "Name", "IsPortalRender");
+            insideAsideBuilder.AddAttribute(innerSequence++, "Value", false);
+            insideAsideBuilder.AddAttribute(innerSequence++, "IsFixed", true);
+            insideAsideBuilder.AddAttribute(innerSequence++, "ChildContent", (RenderFragment)(contentBuilder =>
+            {
+                var contentSequence = 0;
+                if (Headline is not null)
+                {
+                    contentBuilder.OpenElement(contentSequence++, "header");
+                    contentBuilder.AddAttribute(contentSequence++, "slot", "headline");
+                    contentBuilder.AddContent(contentSequence++, Headline);
+                    contentBuilder.CloseElement();
+                }
+                if (Content is not null)
+                {
+                    contentBuilder.OpenElement(contentSequence++, "section");
+                    contentBuilder.AddAttribute(contentSequence++, "slot", "content");
+                    contentBuilder.AddContent(contentSequence++, Content);
+                    contentBuilder.CloseElement();
+                }
+                if (Actions is not null)
+                {
+                    contentBuilder.OpenElement(contentSequence++, "footer");
+                    contentBuilder.AddAttribute(contentSequence++, "slot", "actions");
+                    contentBuilder.AddContent(contentSequence++, Actions);
+                    contentBuilder.CloseElement();
+                }
+                contentBuilder.AddContent(contentSequence, ChildContent);
+            }));
+            insideAsideBuilder.CloseComponent();
+        }));
+        builder.CloseComponent();
+        builder.CloseElement();
+    };
 
     protected override void OnParametersSet()
     {

@@ -53,7 +53,7 @@ main[qr] > section > section:has(> article) > article {
     border-radius: var(--md-sys-shape-expressive-corner-large);
     background: var(--md-sys-color-surface-container-lowest);
     text-align: center;
-    transition: box-shadow 220ms cubic-bezier(0.2, 0, 0, 1), transform 220ms cubic-bezier(0.2, 0, 0, 1);
+    transition: transform 220ms cubic-bezier(0.2, 0, 0, 1);
 }
 
 main[qr] > section > section:has(> article) > article > figure {
@@ -100,6 +100,228 @@ main[qr] > section > section:not(:has(> article)) > p {
 main[qr] > section > section:not(:has(> article)) > md-icon {
     color: var(--md-sys-color-outline);
     font-size: 48px;
+}
+
+main[qr] > section > section[qr-card-grid] {
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 550px), 1fr));
+    justify-items: center;
+}
+
+main[qr] > section > section[qr-card-grid] > article[qr-card],
+main[qr] > aside > article[qr-card] {
+    position: relative;
+    isolation: isolate;
+    width: fit-content;
+    max-width: 100%;
+    justify-self: center;
+    background: var(--md-sys-color-surface-container-lowest);
+}
+
+main[qr] > section > section[qr-card-grid] > article[qr-card] > svg[qr-card-background],
+main[qr] > aside > article[qr-card] > svg[qr-card-background] {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+main[qr] > section > section[qr-card-grid] > article[qr-card] > section[qr-preview],
+main[qr] > aside > article[qr-card] > section[qr-preview] {
+    width: var(--qr-preview-size, 320px);
+    max-width: 100%;
+    aspect-ratio: 1;
+}
+
+main[qr] > section > section[qr-card-grid] > article[qr-card] > section[qr-preview][data-size="150"],
+main[qr] > aside > article[qr-card] > section[qr-preview][data-size="150"] {
+    --qr-preview-size: 150px;
+}
+
+main[qr] > section > section[qr-card-grid] > article[qr-card] > section[qr-preview][data-size="160"],
+main[qr] > aside > article[qr-card] > section[qr-preview][data-size="160"] {
+    --qr-preview-size: 160px;
+}
+
+main[qr] > section > section[qr-card-grid] > article[qr-card] > section[qr-preview][data-size="170"],
+main[qr] > aside > article[qr-card] > section[qr-preview][data-size="170"] {
+    --qr-preview-size: 170px;
+}
+
+main[qr] > section > section[qr-card-grid] > article[qr-card] > section[qr-preview][data-size="180"],
+main[qr] > aside > article[qr-card] > section[qr-preview][data-size="180"] {
+    --qr-preview-size: 180px;
+}
+
+main[qr] > section > section[qr-card-grid] > article[qr-card] > section[qr-preview][data-size="190"],
+main[qr] > aside > article[qr-card] > section[qr-preview][data-size="190"] {
+    --qr-preview-size: 190px;
+}
+
+main[qr] > section > section[qr-card-grid] > article[qr-card] > section[qr-preview][data-size="200"],
+main[qr] > aside > article[qr-card] > section[qr-preview][data-size="200"] {
+    --qr-preview-size: 200px;
+}
+
+main[qr] > section > section[qr-card-grid] > article[qr-card] > section[qr-preview][data-size="210"],
+main[qr] > aside > article[qr-card] > section[qr-preview][data-size="210"] {
+    --qr-preview-size: 210px;
+}
+
+main[qr] > section > section[qr-card-grid] > article[qr-card] > section[qr-preview][data-size="220"],
+main[qr] > aside > article[qr-card] > section[qr-preview][data-size="220"] {
+    --qr-preview-size: 220px;
+}
+
+main[qr] > section > section[qr-card-grid] > article[qr-card] > section[qr-preview][data-size="230"],
+main[qr] > aside > article[qr-card] > section[qr-preview][data-size="230"] {
+    --qr-preview-size: 230px;
+}
+
+main[qr] > section > section[qr-card-grid] > article[qr-card] > section[qr-preview][data-size="240"],
+main[qr] > aside > article[qr-card] > section[qr-preview][data-size="240"] {
+    --qr-preview-size: 240px;
+}
+
+main[qr] > section > section[qr-card-grid] > article[qr-card] > section[qr-preview][data-size="250"],
+main[qr] > aside > article[qr-card] > section[qr-preview][data-size="250"] {
+    --qr-preview-size: 250px;
+}
+
+main[qr] > section > section[qr-card-grid] > article[qr-card] > section[qr-preview][data-size="260"],
+main[qr] > aside > article[qr-card] > section[qr-preview][data-size="260"] {
+    --qr-preview-size: 260px;
+}
+
+main[qr] > section > section[qr-card-grid] > article[qr-card] > section[qr-preview][data-size="270"],
+main[qr] > aside > article[qr-card] > section[qr-preview][data-size="270"] {
+    --qr-preview-size: 270px;
+}
+
+main[qr] > section > section[qr-card-grid] > article[qr-card] > section[qr-preview][data-size="280"],
+main[qr] > aside > article[qr-card] > section[qr-preview][data-size="280"] {
+    --qr-preview-size: 280px;
+}
+
+main[qr] > section > section[qr-card-grid] > article[qr-card] > section[qr-preview][data-size="290"],
+main[qr] > aside > article[qr-card] > section[qr-preview][data-size="290"] {
+    --qr-preview-size: 290px;
+}
+
+main[qr] > section > section[qr-card-grid] > article[qr-card] > section[qr-preview][data-size="300"],
+main[qr] > aside > article[qr-card] > section[qr-preview][data-size="300"] {
+    --qr-preview-size: 300px;
+}
+
+main[qr] > section > section[qr-card-grid] > article[qr-card] > section[qr-preview][data-size="310"],
+main[qr] > aside > article[qr-card] > section[qr-preview][data-size="310"] {
+    --qr-preview-size: 310px;
+}
+
+main[qr] > section > section[qr-card-grid] > article[qr-card] > section[qr-preview][data-size="320"],
+main[qr] > aside > article[qr-card] > section[qr-preview][data-size="320"] {
+    --qr-preview-size: 320px;
+}
+
+main[qr] > section > section[qr-card-grid] > article[qr-card] > section[qr-preview][data-size="330"],
+main[qr] > aside > article[qr-card] > section[qr-preview][data-size="330"] {
+    --qr-preview-size: 330px;
+}
+
+main[qr] > section > section[qr-card-grid] > article[qr-card] > section[qr-preview][data-size="340"],
+main[qr] > aside > article[qr-card] > section[qr-preview][data-size="340"] {
+    --qr-preview-size: 340px;
+}
+
+main[qr] > section > section[qr-card-grid] > article[qr-card] > section[qr-preview][data-size="350"],
+main[qr] > aside > article[qr-card] > section[qr-preview][data-size="350"] {
+    --qr-preview-size: 350px;
+}
+
+main[qr] > section > section[qr-card-grid] > article[qr-card] > section[qr-preview][data-size="360"],
+main[qr] > aside > article[qr-card] > section[qr-preview][data-size="360"] {
+    --qr-preview-size: 360px;
+}
+
+main[qr] > section > section[qr-card-grid] > article[qr-card] > section[qr-preview][data-size="370"],
+main[qr] > aside > article[qr-card] > section[qr-preview][data-size="370"] {
+    --qr-preview-size: 370px;
+}
+
+main[qr] > section > section[qr-card-grid] > article[qr-card] > section[qr-preview][data-size="380"],
+main[qr] > aside > article[qr-card] > section[qr-preview][data-size="380"] {
+    --qr-preview-size: 380px;
+}
+
+main[qr] > section > section[qr-card-grid] > article[qr-card] > section[qr-preview][data-size="390"],
+main[qr] > aside > article[qr-card] > section[qr-preview][data-size="390"] {
+    --qr-preview-size: 390px;
+}
+
+main[qr] > section > section[qr-card-grid] > article[qr-card] > section[qr-preview][data-size="400"],
+main[qr] > aside > article[qr-card] > section[qr-preview][data-size="400"] {
+    --qr-preview-size: 400px;
+}
+
+main[qr] > section > section[qr-card-grid] > article[qr-card] > section[qr-preview][data-size="410"],
+main[qr] > aside > article[qr-card] > section[qr-preview][data-size="410"] {
+    --qr-preview-size: 410px;
+}
+
+main[qr] > section > section[qr-card-grid] > article[qr-card] > section[qr-preview][data-size="420"],
+main[qr] > aside > article[qr-card] > section[qr-preview][data-size="420"] {
+    --qr-preview-size: 420px;
+}
+
+main[qr] > section > section[qr-card-grid] > article[qr-card] > section[qr-preview][data-size="430"],
+main[qr] > aside > article[qr-card] > section[qr-preview][data-size="430"] {
+    --qr-preview-size: 430px;
+}
+
+main[qr] > section > section[qr-card-grid] > article[qr-card] > section[qr-preview][data-size="440"],
+main[qr] > aside > article[qr-card] > section[qr-preview][data-size="440"] {
+    --qr-preview-size: 440px;
+}
+
+main[qr] > section > section[qr-card-grid] > article[qr-card] > section[qr-preview][data-size="450"],
+main[qr] > aside > article[qr-card] > section[qr-preview][data-size="450"] {
+    --qr-preview-size: 450px;
+}
+
+main[qr] > section > section[qr-card-grid] > article[qr-card] > section[qr-preview][data-size="460"],
+main[qr] > aside > article[qr-card] > section[qr-preview][data-size="460"] {
+    --qr-preview-size: 460px;
+}
+
+main[qr] > section > section[qr-card-grid] > article[qr-card] > section[qr-preview][data-size="470"],
+main[qr] > aside > article[qr-card] > section[qr-preview][data-size="470"] {
+    --qr-preview-size: 470px;
+}
+
+main[qr] > section > section[qr-card-grid] > article[qr-card] > section[qr-preview][data-size="480"],
+main[qr] > aside > article[qr-card] > section[qr-preview][data-size="480"] {
+    --qr-preview-size: 480px;
+}
+
+main[qr] > section > section[qr-card-grid] > article[qr-card] > section[qr-preview][data-size="490"],
+main[qr] > aside > article[qr-card] > section[qr-preview][data-size="490"] {
+    --qr-preview-size: 490px;
+}
+
+main[qr] > section > section[qr-card-grid] > article[qr-card] > section[qr-preview][data-size="500"],
+main[qr] > aside > article[qr-card] > section[qr-preview][data-size="500"] {
+    --qr-preview-size: 500px;
+}
+
+main[qr] > section > section[qr-card-grid] > article[qr-card][data-text-tone="dark"] > :is(h2, h3, p),
+main[qr] > aside > article[qr-card][data-text-tone="dark"] > :is(h2, h3, p) {
+    color: var(--md-sys-color-on-surface);
+}
+
+main[qr] > section > section[qr-card-grid] > article[qr-card][data-text-tone="light"] > :is(h2, h3, p),
+main[qr] > aside > article[qr-card][data-text-tone="light"] > :is(h2, h3, p) {
+    color: var(--md-sys-color-on-primary);
 }
 
 main[qr] > aside {

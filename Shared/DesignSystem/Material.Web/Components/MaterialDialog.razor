@@ -1,33 +1,4 @@
-@using Microsoft.AspNetCore.Components.Web
-
 @if (!ShouldPortal && (Open || IsDocked))
 {
     @RenderDialogFragment()
-}
-
-@code {
-    private RenderFragment RenderDialogFragment() => @<md-dialog open=@Open
-               type=@Type
-               no-focus-trap=@NoFocusTrap
-               @onclose=@HandleClose
-               @oncancel=@HandleCancel
-               @attributes=AdditionalAttributes>
-        <CascadingValue Name="InsideAside" Value=@false IsFixed=@true>
-            <CascadingValue Name="IsPortalRender" Value=@false IsFixed=@true>
-                @if (Headline != null)
-                {
-                    <header slot="headline">@Headline</header>
-                }
-                @if (Content != null)
-                {
-                    <section slot="content">@Content</section>
-                }
-                @if (Actions != null)
-                {
-                    <footer slot="actions">@Actions</footer>
-                }
-                @ChildContent
-            </CascadingValue>
-        </CascadingValue>
-    </md-dialog>;
 }

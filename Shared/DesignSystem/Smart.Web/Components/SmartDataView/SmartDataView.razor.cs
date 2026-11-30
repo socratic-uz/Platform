@@ -87,6 +87,13 @@ public partial class SmartDataView<TItem> : ComponentBase where TItem : class, n
         await CurrentModeChanged.InvokeAsync(mode);
     }
 
+    private Task SetViewModeByIndex(int index) => index switch
+    {
+        0 => SetViewMode(ViewMode.Grid),
+        1 => SetViewMode(ViewMode.Kanban),
+        _ => throw new ArgumentOutOfRangeException(nameof(index), index, "Unknown data view tab.")
+    };
+
     private void OnSearchTextChanged(string text)
     {
         SearchText = text;

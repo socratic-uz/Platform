@@ -112,8 +112,8 @@ private RenderFragment RenderField(PropertyInfo info, object? obj)
     }
     catch (Exception ex)
     {
-        return @<p role="alert" style="color: var(--md-sys-color-error); padding: 0.5rem; border: 1px solid var(--md-sys-color-error); border-radius: 8px;">
-            Error rendering field '@info.Name': @ex.Message
+        return @<p role="alert" form-error>
+            @L["SmartFormRenderFieldError", info.Name, ex.Message]
         </p>;
     }
 }
@@ -164,7 +164,7 @@ private RenderFragment RenderComplexField(PropertyInfo info, object parentObj, o
         }
         catch
         {
-            return @<p style="color: var(--md-sys-color-tertiary); padding: 0.5rem; border: 1px solid var(--md-sys-color-tertiary); border-radius: 8px;">Cannot create instance of @propertyType.Name</p>;
+            return @<p form-warning>@L["SmartFormCannotCreateType", propertyType.Name]</p>;
         }
     }
 
@@ -331,8 +331,8 @@ private RenderFragment CreateCheckbox(PropertyInfo property, object parentObj)
         }
         else
         {
-            <p role="alert" style="color: var(--md-sys-color-error); padding: 0.5rem; border: 1px solid var(--md-sys-color-error); border-radius: 8px;">
-                Error in checkbox '@displayName': Cannot read property value
+            <p role="alert" form-error>
+                @L["SmartFormCheckboxReadError", displayName]
             </p>
         }
     </text>;
@@ -431,8 +431,8 @@ private RenderFragment CreateEnumChip(PropertyInfo property, object parentObj, s
         }
         else
         {
-            <p style="color: var(--md-sys-color-tertiary); padding: 0.5rem; border: 1px solid var(--md-sys-color-tertiary); border-radius: 8px;">
-                Chip display for '@displayName': Using fallback to Select component due to complex enum structure
+            <p form-warning>
+                @L["SmartFormEnumFallback", displayName]
             </p>
             @CreateEnumSelect(property, parentObj, displayName, isRequired, enumType)
         }
@@ -599,8 +599,8 @@ private RenderFragment CreateEnumChipSet(PropertyInfo property, object parentObj
         }
         else
         {
-            <p style="color: var(--md-sys-color-tertiary); padding: 0.5rem; border: 1px solid var(--md-sys-color-tertiary); border-radius: 8px;">
-                Chip display for '@displayName': Using fallback to Select component due to complex enum structure
+            <p form-warning>
+                @L["SmartFormEnumFallback", displayName]
             </p>
             @CreateEnumSelect(property, parentObj, displayName, isRequired, enumType)
         }
@@ -612,7 +612,7 @@ private RenderFragment CreateEnumSmartCheckbox(PropertyInfo property, object par
     // Проверяем, что тип действительно enum
     if (!enumType.IsEnum)
     {
-        return @<p role="alert" style="color: var(--md-sys-color-error); padding: 0.5rem; border: 1px solid var(--md-sys-color-error); border-radius: 8px;">Error: @displayName is not an enum type</p>;
+        return @<p role="alert" form-error>@L["SmartFormEnumInvalidType", displayName]</p>;
     }
 
     return @<text>
@@ -671,8 +671,8 @@ private RenderFragment CreateEnumSmartCheckbox(PropertyInfo property, object par
             {
                 Console.WriteLine($"Error in CreateEnumSmartCheckbox for {enumType.Name}: {ex.Message}");
 
-                <p style="color: var(--md-sys-color-tertiary); padding: 0.5rem; border: 1px solid var(--md-sys-color-tertiary); border-radius: 8px;">
-                    SmartCheckbox for '@displayName': Using fallback to Select component due to complex enum structure
+                <p form-warning>
+                    @L["SmartFormSmartCheckboxFallback", displayName]
                 </p>
 
                 @* Вызываем метод-fallback напрямую как RenderFragment *@
@@ -693,7 +693,7 @@ private RenderFragment CreateEnumSmartCheckbox(PropertyInfo property, object par
             }
             catch
             {
-                return @<p style="color: var(--md-sys-color-tertiary); padding: 0.5rem; border: 1px solid var(--md-sys-color-tertiary); border-radius: 8px;">Cannot create instance of @propertyType.Name</p>;
+                return @<p form-warning>@L["SmartFormCannotCreateType", propertyType.Name]</p>;
             }
         }
 
@@ -865,7 +865,7 @@ private RenderFragment CreateEnumSmartCheckbox(PropertyInfo property, object par
     {
         if (!enumType.IsEnum)
         {
-            return @<p role="alert" style="color: var(--md-sys-color-error); padding: 0.5rem; border: 1px solid var(--md-sys-color-error); border-radius: 8px;">Error: @displayName is not an enum type</p>;
+            return @<p role="alert" form-error>@L["SmartFormEnumInvalidType", displayName]</p>;
         }
 
         return @<text>
@@ -911,7 +911,7 @@ private RenderFragment CreateEnumSmartCheckbox(PropertyInfo property, object par
                 catch (Exception ex)
                 {
                     Console.WriteLine($"Error in CreateSmartEnum for {enumType.Name}: {ex.Message}");
-                    <p role="alert" style="color: var(--md-sys-color-error); padding: 0.5rem; border: 1px solid var(--md-sys-color-error); border-radius: 8px;">Error rendering enum selector for @displayName</p>
+                    <p role="alert" form-error>@L["SmartFormEnumRenderError", displayName]</p>
                 }
             }
         </text>;

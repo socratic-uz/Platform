@@ -5269,4 +5269,131 @@
   <data name="Apartment" xml:space="preserve">
     <value>Квартира / Офис</value>
   </data>
+  <data name="DetectionControls" xml:space="preserve">
+    <value>Настройки детектора</value>
+  </data>
+  <data name="SmartFormRenderFieldError" xml:space="preserve">
+    <value>Не удалось отобразить поле «{0}»: {1}</value>
+  </data>
+  <data name="SmartFormCannotCreateType" xml:space="preserve">
+    <value>Не удалось создать экземпляр типа {0}</value>
+  </data>
+  <data name="SmartFormCheckboxReadError" xml:space="preserve">
+    <value>Не удалось прочитать значение флажка «{0}»</value>
+  </data>
+  <data name="SmartFormEnumFallback" xml:space="preserve">
+    <value>Не удалось отобразить «{0}» в виде чипов; используется список выбора</value>
+  </data>
+  <data name="SmartFormEnumInvalidType" xml:space="preserve">
+    <value>«{0}» не является типом перечисления</value>
+  </data>
+  <data name="SmartFormSmartCheckboxFallback" xml:space="preserve">
+    <value>Не удалось отобразить «{0}» как набор флажков; используется список выбора</value>
+  </data>
+  <data name="SmartFormEnumRenderError" xml:space="preserve">
+    <value>Не удалось отобразить список значений «{0}»</value>
+  </data>
+  <data name="Vision_PageTitle" xml:space="preserve"><value>AI-детектор и обработчик видеопотока</value></data>
+  <data name="Vision_Title" xml:space="preserve"><value>AI-детектор</value></data>
+  <data name="Vision_Controls" xml:space="preserve"><value>Настройки детектора</value></data>
+  <data name="Vision_StreamModes" xml:space="preserve"><value>Режимы потока</value></data>
+  <data name="Vision_Webcam" xml:space="preserve"><value>Веб-камера</value></data>
+  <data name="Vision_FaceId" xml:space="preserve"><value>Распознавание лиц</value></data>
+  <data name="Vision_Support" xml:space="preserve"><value>Поддержка</value></data>
+  <data name="Vision_Call" xml:space="preserve"><value>Звонок</value></data>
+  <data name="Vision_CameraRationale" xml:space="preserve"><value>Доступ к камере используется только для обнаружения объектов ИИ и биометрии Face ID. Видео обрабатывается локально и безопасно.</value></data>
+  <data name="Vision_WebcamControls" xml:space="preserve"><value>Управление веб-камерой</value></data>
+  <data name="Vision_WebcamActive" xml:space="preserve"><value>Веб-камера активна</value></data>
+  <data name="Vision_Stopped" xml:space="preserve"><value>Остановлено</value></data>
+  <data name="Vision_CameraDevice" xml:space="preserve"><value>Устройство камеры</value></data>
+  <data name="Vision_StartWebcam" xml:space="preserve"><value>Запустить веб-камеру</value></data>
+  <data name="Vision_Stop" xml:space="preserve"><value>Остановить</value></data>
+  <data name="Vision_CaptureFrame" xml:space="preserve"><value>Снять кадр</value></data>
+  <data name="Vision_FaceIdBiometrics" xml:space="preserve"><value>Биометрия Face ID</value></data>
+  <data name="Vision_FaceScannerActive" xml:space="preserve"><value>Сканер лица активен</value></data>
+  <data name="Vision_ScannerStopped" xml:space="preserve"><value>Сканер остановлен</value></data>
+  <data name="Vision_RegistrationName" xml:space="preserve"><value>Имя для регистрации</value></data>
+  <data name="Vision_EnterUserName" xml:space="preserve"><value>Введите имя пользователя для регистрации...</value></data>
+  <data name="Vision_MatchThresholdFormat" xml:space="preserve"><value>Порог совпадения ({0:F2})</value></data>
+  <data name="Vision_StartScan" xml:space="preserve"><value>Начать сканирование</value></data>
+  <data name="Vision_StopScan" xml:space="preserve"><value>Остановить сканирование</value></data>
+  <data name="Vision_RegisterFaceVector" xml:space="preserve"><value>Зарегистрировать вектор лица</value></data>
+  <data name="Vision_ScannerDiagnostics" xml:space="preserve"><value>Диагностика сканера</value></data>
+  <data name="Vision_EmulatorMode" xml:space="preserve"><value>Режим эмуляции (модели ONNX не найдены)</value></data>
+  <data name="Vision_FfmpegConfiguration" xml:space="preserve"><value>Настройки FFmpeg</value></data>
+  <data name="Vision_FfmpegStreaming" xml:space="preserve"><value>Поток FFmpeg</value></data>
+  <data name="Vision_StreamSourceFilePath" xml:space="preserve"><value>Источник потока / путь к файлу</value></data>
+  <data name="Vision_StreamSourcePlaceholder" xml:space="preserve"><value>RTSP- или HTTP-адрес либо локальный путь к файлу</value></data>
+  <data name="Vision_StreamSourceHelp" xml:space="preserve"><value>Укажите общедоступный адрес видеопотока или путь к локальному MP4.</value></data>
+  <data name="Vision_MaxFps" xml:space="preserve"><value>Максимальная частота кадров</value></data>
+  <data name="Vision_Format" xml:space="preserve"><value>Формат</value></data>
+  <data name="Vision_Width" xml:space="preserve"><value>Ширина</value></data>
+  <data name="Vision_Height" xml:space="preserve"><value>Высота</value></data>
+  <data name="Vision_FfmpegPathOptional" xml:space="preserve"><value>Путь к FFmpeg (необязательно)</value></data>
+  <data name="Vision_FfprobePathOptional" xml:space="preserve"><value>Путь к FFprobe (необязательно)</value></data>
+  <data name="Vision_StartStream" xml:space="preserve"><value>Запустить поток</value></data>
+  <data name="Vision_SessionConfig" xml:space="preserve"><value>Настройки сессии</value></data>
+  <data name="Vision_ActiveSessionId" xml:space="preserve"><value>ID активной сессии</value></data>
+  <data name="Vision_ConnectionStatus" xml:space="preserve"><value>Состояние подключения</value></data>
+  <data name="Vision_ChooseRole" xml:space="preserve"><value>Выберите роль</value></data>
+  <data name="Vision_Client" xml:space="preserve"><value>Клиент</value></data>
+  <data name="Vision_Operator" xml:space="preserve"><value>Оператор</value></data>
+  <data name="Vision_ConnectSession" xml:space="preserve"><value>Подключиться к сессии</value></data>
+  <data name="Vision_Disconnect" xml:space="preserve"><value>Отключиться</value></data>
+  <data name="Vision_ActiveAgents" xml:space="preserve"><value>Активные агенты</value></data>
+  <data name="Vision_Refresh" xml:space="preserve"><value>Обновить</value></data>
+  <data name="Vision_NoActiveAgents" xml:space="preserve"><value>Активные сессии настольных агентов не найдены.</value></data>
+  <data name="Vision_Online" xml:space="preserve"><value>В сети</value></data>
+  <data name="Vision_Connect" xml:space="preserve"><value>Подключиться</value></data>
+  <data name="Vision_CallConfiguration" xml:space="preserve"><value>Настройки звонка</value></data>
+  <data name="Vision_CallRoomId" xml:space="preserve"><value>ID комнаты звонка</value></data>
+  <data name="Vision_StartVideoCall" xml:space="preserve"><value>Начать видеозвонок</value></data>
+  <data name="Vision_StartAudioCall" xml:space="preserve"><value>Начать аудиозвонок</value></data>
+  <data name="Vision_HangUp" xml:space="preserve"><value>Завершить звонок</value></data>
+  <data name="Vision_WebRtcDiagnostics" xml:space="preserve"><value>Диагностика WebRTC</value></data>
+  <data name="Vision_AwaitingConnection" xml:space="preserve"><value>Ожидание подключения...</value></data>
+  <data name="Vision_FfmpegDiagnostics" xml:space="preserve"><value>Диагностика FFmpeg</value></data>
+  <data name="Vision_ClearLogs" xml:space="preserve"><value>Очистить журналы</value></data>
+  <data name="Vision_Breadcrumb" xml:space="preserve"><value>Навигационная цепочка</value></data>
+  <data name="Vision_LiveDetectionPreview" xml:space="preserve"><value>Предпросмотр распознавания в реальном времени</value></data>
+  <data name="Vision_Frames" xml:space="preserve"><value>Кадры:</value></data>
+  <data name="Vision_Fps" xml:space="preserve"><value>Кадров/с:</value></data>
+  <data name="Vision_Inference" xml:space="preserve"><value>Обработка:</value></data>
+  <data name="Vision_PartnerConnected" xml:space="preserve"><value>Партнёр подключён</value></data>
+  <data name="Vision_RemoteOperatorWaiting" xml:space="preserve"><value>Ожидается удалённый оператор. Начните демонстрацию, чтобы передать экран.</value></data>
+  <data name="Vision_StartShare" xml:space="preserve"><value>Начать демонстрацию</value></data>
+  <data name="Vision_AwaitingOperator" xml:space="preserve"><value>Ожидание оператора...</value></data>
+  <data name="Vision_OpenRoomOnOperatorPc" xml:space="preserve"><value>Откройте эту комнату на ПК оператора, чтобы установить связь.</value></data>
+  <data name="Vision_RemoteSupportInactive" xml:space="preserve"><value>Сессия удалённой поддержки неактивна. Нажмите «Подключиться», чтобы захватить поток.</value></data>
+  <data name="Vision_VoiceCallActive" xml:space="preserve"><value>Голосовой звонок активен</value></data>
+  <data name="Vision_NoActiveCalls" xml:space="preserve"><value>Нет активных звонков. Выберите комнату и начните аудио- или видеозвонок.</value></data>
+  <data name="Vision_StreamNotStarted" xml:space="preserve"><value>Поток не запущен. Настройте параметры и нажмите «Запустить».</value></data>
+  <data name="Vision_SessionFormat" xml:space="preserve"><value>Сессия: {0}</value></data>
+  <data name="Vision_RoomFormat" xml:space="preserve"><value>Комната: {0}</value></data>
+  <data name="Vision_DefaultCamera" xml:space="preserve"><value>Камера по умолчанию</value></data>
+  <data name="Vision_DetectionOverlay" xml:space="preserve"><value>Обнаруженные объекты и ограничивающие рамки</value></data>
+  <data name="Vision_ReadyToScan" xml:space="preserve"><value>Готово к сканированию лица.</value></data>
+  <data name="Vision_LivenessUnverified" xml:space="preserve"><value>Проверка подлинности: не подтверждена</value></data>
+  <data name="Vision_EnterUserNameFirst" xml:space="preserve"><value>Сначала введите имя пользователя.</value></data>
+  <data name="Vision_ScanToRegisterUserFormat" xml:space="preserve"><value>Просканируйте лицо для регистрации пользователя «{0}»...</value></data>
+  <data name="Vision_NoRecognizedFaces" xml:space="preserve"><value>В кадре не распознаны лица.</value></data>
+  <data name="Vision_LowFaceConfidence" xml:space="preserve"><value>Низкая уверенность распознавания. Посмотрите прямо в камеру.</value></data>
+  <data name="Vision_FaceTooFar" xml:space="preserve"><value>Лицо слишком далеко от камеры.</value></data>
+  <data name="Vision_FaceOutOfFrame" xml:space="preserve"><value>Лицо частично за пределами кадра.</value></data>
+  <data name="Vision_RegistrationFailedFormat" xml:space="preserve"><value>Не удалось зарегистрировать лицо: {0}</value></data>
+  <data name="Vision_RegistrationSucceededFormat" xml:space="preserve"><value>Пользователь «{0}» успешно зарегистрирован!</value></data>
+  <data name="Vision_SaveFaceFailed" xml:space="preserve"><value>Не удалось сохранить лицо в векторной базе данных.</value></data>
+  <data name="Vision_RecognizedFormat" xml:space="preserve"><value>Распознано: {0}</value></data>
+  <data name="Vision_NoFaceDetected" xml:space="preserve"><value>Лицо не обнаружено. Расположите лицо прямо перед камерой.</value></data>
+  <data name="Vision_RemoteDetectionActive" xml:space="preserve"><value>Удалённое распознавание активно</value></data>
+  <data name="Vision_LivenessNoFace" xml:space="preserve"><value>Проверка подлинности: лицо не обнаружено</value></data>
+  <data name="Vision_LivenessSpoofingFormat" xml:space="preserve"><value>Проверка подлинности: обнаружена подмена ({0})</value></data>
+  <data name="Vision_LivenessStaticSpoof" xml:space="preserve"><value>Проверка подлинности: обнаружена подмена (неподвижное или эмулированное лицо)</value></data>
+  <data name="Vision_LivenessVerified" xml:space="preserve"><value>Проверка подлинности пройдена (обнаружены микродвижения)</value></data>
+  <data name="Vision_LivenessVerifying" xml:space="preserve"><value>Проверка подлинности: выполняется (не двигайтесь...)</value></data>
+  <data name="Vision_LivenessUnverifiedRemote" xml:space="preserve"><value>Проверка подлинности не подтверждена (удалённо)</value></data>
+  <data name="Vision_FfmpegAnalysisStarting" xml:space="preserve"><value>Запуск видеопроигрывателя и серверного анализа потока...</value></data>
+  <data name="Vision_FfmpegAnalysisCancelled" xml:space="preserve"><value>Анализ потока FFmpeg отменён пользователем.</value></data>
+  <data name="Vision_FfmpegAnalysisStopped" xml:space="preserve"><value>Анализ потока FFmpeg остановлен.</value></data>
+  <data name="Vision_FfmpegStandaloneDisabled" xml:space="preserve"><value>Анализ потока FFmpeg отключён в автономном режиме без FFmpegProcessor.</value></data>
 </root>

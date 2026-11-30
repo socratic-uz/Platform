@@ -5269,4 +5269,131 @@
   <data name="Apartment" xml:space="preserve">
     <value>Xonadon / Ofis</value>
   </data>
+  <data name="DetectionControls" xml:space="preserve">
+    <value>Aniqlash boshqaruvlari</value>
+  </data>
+  <data name="SmartFormRenderFieldError" xml:space="preserve">
+    <value>“{0}” maydonini ko‘rsatib bo‘lmadi: {1}</value>
+  </data>
+  <data name="SmartFormCannotCreateType" xml:space="preserve">
+    <value>{0} nusxasini yaratib bo‘lmadi</value>
+  </data>
+  <data name="SmartFormCheckboxReadError" xml:space="preserve">
+    <value>“{0}” belgilash katagi qiymatini o‘qib bo‘lmadi</value>
+  </data>
+  <data name="SmartFormEnumFallback" xml:space="preserve">
+    <value>“{0}”ni chiplar ko‘rinishida ko‘rsatib bo‘lmadi; tanlash ro‘yxati ishlatiladi</value>
+  </data>
+  <data name="SmartFormEnumInvalidType" xml:space="preserve">
+    <value>“{0}” enum turi emas</value>
+  </data>
+  <data name="SmartFormSmartCheckboxFallback" xml:space="preserve">
+    <value>“{0}”ni aqlli belgilash kataklari sifatida ko‘rsatib bo‘lmadi; tanlash ro‘yxati ishlatiladi</value>
+  </data>
+  <data name="SmartFormEnumRenderError" xml:space="preserve">
+    <value>“{0}” enum tanlagichini ko‘rsatib bo‘lmadi</value>
+  </data>
+  <data name="Vision_PageTitle" xml:space="preserve"><value>AI detektori va video oqim protsessori</value></data>
+  <data name="Vision_Title" xml:space="preserve"><value>AI detektori</value></data>
+  <data name="Vision_Controls" xml:space="preserve"><value>Aniqlash boshqaruvlari</value></data>
+  <data name="Vision_StreamModes" xml:space="preserve"><value>Oqim rejimlari</value></data>
+  <data name="Vision_Webcam" xml:space="preserve"><value>Veb-kamera</value></data>
+  <data name="Vision_FaceId" xml:space="preserve"><value>Face ID</value></data>
+  <data name="Vision_Support" xml:space="preserve"><value>Yordam</value></data>
+  <data name="Vision_Call" xml:space="preserve"><value>Qo‘ng‘iroq</value></data>
+  <data name="Vision_CameraRationale" xml:space="preserve"><value>Kameraga kirish faqat AI obyektlarni aniqlashi va Face ID biometrikasi uchun ishlatiladi. Video mahalliy va xavfsiz qayta ishlanadi.</value></data>
+  <data name="Vision_WebcamControls" xml:space="preserve"><value>Veb-kamera boshqaruvi</value></data>
+  <data name="Vision_WebcamActive" xml:space="preserve"><value>Veb-kamera faol</value></data>
+  <data name="Vision_Stopped" xml:space="preserve"><value>To‘xtatilgan</value></data>
+  <data name="Vision_CameraDevice" xml:space="preserve"><value>Kamera qurilmasi</value></data>
+  <data name="Vision_StartWebcam" xml:space="preserve"><value>Veb-kamerani ishga tushirish</value></data>
+  <data name="Vision_Stop" xml:space="preserve"><value>To‘xtatish</value></data>
+  <data name="Vision_CaptureFrame" xml:space="preserve"><value>Kadrni olish</value></data>
+  <data name="Vision_FaceIdBiometrics" xml:space="preserve"><value>Face ID biometrikasi</value></data>
+  <data name="Vision_FaceScannerActive" xml:space="preserve"><value>Yuz skaneri faol</value></data>
+  <data name="Vision_ScannerStopped" xml:space="preserve"><value>Skaner to‘xtatilgan</value></data>
+  <data name="Vision_RegistrationName" xml:space="preserve"><value>Ro‘yxatdan o‘tkazish nomi</value></data>
+  <data name="Vision_EnterUserName" xml:space="preserve"><value>Ro‘yxatdan o‘tkazish uchun foydalanuvchi nomini kiriting...</value></data>
+  <data name="Vision_MatchThresholdFormat" xml:space="preserve"><value>Moslik chegarasi ({0:F2})</value></data>
+  <data name="Vision_StartScan" xml:space="preserve"><value>Skanerlashni boshlash</value></data>
+  <data name="Vision_StopScan" xml:space="preserve"><value>Skanerlashni to‘xtatish</value></data>
+  <data name="Vision_RegisterFaceVector" xml:space="preserve"><value>Yuz vektorini ro‘yxatdan o‘tkazish</value></data>
+  <data name="Vision_ScannerDiagnostics" xml:space="preserve"><value>Skaner diagnostikasi</value></data>
+  <data name="Vision_EmulatorMode" xml:space="preserve"><value>Emulyator rejimi (ONNX modellari topilmadi)</value></data>
+  <data name="Vision_FfmpegConfiguration" xml:space="preserve"><value>FFmpeg sozlamalari</value></data>
+  <data name="Vision_FfmpegStreaming" xml:space="preserve"><value>FFmpeg oqimi</value></data>
+  <data name="Vision_StreamSourceFilePath" xml:space="preserve"><value>Oqim manbasi / fayl yo‘li</value></data>
+  <data name="Vision_StreamSourcePlaceholder" xml:space="preserve"><value>RTSP yoki HTTP manzili yoxud mahalliy fayl yo‘li</value></data>
+  <data name="Vision_StreamSourceHelp" xml:space="preserve"><value>Ommaviy video oqimi manzili yoki mahalliy MP4 fayl yo‘lini kiriting.</value></data>
+  <data name="Vision_MaxFps" xml:space="preserve"><value>Maksimal FPS</value></data>
+  <data name="Vision_Format" xml:space="preserve"><value>Format</value></data>
+  <data name="Vision_Width" xml:space="preserve"><value>Eni</value></data>
+  <data name="Vision_Height" xml:space="preserve"><value>Bo‘yi</value></data>
+  <data name="Vision_FfmpegPathOptional" xml:space="preserve"><value>FFmpeg yo‘li (ixtiyoriy)</value></data>
+  <data name="Vision_FfprobePathOptional" xml:space="preserve"><value>FFprobe yo‘li (ixtiyoriy)</value></data>
+  <data name="Vision_StartStream" xml:space="preserve"><value>Oqimni boshlash</value></data>
+  <data name="Vision_SessionConfig" xml:space="preserve"><value>Seans sozlamalari</value></data>
+  <data name="Vision_ActiveSessionId" xml:space="preserve"><value>Faol seans ID</value></data>
+  <data name="Vision_ConnectionStatus" xml:space="preserve"><value>Ulanish holati</value></data>
+  <data name="Vision_ChooseRole" xml:space="preserve"><value>Rolni tanlang</value></data>
+  <data name="Vision_Client" xml:space="preserve"><value>Mijoz</value></data>
+  <data name="Vision_Operator" xml:space="preserve"><value>Operator</value></data>
+  <data name="Vision_ConnectSession" xml:space="preserve"><value>Seansga ulanish</value></data>
+  <data name="Vision_Disconnect" xml:space="preserve"><value>Uzish</value></data>
+  <data name="Vision_ActiveAgents" xml:space="preserve"><value>Faol agentlar</value></data>
+  <data name="Vision_Refresh" xml:space="preserve"><value>Yangilash</value></data>
+  <data name="Vision_NoActiveAgents" xml:space="preserve"><value>Faol ish stoli agent seanslari topilmadi.</value></data>
+  <data name="Vision_Online" xml:space="preserve"><value>Tarmoqda</value></data>
+  <data name="Vision_Connect" xml:space="preserve"><value>Ulanish</value></data>
+  <data name="Vision_CallConfiguration" xml:space="preserve"><value>Qo‘ng‘iroq sozlamalari</value></data>
+  <data name="Vision_CallRoomId" xml:space="preserve"><value>Qo‘ng‘iroq xonasi ID</value></data>
+  <data name="Vision_StartVideoCall" xml:space="preserve"><value>Video qo‘ng‘iroqni boshlash</value></data>
+  <data name="Vision_StartAudioCall" xml:space="preserve"><value>Audio qo‘ng‘iroqni boshlash</value></data>
+  <data name="Vision_HangUp" xml:space="preserve"><value>Qo‘ng‘iroqni tugatish</value></data>
+  <data name="Vision_WebRtcDiagnostics" xml:space="preserve"><value>WebRTC diagnostikasi</value></data>
+  <data name="Vision_AwaitingConnection" xml:space="preserve"><value>Ulanish kutilmoqda...</value></data>
+  <data name="Vision_FfmpegDiagnostics" xml:space="preserve"><value>FFmpeg diagnostikasi</value></data>
+  <data name="Vision_ClearLogs" xml:space="preserve"><value>Jurnallarni tozalash</value></data>
+  <data name="Vision_Breadcrumb" xml:space="preserve"><value>Yo‘l ko‘rsatkichi</value></data>
+  <data name="Vision_LiveDetectionPreview" xml:space="preserve"><value>Jonli aniqlash ko‘rinishi</value></data>
+  <data name="Vision_Frames" xml:space="preserve"><value>Kadrlar:</value></data>
+  <data name="Vision_Fps" xml:space="preserve"><value>FPS:</value></data>
+  <data name="Vision_Inference" xml:space="preserve"><value>Tahlil:</value></data>
+  <data name="Vision_PartnerConnected" xml:space="preserve"><value>Hamkor ulandi</value></data>
+  <data name="Vision_RemoteOperatorWaiting" xml:space="preserve"><value>Masofaviy operator kutilmoqda. Ekranni uzatish uchun ulashishni boshlang.</value></data>
+  <data name="Vision_StartShare" xml:space="preserve"><value>Ulashishni boshlash</value></data>
+  <data name="Vision_AwaitingOperator" xml:space="preserve"><value>Operator kutilmoqda...</value></data>
+  <data name="Vision_OpenRoomOnOperatorPc" xml:space="preserve"><value>Aloqani boshlash uchun ushbu xonani operator kompyuterida oching.</value></data>
+  <data name="Vision_RemoteSupportInactive" xml:space="preserve"><value>Masofaviy yordam seansi faol emas. Oqimni olish uchun Ulanish tugmasini tanlang.</value></data>
+  <data name="Vision_VoiceCallActive" xml:space="preserve"><value>Ovozli qo‘ng‘iroq faol</value></data>
+  <data name="Vision_NoActiveCalls" xml:space="preserve"><value>Faol qo‘ng‘iroqlar yo‘q. Xonani tanlab, audio yoki video qo‘ng‘iroqni boshlang.</value></data>
+  <data name="Vision_StreamNotStarted" xml:space="preserve"><value>Oqim boshlanmadi. Sozlamalarni kiriting va Boshlash tugmasini tanlang.</value></data>
+  <data name="Vision_SessionFormat" xml:space="preserve"><value>Seans: {0}</value></data>
+  <data name="Vision_RoomFormat" xml:space="preserve"><value>Xona: {0}</value></data>
+  <data name="Vision_DefaultCamera" xml:space="preserve"><value>Standart kamera</value></data>
+  <data name="Vision_DetectionOverlay" xml:space="preserve"><value>Aniqlangan obyektlar va ularning chegaralovchi ramkalari</value></data>
+  <data name="Vision_ReadyToScan" xml:space="preserve"><value>Yuzni skanerlashga tayyor.</value></data>
+  <data name="Vision_LivenessUnverified" xml:space="preserve"><value>Haqiqiylik: tasdiqlanmagan</value></data>
+  <data name="Vision_EnterUserNameFirst" xml:space="preserve"><value>Avval foydalanuvchi nomini kiriting.</value></data>
+  <data name="Vision_ScanToRegisterUserFormat" xml:space="preserve"><value>“{0}” foydalanuvchisini ro‘yxatdan o‘tkazish uchun yuzni skanerlang...</value></data>
+  <data name="Vision_NoRecognizedFaces" xml:space="preserve"><value>Kadrda tanilgan yuzlar yo‘q.</value></data>
+  <data name="Vision_LowFaceConfidence" xml:space="preserve"><value>Yuzni aniqlash ishonchliligi past. Kameraga to‘g‘ri qarang.</value></data>
+  <data name="Vision_FaceTooFar" xml:space="preserve"><value>Yuz kameradan juda uzoqda.</value></data>
+  <data name="Vision_FaceOutOfFrame" xml:space="preserve"><value>Yuzning bir qismi kadrdan tashqarida.</value></data>
+  <data name="Vision_RegistrationFailedFormat" xml:space="preserve"><value>Ro‘yxatdan o‘tkazib bo‘lmadi: {0}</value></data>
+  <data name="Vision_RegistrationSucceededFormat" xml:space="preserve"><value>“{0}” foydalanuvchisi muvaffaqiyatli ro‘yxatdan o‘tkazildi!</value></data>
+  <data name="Vision_SaveFaceFailed" xml:space="preserve"><value>Yuzni vektor ma’lumotlar bazasiga saqlab bo‘lmadi.</value></data>
+  <data name="Vision_RecognizedFormat" xml:space="preserve"><value>Tanildi: {0}</value></data>
+  <data name="Vision_NoFaceDetected" xml:space="preserve"><value>Yuz aniqlanmadi. Yuzingizni kamera qarshisiga aniq joylashtiring.</value></data>
+  <data name="Vision_RemoteDetectionActive" xml:space="preserve"><value>Masofaviy aniqlash faol</value></data>
+  <data name="Vision_LivenessNoFace" xml:space="preserve"><value>Haqiqiylik: yuz aniqlanmadi</value></data>
+  <data name="Vision_LivenessSpoofingFormat" xml:space="preserve"><value>Haqiqiylik: qalbakilashtirish aniqlandi ({0})</value></data>
+  <data name="Vision_LivenessStaticSpoof" xml:space="preserve"><value>Haqiqiylik: qalbakilashtirish aniqlandi (harakatsiz yoki emulyatsiya qilingan yuz)</value></data>
+  <data name="Vision_LivenessVerified" xml:space="preserve"><value>Haqiqiylik tasdiqlandi (mikroharakatlar aniqlandi)</value></data>
+  <data name="Vision_LivenessVerifying" xml:space="preserve"><value>Haqiqiylik tekshirilmoqda (qimirlamang...)</value></data>
+  <data name="Vision_LivenessUnverifiedRemote" xml:space="preserve"><value>Haqiqiylik tasdiqlanmagan (masofaviy)</value></data>
+  <data name="Vision_FfmpegAnalysisStarting" xml:space="preserve"><value>Video pleyer va oqimni serverda tahlil qilish ishga tushirilmoqda...</value></data>
+  <data name="Vision_FfmpegAnalysisCancelled" xml:space="preserve"><value>FFmpeg oqim tahlili foydalanuvchi tomonidan bekor qilindi.</value></data>
+  <data name="Vision_FfmpegAnalysisStopped" xml:space="preserve"><value>FFmpeg oqim tahlili to‘xtatildi.</value></data>
+  <data name="Vision_FfmpegStandaloneDisabled" xml:space="preserve"><value>FFmpegProcessor bo‘lmagan mustaqil rejimda FFmpeg oqim tahlili o‘chirilgan.</value></data>
 </root>

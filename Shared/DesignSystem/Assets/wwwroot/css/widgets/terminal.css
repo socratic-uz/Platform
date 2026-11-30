@@ -82,6 +82,7 @@ main[terminal] > section > md-chip-set {
     overflow-x: auto;
     scrollbar-width: none;
     overscroll-behavior-x: contain;
+    overflow-y: clip;
 }
 
 main[terminal] > section > section {

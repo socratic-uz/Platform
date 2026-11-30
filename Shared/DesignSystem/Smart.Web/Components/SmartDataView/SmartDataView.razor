@@ -2,7 +2,6 @@
 @using Material.Web.Components
 @using static Assets.Constants.Icons
 @using static Assets.Constants.Loc.Common
-@using static Material.Web.Components.ButtonVariant
 @typeparam TItem where TItem : class, new()
 
 <article smart-dataview>
@@ -14,18 +13,12 @@
                         FilterChips=@FilterChips
                         OnChipToggled=@OnChipToggled />
 
-        <menu>
-            <Button Variant=@(CurrentMode == ViewMode.Grid ? Filled : Outlined)
-                    Icon=@TableChart
-                    OnClick=@(() => SetViewMode(ViewMode.Grid))>
-                @L[SmartDataViewTable]
-            </Button>
-            <Button Variant=@(CurrentMode == ViewMode.Kanban ? Filled : Outlined)
-                    Icon=@ViewKanban
-                    OnClick=@(() => SetViewMode(ViewMode.Kanban))>
-                @L[SmartDataViewKanban]
-            </Button>
-        </menu>
+        <Tabs aria-label=@L[SmartDataViewTable]
+              ActiveTabIndex=@(CurrentMode == ViewMode.Grid ? 0 : 1)
+              ActiveTabIndexChanged=@SetViewModeByIndex>
+            <Tab Index=@(0) Icon=@TableChart>@L[SmartDataViewTable]</Tab>
+            <Tab Index=@(1) Icon=@ViewKanban>@L[SmartDataViewKanban]</Tab>
+        </Tabs>
     </header>
 
     @if (CurrentMode == ViewMode.Grid)

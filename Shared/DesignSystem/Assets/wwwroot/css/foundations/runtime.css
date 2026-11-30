@@ -8,6 +8,27 @@
     text-align: center;
 }
 
+html[data-theme="dark"] {
+    color-scheme: dark;
+}
+
+html[data-theme="light"] {
+    color-scheme: light;
+}
+
+#blazor-error-ui {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: var(--md-sys-z-toast);
+    width: 100%;
+    padding: 0.6rem 1.25rem 0.7rem 1.25rem;
+    border-radius: var(--md-sys-shape-corner-large);
+    background: var(--md-sys-color-error-container);
+    color: var(--md-sys-color-on-error-container);
+}
+
 #components-reconnect-modal > section[slot="content"] {
     justify-items: center;
     gap: var(--space-md);

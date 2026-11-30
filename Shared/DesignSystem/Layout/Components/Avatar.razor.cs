@@ -635,7 +635,7 @@ namespace Shared.Components
             { "Height", 280 },
             { "OnFrame", Microsoft.AspNetCore.Components.EventCallback.Factory.Create<string>(this, OnFaceIdFrameHandler) },
             { "Autostart", true },
-            { "Style", "width: 100%; height: 100%; object-fit: cover;" }
+            { "FillContainer", true }
         };
 
         public HttpClient? Http => ServiceProvider?.GetService(typeof(HttpClient)) as HttpClient;

@@ -114,8 +114,8 @@
 
                     @if (SelectedGateway == PromotionPaymentGatewayType.UzQr)
                     {
-                        <section style="display: grid; justify-items: center; gap: 1rem; text-align: center;">
-                            <img src=@GetQrCodeImageUrl() alt=@L[QrCodeAlt] style="width: 220px; height: 220px; border-radius: var(--md-sys-shape-corner-medium);" />
+                        <section payment-qr>
+                            <img src=@GetQrCodeImageUrl() alt=@L[QrCodeAlt] />
                             <p>
                                 @L[QrInstruction]
                             </p>
@@ -123,7 +123,7 @@
                     }
                     else
                     {
-                        <section style="display: grid; justify-items: center; gap: 1rem; text-align: center;">
+                        <section payment-redirect>
                             <Icon Name=@OpenInNew />
                             <p>@L[RedirectMessage] <strong>@GetGatewayDisplayName(SelectedGateway)</strong>.</p>
                             <Button Variant=@Filled Href=@GetPaymentGatewayUrl() Target="_blank" TrailingIcon=@OpenInNew>
@@ -132,7 +132,7 @@
                         </section>
                     }
 
-                    <aside style="display: grid; justify-items: center; gap: 0.5rem;">
+                    <aside payment-verification>
                         @if (isVerifyingPayment)
                         {
                             <Progress IsCircular=@true Indeterminate=@true FourColor=@true />
@@ -149,22 +149,22 @@
             }
             else if (CurrentStep == PromotionModalStep.Success)
             {
-                <section modal-body style="text-align: center; justify-items: center;">
-                    <Icon Name=@Verified style="color: var(--md-sys-color-primary); font-size: 48px; width: 48px; height: 48px;" />
+                <section modal-body success-details>
+                    <Icon Name=@Verified success-icon />
                     <h3>@L[SuccessTitle]</h3>
                     <p>
                         @L[SuccessDesc, Product.Name]
                     </p>
 
-                    <ul style="list-style: none; padding: 0; display: grid; gap: 0.5rem; text-align: left;">
-                        <li style="display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0.5rem; align-items: center;">
+                    <ul feeds>
+                        <li>
                             <Icon Name=@ViewCarousel />
                             <span>
                                 <span>@L[YandexFeed]</span>
                                 <code>/feeds/yandex/@(OrganizationId).xml</code>
                             </span>
                         </li>
-                        <li style="display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0.5rem; align-items: center;">
+                        <li>
                             <Icon Name=@ShoppingBasket />
                             <span>
                                 <span>@L[GoogleFeed]</span>

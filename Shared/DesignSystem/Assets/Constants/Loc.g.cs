@@ -11,7 +11,7 @@ namespace Assets.Constants
 {
     /// <summary>
     /// Strongly-typed string keys for <see cref="Microsoft.Extensions.Localization.IStringLocalizer"/>.
-    /// Total unique keys: 1719.
+    /// Total unique keys: 1830.
     /// </summary>
     public static class Loc
     {
@@ -471,7 +471,7 @@ namespace Assets.Constants
         }
 
         /// <summary>
-        /// Domain group: Common (580 keys). Use with <c>@using static Assets.Constants.Loc.Common;</c>.
+        /// Domain group: Common (588 keys). Use with <c>@using static Assets.Constants.Loc.Common;</c>.
         /// </summary>
         public static class Common
         {
@@ -1255,6 +1255,14 @@ namespace Assets.Constants
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Description&quot;
             /// </summary>
             public const string DescriptionText = "Description";
+
+            /// <summary>
+            /// Key: <c>DetectionControls</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Настройки детектора&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Aniqlash boshqaruvlari&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Detection controls&quot;
+            /// </summary>
+            public const string DetectionControls = "DetectionControls";
 
             /// <summary>
             /// Key: <c>District</c><br/>
@@ -4639,6 +4647,62 @@ namespace Assets.Constants
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Table&quot;
             /// </summary>
             public const string SmartDataViewTable = "SmartDataView_Table";
+
+            /// <summary>
+            /// Key: <c>SmartFormCannotCreateType</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Не удалось создать экземпляр типа {0}&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;{0} nusxasini yaratib bo‘lmadi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Unable to create an instance of {0}&quot;
+            /// </summary>
+            public const string SmartFormCannotCreateType = "SmartFormCannotCreateType";
+
+            /// <summary>
+            /// Key: <c>SmartFormCheckboxReadError</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Не удалось прочитать значение флажка «{0}»&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;“{0}” belgilash katagi qiymatini o‘qib bo‘lmadi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Unable to read the value for checkbox '{0}'&quot;
+            /// </summary>
+            public const string SmartFormCheckboxReadError = "SmartFormCheckboxReadError";
+
+            /// <summary>
+            /// Key: <c>SmartFormEnumFallback</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Не удалось отобразить «{0}» в виде чипов; используется список выбора&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;“{0}”ni chiplar ko‘rinishida ko‘rsatib bo‘lmadi; tanlash ro‘yxati ishlatiladi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Unable to display '{0}' as chips; using a select control instead&quot;
+            /// </summary>
+            public const string SmartFormEnumFallback = "SmartFormEnumFallback";
+
+            /// <summary>
+            /// Key: <c>SmartFormEnumInvalidType</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;«{0}» не является типом перечисления&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;“{0}” enum turi emas&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;'{0}' is not an enum type&quot;
+            /// </summary>
+            public const string SmartFormEnumInvalidType = "SmartFormEnumInvalidType";
+
+            /// <summary>
+            /// Key: <c>SmartFormEnumRenderError</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Не удалось отобразить список значений «{0}»&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;“{0}” enum tanlagichini ko‘rsatib bo‘lmadi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Unable to render the enum selector for '{0}'&quot;
+            /// </summary>
+            public const string SmartFormEnumRenderError = "SmartFormEnumRenderError";
+
+            /// <summary>
+            /// Key: <c>SmartFormRenderFieldError</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Не удалось отобразить поле «{0}»: {1}&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;“{0}” maydonini ko‘rsatib bo‘lmadi: {1}&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Unable to render field '{0}': {1}&quot;
+            /// </summary>
+            public const string SmartFormRenderFieldError = "SmartFormRenderFieldError";
+
+            /// <summary>
+            /// Key: <c>SmartFormSmartCheckboxFallback</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Не удалось отобразить «{0}» как набор флажков; используется список выбора&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;“{0}”ni aqlli belgilash kataklari sifatida ko‘rsatib bo‘lmadi; tanlash ro‘yxati ishlatiladi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Unable to display '{0}' as smart checkboxes; using a select control instead&quot;
+            /// </summary>
+            public const string SmartFormSmartCheckboxFallback = "SmartFormSmartCheckboxFallback";
 
             /// <summary>
             /// Key: <c>SmartGrid_Disabled</c><br/>
@@ -33809,6 +33873,2477 @@ namespace Assets.Constants
 
         }
 
+        /// <summary>
+        /// Domain group: Vision (308 keys). Use with <c>@using static Assets.Constants.Loc.Vision;</c>.
+        /// </summary>
+        public static class Vision
+        {
+            /// <summary>
+            /// Key: <c>Vision_ActiveAgents</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Активные агенты&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Faol agentlar&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Active agents&quot;
+            /// </summary>
+            public const string ActiveAgents = "Vision_ActiveAgents";
+
+            /// <summary>
+            /// Key: <c>Vision_ActiveSessionId</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;ID активной сессии&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Faol seans ID&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Active session ID&quot;
+            /// </summary>
+            public const string ActiveSessionId = "Vision_ActiveSessionId";
+
+            /// <summary>
+            /// Key: <c>Vision_AwaitingConnection</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Ожидание подключения...&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ulanish kutilmoqda...&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Awaiting connection...&quot;
+            /// </summary>
+            public const string AwaitingConnection = "Vision_AwaitingConnection";
+
+            /// <summary>
+            /// Key: <c>Vision_AwaitingOperator</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Ожидание оператора...&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Operator kutilmoqda...&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Awaiting operator...&quot;
+            /// </summary>
+            public const string AwaitingOperator = "Vision_AwaitingOperator";
+
+            /// <summary>
+            /// Key: <c>Vision_Breadcrumb</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Навигационная цепочка&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yo‘l ko‘rsatkichi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Breadcrumb&quot;
+            /// </summary>
+            public const string Breadcrumb = "Vision_Breadcrumb";
+
+            /// <summary>
+            /// Key: <c>Vision_CallConfiguration</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Настройки звонка&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Qo‘ng‘iroq sozlamalari&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Call configuration&quot;
+            /// </summary>
+            public const string CallConfiguration = "Vision_CallConfiguration";
+
+            /// <summary>
+            /// Key: <c>Vision_CallRoomId</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;ID комнаты звонка&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Qo‘ng‘iroq xonasi ID&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Call room ID&quot;
+            /// </summary>
+            public const string CallRoomId = "Vision_CallRoomId";
+
+            /// <summary>
+            /// Key: <c>Vision_Call</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Звонок&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Qo‘ng‘iroq&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Call&quot;
+            /// </summary>
+            public const string CallText = "Vision_Call";
+
+            /// <summary>
+            /// Key: <c>Vision_CameraDevice</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Устройство камеры&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Kamera qurilmasi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Camera device&quot;
+            /// </summary>
+            public const string CameraDevice = "Vision_CameraDevice";
+
+            /// <summary>
+            /// Key: <c>Vision_CameraRationale</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Доступ к камере используется только для обнаружения объектов ИИ и биометрии Face ID. Видео обрабатывается локально и безопасно.&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Kameraga kirish faqat AI obyektlarni aniqlashi va Face ID biometrikasi uchun ishlatiladi. Video mahalliy va xavfsiz qayta ishlanadi.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Camera access is used only for AI object detection and Face ID biometrics. Video is processed locally and securely.&quot;
+            /// </summary>
+            public const string CameraRationale = "Vision_CameraRationale";
+
+            /// <summary>
+            /// Key: <c>Vision_CaptureFrame</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Снять кадр&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Kadrni olish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Capture frame&quot;
+            /// </summary>
+            public const string CaptureFrame = "Vision_CaptureFrame";
+
+            /// <summary>
+            /// Key: <c>Vision_ChooseRole</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Выберите роль&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Rolni tanlang&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Choose a role&quot;
+            /// </summary>
+            public const string ChooseRole = "Vision_ChooseRole";
+
+            /// <summary>
+            /// Key: <c>Vision_ClearLogs</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Очистить журналы&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Jurnallarni tozalash&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Clear logs&quot;
+            /// </summary>
+            public const string ClearLogs = "Vision_ClearLogs";
+
+            /// <summary>
+            /// Key: <c>Vision_Client</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Клиент&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Mijoz&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Client&quot;
+            /// </summary>
+            public const string Client = "Vision_Client";
+
+            /// <summary>
+            /// Key: <c>Vision_Connect</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Подключиться&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ulanish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Connect&quot;
+            /// </summary>
+            public const string Connect = "Vision_Connect";
+
+            /// <summary>
+            /// Key: <c>Vision_ConnectionStatus</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Состояние подключения&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ulanish holati&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Connection status&quot;
+            /// </summary>
+            public const string ConnectionStatus = "Vision_ConnectionStatus";
+
+            /// <summary>
+            /// Key: <c>Vision_ConnectSession</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Подключиться к сессии&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Seansga ulanish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Connect session&quot;
+            /// </summary>
+            public const string ConnectSession = "Vision_ConnectSession";
+
+            /// <summary>
+            /// Key: <c>Vision_Controls</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Настройки детектора&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Aniqlash boshqaruvlari&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Detection controls&quot;
+            /// </summary>
+            public const string Controls = "Vision_Controls";
+
+            /// <summary>
+            /// Key: <c>Vision_DefaultCamera</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Камера по умолчанию&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Standart kamera&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Default camera&quot;
+            /// </summary>
+            public const string DefaultCamera = "Vision_DefaultCamera";
+
+            /// <summary>
+            /// Key: <c>Vision_DetectionOverlay</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Обнаруженные объекты и ограничивающие рамки&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Aniqlangan obyektlar va ularning chegaralovchi ramkalari&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Detected objects and their bounding boxes&quot;
+            /// </summary>
+            public const string DetectionOverlay = "Vision_DetectionOverlay";
+
+            /// <summary>
+            /// Key: <c>Vision_Disconnect</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Отключиться&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Uzish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Disconnect&quot;
+            /// </summary>
+            public const string Disconnect = "Vision_Disconnect";
+
+            /// <summary>
+            /// Key: <c>Vision_EmulatorMode</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Режим эмуляции (модели ONNX не найдены)&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Emulyator rejimi (ONNX modellari topilmadi)&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Emulator mode (no ONNX models found)&quot;
+            /// </summary>
+            public const string EmulatorMode = "Vision_EmulatorMode";
+
+            /// <summary>
+            /// Key: <c>Vision_EnterUserName</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Введите имя пользователя для регистрации...&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ro‘yxatdan o‘tkazish uchun foydalanuvchi nomini kiriting...&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Enter the user's name to register...&quot;
+            /// </summary>
+            public const string EnterUserName = "Vision_EnterUserName";
+
+            /// <summary>
+            /// Key: <c>Vision_EnterUserNameFirst</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Сначала введите имя пользователя.&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Avval foydalanuvchi nomini kiriting.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Enter a user name first.&quot;
+            /// </summary>
+            public const string EnterUserNameFirst = "Vision_EnterUserNameFirst";
+
+            /// <summary>
+            /// Key: <c>Vision_FaceId</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Распознавание лиц&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Face ID&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Face ID&quot;
+            /// </summary>
+            public const string FaceId = "Vision_FaceId";
+
+            /// <summary>
+            /// Key: <c>Vision_FaceIdBiometrics</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Биометрия Face ID&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Face ID biometrikasi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Face ID biometrics&quot;
+            /// </summary>
+            public const string FaceIdBiometrics = "Vision_FaceIdBiometrics";
+
+            /// <summary>
+            /// Key: <c>Vision_FaceOutOfFrame</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Лицо частично за пределами кадра.&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yuzning bir qismi kadrdan tashqarida.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Face is partially out of frame.&quot;
+            /// </summary>
+            public const string FaceOutOfFrame = "Vision_FaceOutOfFrame";
+
+            /// <summary>
+            /// Key: <c>Vision_FaceScannerActive</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Сканер лица активен&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yuz skaneri faol&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Face scanner active&quot;
+            /// </summary>
+            public const string FaceScannerActive = "Vision_FaceScannerActive";
+
+            /// <summary>
+            /// Key: <c>Vision_FaceTooFar</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Лицо слишком далеко от камеры.&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yuz kameradan juda uzoqda.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Face is too far from the camera.&quot;
+            /// </summary>
+            public const string FaceTooFar = "Vision_FaceTooFar";
+
+            /// <summary>
+            /// Key: <c>Vision_FfmpegAnalysisCancelled</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Анализ потока FFmpeg отменён пользователем.&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;FFmpeg oqim tahlili foydalanuvchi tomonidan bekor qilindi.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;FFmpeg stream analysis cancelled by user.&quot;
+            /// </summary>
+            public const string FfmpegAnalysisCancelled = "Vision_FfmpegAnalysisCancelled";
+
+            /// <summary>
+            /// Key: <c>Vision_FfmpegAnalysisStarting</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Запуск видеопроигрывателя и серверного анализа потока...&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Video pleyer va oqimni serverda tahlil qilish ishga tushirilmoqda...&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Starting native video player and server-side analysis stream...&quot;
+            /// </summary>
+            public const string FfmpegAnalysisStarting = "Vision_FfmpegAnalysisStarting";
+
+            /// <summary>
+            /// Key: <c>Vision_FfmpegAnalysisStopped</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Анализ потока FFmpeg остановлен.&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;FFmpeg oqim tahlili to‘xtatildi.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;FFmpeg stream analysis stopped.&quot;
+            /// </summary>
+            public const string FfmpegAnalysisStopped = "Vision_FfmpegAnalysisStopped";
+
+            /// <summary>
+            /// Key: <c>Vision_FfmpegConfiguration</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Настройки FFmpeg&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;FFmpeg sozlamalari&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;FFmpeg configuration&quot;
+            /// </summary>
+            public const string FfmpegConfiguration = "Vision_FfmpegConfiguration";
+
+            /// <summary>
+            /// Key: <c>Vision_FfmpegDiagnostics</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Диагностика FFmpeg&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;FFmpeg diagnostikasi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;FFmpeg diagnostics&quot;
+            /// </summary>
+            public const string FfmpegDiagnostics = "Vision_FfmpegDiagnostics";
+
+            /// <summary>
+            /// Key: <c>Vision_FfmpegPathOptional</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Путь к FFmpeg (необязательно)&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;FFmpeg yo‘li (ixtiyoriy)&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;FFmpeg path (optional)&quot;
+            /// </summary>
+            public const string FfmpegPathOptional = "Vision_FfmpegPathOptional";
+
+            /// <summary>
+            /// Key: <c>Vision_FfmpegStandaloneDisabled</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Анализ потока FFmpeg отключён в автономном режиме без FFmpegProcessor.&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;FFmpegProcessor bo‘lmagan mustaqil rejimda FFmpeg oqim tahlili o‘chirilgan.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;FFmpeg stream analysis is disabled in standalone mode without FFmpegProcessor.&quot;
+            /// </summary>
+            public const string FfmpegStandaloneDisabled = "Vision_FfmpegStandaloneDisabled";
+
+            /// <summary>
+            /// Key: <c>Vision_FfmpegStreaming</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Поток FFmpeg&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;FFmpeg oqimi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;FFmpeg streaming&quot;
+            /// </summary>
+            public const string FfmpegStreaming = "Vision_FfmpegStreaming";
+
+            /// <summary>
+            /// Key: <c>Vision_FfprobePathOptional</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Путь к FFprobe (необязательно)&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;FFprobe yo‘li (ixtiyoriy)&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;FFprobe path (optional)&quot;
+            /// </summary>
+            public const string FfprobePathOptional = "Vision_FfprobePathOptional";
+
+            /// <summary>
+            /// Key: <c>Vision_Format</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Формат&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Format&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Format&quot;
+            /// </summary>
+            public const string Format = "Vision_Format";
+
+            /// <summary>
+            /// Key: <c>Vision_Fps</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Кадров/с:&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;FPS:&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;FPS:&quot;
+            /// </summary>
+            public const string Fps = "Vision_Fps";
+
+            /// <summary>
+            /// Key: <c>Vision_Frames</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Кадры:&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Kadrlar:&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Frames:&quot;
+            /// </summary>
+            public const string Frames = "Vision_Frames";
+
+            /// <summary>
+            /// Key: <c>Vision_HangUp</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Завершить звонок&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Qo‘ng‘iroqni tugatish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Hang up&quot;
+            /// </summary>
+            public const string HangUp = "Vision_HangUp";
+
+            /// <summary>
+            /// Key: <c>Vision_Height</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Высота&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Bo‘yi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Height&quot;
+            /// </summary>
+            public const string HeightText = "Vision_Height";
+
+            /// <summary>
+            /// Key: <c>Vision_Inference</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Обработка:&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Tahlil:&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Inference:&quot;
+            /// </summary>
+            public const string Inference = "Vision_Inference";
+
+            /// <summary>
+            /// Key: <c>Vision_LiveDetectionPreview</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Предпросмотр распознавания в реальном времени&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Jonli aniqlash ko‘rinishi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Live detection preview&quot;
+            /// </summary>
+            public const string LiveDetectionPreview = "Vision_LiveDetectionPreview";
+
+            /// <summary>
+            /// Key: <c>Vision_LivenessNoFace</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Проверка подлинности: лицо не обнаружено&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Haqiqiylik: yuz aniqlanmadi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Liveness: No face detected&quot;
+            /// </summary>
+            public const string LivenessNoFace = "Vision_LivenessNoFace";
+
+            /// <summary>
+            /// Key: <c>Vision_LivenessSpoofingFormat</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Проверка подлинности: обнаружена подмена ({0})&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Haqiqiylik: qalbakilashtirish aniqlandi ({0})&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Liveness: Spoofing detected ({0})&quot;
+            /// </summary>
+            public const string LivenessSpoofingFormat = "Vision_LivenessSpoofingFormat";
+
+            /// <summary>
+            /// Key: <c>Vision_LivenessStaticSpoof</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Проверка подлинности: обнаружена подмена (неподвижное или эмулированное лицо)&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Haqiqiylik: qalbakilashtirish aniqlandi (harakatsiz yoki emulyatsiya qilingan yuz)&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Liveness: Spoofing detected (static or emulated face)&quot;
+            /// </summary>
+            public const string LivenessStaticSpoof = "Vision_LivenessStaticSpoof";
+
+            /// <summary>
+            /// Key: <c>Vision_LivenessUnverified</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Проверка подлинности: не подтверждена&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Haqiqiylik: tasdiqlanmagan&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Liveness: Unverified&quot;
+            /// </summary>
+            public const string LivenessUnverified = "Vision_LivenessUnverified";
+
+            /// <summary>
+            /// Key: <c>Vision_LivenessUnverifiedRemote</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Проверка подлинности не подтверждена (удалённо)&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Haqiqiylik tasdiqlanmagan (masofaviy)&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Liveness: Unverified (remote)&quot;
+            /// </summary>
+            public const string LivenessUnverifiedRemote = "Vision_LivenessUnverifiedRemote";
+
+            /// <summary>
+            /// Key: <c>Vision_LivenessVerified</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Проверка подлинности пройдена (обнаружены микродвижения)&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Haqiqiylik tasdiqlandi (mikroharakatlar aniqlandi)&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Liveness: Verified (micro-movements detected)&quot;
+            /// </summary>
+            public const string LivenessVerified = "Vision_LivenessVerified";
+
+            /// <summary>
+            /// Key: <c>Vision_LivenessVerifying</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Проверка подлинности: выполняется (не двигайтесь...)&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Haqiqiylik tekshirilmoqda (qimirlamang...)&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Liveness: Verifying (keep still...)&quot;
+            /// </summary>
+            public const string LivenessVerifying = "Vision_LivenessVerifying";
+
+            /// <summary>
+            /// Key: <c>Vision_LowFaceConfidence</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Низкая уверенность распознавания. Посмотрите прямо в камеру.&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yuzni aniqlash ishonchliligi past. Kameraga to‘g‘ri qarang.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Low face detection confidence. Look directly at the camera.&quot;
+            /// </summary>
+            public const string LowFaceConfidence = "Vision_LowFaceConfidence";
+
+            /// <summary>
+            /// Key: <c>Vision_MatchThresholdFormat</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Порог совпадения ({0:F2})&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Moslik chegarasi ({0:F2})&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Match threshold ({0:F2})&quot;
+            /// </summary>
+            public const string MatchThresholdFormat = "Vision_MatchThresholdFormat";
+
+            /// <summary>
+            /// Key: <c>Vision_MaxFps</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Максимальная частота кадров&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Maksimal FPS&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Maximum FPS&quot;
+            /// </summary>
+            public const string MaxFps = "Vision_MaxFps";
+
+            /// <summary>
+            /// Key: <c>Vision_NoActiveAgents</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Активные сессии настольных агентов не найдены.&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Faol ish stoli agent seanslari topilmadi.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;No active desktop agent sessions detected.&quot;
+            /// </summary>
+            public const string NoActiveAgents = "Vision_NoActiveAgents";
+
+            /// <summary>
+            /// Key: <c>Vision_NoActiveCalls</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Нет активных звонков. Выберите комнату и начните аудио- или видеозвонок.&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Faol qo‘ng‘iroqlar yo‘q. Xonani tanlab, audio yoki video qo‘ng‘iroqni boshlang.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;No active calls. Select a room and start an audio or video call.&quot;
+            /// </summary>
+            public const string NoActiveCalls = "Vision_NoActiveCalls";
+
+            /// <summary>
+            /// Key: <c>Vision_NoFaceDetected</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Лицо не обнаружено. Расположите лицо прямо перед камерой.&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yuz aniqlanmadi. Yuzingizni kamera qarshisiga aniq joylashtiring.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;No face detected. Position your face clearly in front of the camera.&quot;
+            /// </summary>
+            public const string NoFaceDetected = "Vision_NoFaceDetected";
+
+            /// <summary>
+            /// Key: <c>Vision_NoRecognizedFaces</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;В кадре не распознаны лица.&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Kadrda tanilgan yuzlar yo‘q.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;No recognized faces in frame.&quot;
+            /// </summary>
+            public const string NoRecognizedFaces = "Vision_NoRecognizedFaces";
+
+            /// <summary>
+            /// Key: <c>Vision_OpenRoomOnOperatorPc</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Откройте эту комнату на ПК оператора, чтобы установить связь.&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Aloqani boshlash uchun ushbu xonani operator kompyuterida oching.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Open this room on the operator's PC to start communication.&quot;
+            /// </summary>
+            public const string OpenRoomOnOperatorPc = "Vision_OpenRoomOnOperatorPc";
+
+            /// <summary>
+            /// Key: <c>Vision_Operator</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Оператор&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Operator&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Operator&quot;
+            /// </summary>
+            public const string Operator = "Vision_Operator";
+
+            /// <summary>
+            /// Key: <c>Vision_PageTitle</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;AI-детектор и обработчик видеопотока&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;AI detektori va video oqim protsessori&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;AI detector and stream processor&quot;
+            /// </summary>
+            public const string PageTitleText = "Vision_PageTitle";
+
+            /// <summary>
+            /// Key: <c>Vision_PartnerConnected</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Партнёр подключён&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Hamkor ulandi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Partner is connected&quot;
+            /// </summary>
+            public const string PartnerConnected = "Vision_PartnerConnected";
+
+            /// <summary>
+            /// Key: <c>Vision_ReadyToScan</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Готово к сканированию лица.&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yuzni skanerlashga tayyor.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Ready to scan a face.&quot;
+            /// </summary>
+            public const string ReadyToScan = "Vision_ReadyToScan";
+
+            /// <summary>
+            /// Key: <c>Vision_RecognizedFormat</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Распознано: {0}&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Tanildi: {0}&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Recognized: {0}&quot;
+            /// </summary>
+            public const string RecognizedFormat = "Vision_RecognizedFormat";
+
+            /// <summary>
+            /// Key: <c>Vision_RegisterFaceVector</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Зарегистрировать вектор лица&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yuz vektorini ro‘yxatdan o‘tkazish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Register face vector&quot;
+            /// </summary>
+            public const string RegisterFaceVector = "Vision_RegisterFaceVector";
+
+            /// <summary>
+            /// Key: <c>Vision_RegistrationFailedFormat</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Не удалось зарегистрировать лицо: {0}&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ro‘yxatdan o‘tkazib bo‘lmadi: {0}&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Registration failed: {0}&quot;
+            /// </summary>
+            public const string RegistrationFailedFormat = "Vision_RegistrationFailedFormat";
+
+            /// <summary>
+            /// Key: <c>Vision_RegistrationName</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Имя для регистрации&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ro‘yxatdan o‘tkazish nomi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Registration name&quot;
+            /// </summary>
+            public const string RegistrationName = "Vision_RegistrationName";
+
+            /// <summary>
+            /// Key: <c>Vision_RegistrationSucceededFormat</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Пользователь «{0}» успешно зарегистрирован!&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;“{0}” foydalanuvchisi muvaffaqiyatli ro‘yxatdan o‘tkazildi!&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Successfully registered user '{0}'!&quot;
+            /// </summary>
+            public const string RegistrationSucceededFormat = "Vision_RegistrationSucceededFormat";
+
+            /// <summary>
+            /// Key: <c>Vision_RemoteDetectionActive</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Удалённое распознавание активно&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Masofaviy aniqlash faol&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Remote detection active&quot;
+            /// </summary>
+            public const string RemoteDetectionActive = "Vision_RemoteDetectionActive";
+
+            /// <summary>
+            /// Key: <c>Vision_RemoteOperatorWaiting</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Ожидается удалённый оператор. Начните демонстрацию, чтобы передать экран.&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Masofaviy operator kutilmoqda. Ekranni uzatish uchun ulashishni boshlang.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Your remote operator is waiting. Start sharing to send your screen.&quot;
+            /// </summary>
+            public const string RemoteOperatorWaiting = "Vision_RemoteOperatorWaiting";
+
+            /// <summary>
+            /// Key: <c>Vision_RemoteSupportInactive</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Сессия удалённой поддержки неактивна. Нажмите «Подключиться», чтобы захватить поток.&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Masofaviy yordam seansi faol emas. Oqimni olish uchun Ulanish tugmasini tanlang.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Remote support is inactive. Select Connect to capture the stream.&quot;
+            /// </summary>
+            public const string RemoteSupportInactive = "Vision_RemoteSupportInactive";
+
+            /// <summary>
+            /// Key: <c>Vision_RoomFormat</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Комната: {0}&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Xona: {0}&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Room: {0}&quot;
+            /// </summary>
+            public const string RoomFormat = "Vision_RoomFormat";
+
+            /// <summary>
+            /// Key: <c>Vision_SaveFaceFailed</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Не удалось сохранить лицо в векторной базе данных.&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yuzni vektor ma’lumotlar bazasiga saqlab bo‘lmadi.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Failed to save face in the vector database.&quot;
+            /// </summary>
+            public const string SaveFaceFailed = "Vision_SaveFaceFailed";
+
+            /// <summary>
+            /// Key: <c>Vision_ScannerDiagnostics</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Диагностика сканера&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Skaner diagnostikasi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Scanner diagnostics&quot;
+            /// </summary>
+            public const string ScannerDiagnostics = "Vision_ScannerDiagnostics";
+
+            /// <summary>
+            /// Key: <c>Vision_ScannerStopped</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Сканер остановлен&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Skaner to‘xtatilgan&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Scanner stopped&quot;
+            /// </summary>
+            public const string ScannerStopped = "Vision_ScannerStopped";
+
+            /// <summary>
+            /// Key: <c>Vision_ScanToRegisterUserFormat</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Просканируйте лицо для регистрации пользователя «{0}»...&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;“{0}” foydalanuvchisini ro‘yxatdan o‘tkazish uchun yuzni skanerlang...&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Scan a face to register user '{0}'...&quot;
+            /// </summary>
+            public const string ScanToRegisterUserFormat = "Vision_ScanToRegisterUserFormat";
+
+            /// <summary>
+            /// Key: <c>Vision_SessionConfig</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Настройки сессии&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Seans sozlamalari&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Session configuration&quot;
+            /// </summary>
+            public const string SessionConfig = "Vision_SessionConfig";
+
+            /// <summary>
+            /// Key: <c>Vision_SessionFormat</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Сессия: {0}&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Seans: {0}&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Session: {0}&quot;
+            /// </summary>
+            public const string SessionFormat = "Vision_SessionFormat";
+
+            /// <summary>
+            /// Key: <c>Vision_StartAudioCall</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Начать аудиозвонок&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Audio qo‘ng‘iroqni boshlash&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Start audio call&quot;
+            /// </summary>
+            public const string StartAudioCall = "Vision_StartAudioCall";
+
+            /// <summary>
+            /// Key: <c>Vision_StartScan</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Начать сканирование&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Skanerlashni boshlash&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Start scan&quot;
+            /// </summary>
+            public const string StartScan = "Vision_StartScan";
+
+            /// <summary>
+            /// Key: <c>Vision_StartShare</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Начать демонстрацию&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ulashishni boshlash&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Start share&quot;
+            /// </summary>
+            public const string StartShare = "Vision_StartShare";
+
+            /// <summary>
+            /// Key: <c>Vision_StartStream</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Запустить поток&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Oqimni boshlash&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Start stream&quot;
+            /// </summary>
+            public const string StartStream = "Vision_StartStream";
+
+            /// <summary>
+            /// Key: <c>Vision_StartVideoCall</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Начать видеозвонок&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Video qo‘ng‘iroqni boshlash&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Start video call&quot;
+            /// </summary>
+            public const string StartVideoCall = "Vision_StartVideoCall";
+
+            /// <summary>
+            /// Key: <c>Vision_StartWebcam</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Запустить веб-камеру&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Veb-kamerani ishga tushirish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Start webcam&quot;
+            /// </summary>
+            public const string StartWebcam = "Vision_StartWebcam";
+
+            /// <summary>
+            /// Key: <c>Vision_Stopped</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Остановлено&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;To‘xtatilgan&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Stopped&quot;
+            /// </summary>
+            public const string Stopped = "Vision_Stopped";
+
+            /// <summary>
+            /// Key: <c>Vision_StopScan</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Остановить сканирование&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Skanerlashni to‘xtatish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Stop scan&quot;
+            /// </summary>
+            public const string StopScan = "Vision_StopScan";
+
+            /// <summary>
+            /// Key: <c>Vision_Stop</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Остановить&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;To‘xtatish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Stop&quot;
+            /// </summary>
+            public const string StopText = "Vision_Stop";
+
+            /// <summary>
+            /// Key: <c>Vision_StreamModes</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Режимы потока&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Oqim rejimlari&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Stream modes&quot;
+            /// </summary>
+            public const string StreamModes = "Vision_StreamModes";
+
+            /// <summary>
+            /// Key: <c>Vision_StreamNotStarted</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Поток не запущен. Настройте параметры и нажмите «Запустить».&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Oqim boshlanmadi. Sozlamalarni kiriting va Boshlash tugmasini tanlang.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Stream not started. Configure the settings and select Start.&quot;
+            /// </summary>
+            public const string StreamNotStarted = "Vision_StreamNotStarted";
+
+            /// <summary>
+            /// Key: <c>Vision_StreamSourceFilePath</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Источник потока / путь к файлу&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Oqim manbasi / fayl yo‘li&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Stream source / file path&quot;
+            /// </summary>
+            public const string StreamSourceFilePath = "Vision_StreamSourceFilePath";
+
+            /// <summary>
+            /// Key: <c>Vision_StreamSourceHelp</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Укажите общедоступный адрес видеопотока или путь к локальному MP4.&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ommaviy video oqimi manzili yoki mahalliy MP4 fayl yo‘lini kiriting.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Try public video stream URLs or local MP4 paths.&quot;
+            /// </summary>
+            public const string StreamSourceHelp = "Vision_StreamSourceHelp";
+
+            /// <summary>
+            /// Key: <c>Vision_StreamSourcePlaceholder</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;RTSP- или HTTP-адрес либо локальный путь к файлу&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;RTSP yoki HTTP manzili yoxud mahalliy fayl yo‘li&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;RTSP or HTTP URL, or local file path&quot;
+            /// </summary>
+            public const string StreamSourcePlaceholder = "Vision_StreamSourcePlaceholder";
+
+            /// <summary>
+            /// Key: <c>Vision_Title</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;AI-детектор&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;AI detektori&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;AI Detector&quot;
+            /// </summary>
+            public const string TitleText = "Vision_Title";
+
+            /// <summary>
+            /// Key: <c>Vision_ActiveAgents</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Активные агенты&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Faol agentlar&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Active agents&quot;
+            /// </summary>
+            public const string Vision_ActiveAgents = "Vision_ActiveAgents";
+
+            /// <summary>
+            /// Key: <c>Vision_ActiveSessionId</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;ID активной сессии&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Faol seans ID&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Active session ID&quot;
+            /// </summary>
+            public const string Vision_ActiveSessionId = "Vision_ActiveSessionId";
+
+            /// <summary>
+            /// Key: <c>Vision_AwaitingConnection</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Ожидание подключения...&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ulanish kutilmoqda...&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Awaiting connection...&quot;
+            /// </summary>
+            public const string Vision_AwaitingConnection = "Vision_AwaitingConnection";
+
+            /// <summary>
+            /// Key: <c>Vision_AwaitingOperator</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Ожидание оператора...&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Operator kutilmoqda...&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Awaiting operator...&quot;
+            /// </summary>
+            public const string Vision_AwaitingOperator = "Vision_AwaitingOperator";
+
+            /// <summary>
+            /// Key: <c>Vision_Breadcrumb</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Навигационная цепочка&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yo‘l ko‘rsatkichi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Breadcrumb&quot;
+            /// </summary>
+            public const string Vision_Breadcrumb = "Vision_Breadcrumb";
+
+            /// <summary>
+            /// Key: <c>Vision_Call</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Звонок&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Qo‘ng‘iroq&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Call&quot;
+            /// </summary>
+            public const string Vision_Call = "Vision_Call";
+
+            /// <summary>
+            /// Key: <c>Vision_CallConfiguration</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Настройки звонка&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Qo‘ng‘iroq sozlamalari&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Call configuration&quot;
+            /// </summary>
+            public const string Vision_CallConfiguration = "Vision_CallConfiguration";
+
+            /// <summary>
+            /// Key: <c>Vision_CallRoomId</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;ID комнаты звонка&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Qo‘ng‘iroq xonasi ID&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Call room ID&quot;
+            /// </summary>
+            public const string Vision_CallRoomId = "Vision_CallRoomId";
+
+            /// <summary>
+            /// Key: <c>Vision_CameraDevice</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Устройство камеры&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Kamera qurilmasi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Camera device&quot;
+            /// </summary>
+            public const string Vision_CameraDevice = "Vision_CameraDevice";
+
+            /// <summary>
+            /// Key: <c>Vision_CameraRationale</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Доступ к камере используется только для обнаружения объектов ИИ и биометрии Face ID. Видео обрабатывается локально и безопасно.&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Kameraga kirish faqat AI obyektlarni aniqlashi va Face ID biometrikasi uchun ishlatiladi. Video mahalliy va xavfsiz qayta ishlanadi.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Camera access is used only for AI object detection and Face ID biometrics. Video is processed locally and securely.&quot;
+            /// </summary>
+            public const string Vision_CameraRationale = "Vision_CameraRationale";
+
+            /// <summary>
+            /// Key: <c>Vision_CaptureFrame</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Снять кадр&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Kadrni olish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Capture frame&quot;
+            /// </summary>
+            public const string Vision_CaptureFrame = "Vision_CaptureFrame";
+
+            /// <summary>
+            /// Key: <c>Vision_ChooseRole</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Выберите роль&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Rolni tanlang&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Choose a role&quot;
+            /// </summary>
+            public const string Vision_ChooseRole = "Vision_ChooseRole";
+
+            /// <summary>
+            /// Key: <c>Vision_ClearLogs</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Очистить журналы&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Jurnallarni tozalash&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Clear logs&quot;
+            /// </summary>
+            public const string Vision_ClearLogs = "Vision_ClearLogs";
+
+            /// <summary>
+            /// Key: <c>Vision_Client</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Клиент&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Mijoz&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Client&quot;
+            /// </summary>
+            public const string Vision_Client = "Vision_Client";
+
+            /// <summary>
+            /// Key: <c>Vision_Connect</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Подключиться&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ulanish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Connect&quot;
+            /// </summary>
+            public const string Vision_Connect = "Vision_Connect";
+
+            /// <summary>
+            /// Key: <c>Vision_ConnectionStatus</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Состояние подключения&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ulanish holati&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Connection status&quot;
+            /// </summary>
+            public const string Vision_ConnectionStatus = "Vision_ConnectionStatus";
+
+            /// <summary>
+            /// Key: <c>Vision_ConnectSession</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Подключиться к сессии&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Seansga ulanish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Connect session&quot;
+            /// </summary>
+            public const string Vision_ConnectSession = "Vision_ConnectSession";
+
+            /// <summary>
+            /// Key: <c>Vision_Controls</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Настройки детектора&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Aniqlash boshqaruvlari&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Detection controls&quot;
+            /// </summary>
+            public const string Vision_Controls = "Vision_Controls";
+
+            /// <summary>
+            /// Key: <c>Vision_DefaultCamera</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Камера по умолчанию&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Standart kamera&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Default camera&quot;
+            /// </summary>
+            public const string Vision_DefaultCamera = "Vision_DefaultCamera";
+
+            /// <summary>
+            /// Key: <c>Vision_DetectionOverlay</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Обнаруженные объекты и ограничивающие рамки&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Aniqlangan obyektlar va ularning chegaralovchi ramkalari&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Detected objects and their bounding boxes&quot;
+            /// </summary>
+            public const string Vision_DetectionOverlay = "Vision_DetectionOverlay";
+
+            /// <summary>
+            /// Key: <c>Vision_Disconnect</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Отключиться&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Uzish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Disconnect&quot;
+            /// </summary>
+            public const string Vision_Disconnect = "Vision_Disconnect";
+
+            /// <summary>
+            /// Key: <c>Vision_EmulatorMode</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Режим эмуляции (модели ONNX не найдены)&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Emulyator rejimi (ONNX modellari topilmadi)&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Emulator mode (no ONNX models found)&quot;
+            /// </summary>
+            public const string Vision_EmulatorMode = "Vision_EmulatorMode";
+
+            /// <summary>
+            /// Key: <c>Vision_EnterUserName</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Введите имя пользователя для регистрации...&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ro‘yxatdan o‘tkazish uchun foydalanuvchi nomini kiriting...&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Enter the user's name to register...&quot;
+            /// </summary>
+            public const string Vision_EnterUserName = "Vision_EnterUserName";
+
+            /// <summary>
+            /// Key: <c>Vision_EnterUserNameFirst</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Сначала введите имя пользователя.&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Avval foydalanuvchi nomini kiriting.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Enter a user name first.&quot;
+            /// </summary>
+            public const string Vision_EnterUserNameFirst = "Vision_EnterUserNameFirst";
+
+            /// <summary>
+            /// Key: <c>Vision_FaceId</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Распознавание лиц&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Face ID&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Face ID&quot;
+            /// </summary>
+            public const string Vision_FaceId = "Vision_FaceId";
+
+            /// <summary>
+            /// Key: <c>Vision_FaceIdBiometrics</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Биометрия Face ID&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Face ID biometrikasi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Face ID biometrics&quot;
+            /// </summary>
+            public const string Vision_FaceIdBiometrics = "Vision_FaceIdBiometrics";
+
+            /// <summary>
+            /// Key: <c>Vision_FaceOutOfFrame</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Лицо частично за пределами кадра.&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yuzning bir qismi kadrdan tashqarida.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Face is partially out of frame.&quot;
+            /// </summary>
+            public const string Vision_FaceOutOfFrame = "Vision_FaceOutOfFrame";
+
+            /// <summary>
+            /// Key: <c>Vision_FaceScannerActive</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Сканер лица активен&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yuz skaneri faol&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Face scanner active&quot;
+            /// </summary>
+            public const string Vision_FaceScannerActive = "Vision_FaceScannerActive";
+
+            /// <summary>
+            /// Key: <c>Vision_FaceTooFar</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Лицо слишком далеко от камеры.&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yuz kameradan juda uzoqda.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Face is too far from the camera.&quot;
+            /// </summary>
+            public const string Vision_FaceTooFar = "Vision_FaceTooFar";
+
+            /// <summary>
+            /// Key: <c>Vision_FfmpegAnalysisCancelled</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Анализ потока FFmpeg отменён пользователем.&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;FFmpeg oqim tahlili foydalanuvchi tomonidan bekor qilindi.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;FFmpeg stream analysis cancelled by user.&quot;
+            /// </summary>
+            public const string Vision_FfmpegAnalysisCancelled = "Vision_FfmpegAnalysisCancelled";
+
+            /// <summary>
+            /// Key: <c>Vision_FfmpegAnalysisStarting</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Запуск видеопроигрывателя и серверного анализа потока...&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Video pleyer va oqimni serverda tahlil qilish ishga tushirilmoqda...&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Starting native video player and server-side analysis stream...&quot;
+            /// </summary>
+            public const string Vision_FfmpegAnalysisStarting = "Vision_FfmpegAnalysisStarting";
+
+            /// <summary>
+            /// Key: <c>Vision_FfmpegAnalysisStopped</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Анализ потока FFmpeg остановлен.&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;FFmpeg oqim tahlili to‘xtatildi.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;FFmpeg stream analysis stopped.&quot;
+            /// </summary>
+            public const string Vision_FfmpegAnalysisStopped = "Vision_FfmpegAnalysisStopped";
+
+            /// <summary>
+            /// Key: <c>Vision_FfmpegConfiguration</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Настройки FFmpeg&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;FFmpeg sozlamalari&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;FFmpeg configuration&quot;
+            /// </summary>
+            public const string Vision_FfmpegConfiguration = "Vision_FfmpegConfiguration";
+
+            /// <summary>
+            /// Key: <c>Vision_FfmpegDiagnostics</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Диагностика FFmpeg&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;FFmpeg diagnostikasi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;FFmpeg diagnostics&quot;
+            /// </summary>
+            public const string Vision_FfmpegDiagnostics = "Vision_FfmpegDiagnostics";
+
+            /// <summary>
+            /// Key: <c>Vision_FfmpegPathOptional</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Путь к FFmpeg (необязательно)&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;FFmpeg yo‘li (ixtiyoriy)&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;FFmpeg path (optional)&quot;
+            /// </summary>
+            public const string Vision_FfmpegPathOptional = "Vision_FfmpegPathOptional";
+
+            /// <summary>
+            /// Key: <c>Vision_FfmpegStandaloneDisabled</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Анализ потока FFmpeg отключён в автономном режиме без FFmpegProcessor.&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;FFmpegProcessor bo‘lmagan mustaqil rejimda FFmpeg oqim tahlili o‘chirilgan.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;FFmpeg stream analysis is disabled in standalone mode without FFmpegProcessor.&quot;
+            /// </summary>
+            public const string Vision_FfmpegStandaloneDisabled = "Vision_FfmpegStandaloneDisabled";
+
+            /// <summary>
+            /// Key: <c>Vision_FfmpegStreaming</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Поток FFmpeg&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;FFmpeg oqimi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;FFmpeg streaming&quot;
+            /// </summary>
+            public const string Vision_FfmpegStreaming = "Vision_FfmpegStreaming";
+
+            /// <summary>
+            /// Key: <c>Vision_FfprobePathOptional</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Путь к FFprobe (необязательно)&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;FFprobe yo‘li (ixtiyoriy)&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;FFprobe path (optional)&quot;
+            /// </summary>
+            public const string Vision_FfprobePathOptional = "Vision_FfprobePathOptional";
+
+            /// <summary>
+            /// Key: <c>Vision_Format</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Формат&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Format&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Format&quot;
+            /// </summary>
+            public const string Vision_Format = "Vision_Format";
+
+            /// <summary>
+            /// Key: <c>Vision_Fps</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Кадров/с:&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;FPS:&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;FPS:&quot;
+            /// </summary>
+            public const string Vision_Fps = "Vision_Fps";
+
+            /// <summary>
+            /// Key: <c>Vision_Frames</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Кадры:&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Kadrlar:&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Frames:&quot;
+            /// </summary>
+            public const string Vision_Frames = "Vision_Frames";
+
+            /// <summary>
+            /// Key: <c>Vision_HangUp</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Завершить звонок&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Qo‘ng‘iroqni tugatish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Hang up&quot;
+            /// </summary>
+            public const string Vision_HangUp = "Vision_HangUp";
+
+            /// <summary>
+            /// Key: <c>Vision_Height</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Высота&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Bo‘yi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Height&quot;
+            /// </summary>
+            public const string Vision_Height = "Vision_Height";
+
+            /// <summary>
+            /// Key: <c>Vision_Inference</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Обработка:&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Tahlil:&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Inference:&quot;
+            /// </summary>
+            public const string Vision_Inference = "Vision_Inference";
+
+            /// <summary>
+            /// Key: <c>Vision_LiveDetectionPreview</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Предпросмотр распознавания в реальном времени&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Jonli aniqlash ko‘rinishi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Live detection preview&quot;
+            /// </summary>
+            public const string Vision_LiveDetectionPreview = "Vision_LiveDetectionPreview";
+
+            /// <summary>
+            /// Key: <c>Vision_LivenessNoFace</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Проверка подлинности: лицо не обнаружено&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Haqiqiylik: yuz aniqlanmadi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Liveness: No face detected&quot;
+            /// </summary>
+            public const string Vision_LivenessNoFace = "Vision_LivenessNoFace";
+
+            /// <summary>
+            /// Key: <c>Vision_LivenessSpoofingFormat</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Проверка подлинности: обнаружена подмена ({0})&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Haqiqiylik: qalbakilashtirish aniqlandi ({0})&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Liveness: Spoofing detected ({0})&quot;
+            /// </summary>
+            public const string Vision_LivenessSpoofingFormat = "Vision_LivenessSpoofingFormat";
+
+            /// <summary>
+            /// Key: <c>Vision_LivenessStaticSpoof</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Проверка подлинности: обнаружена подмена (неподвижное или эмулированное лицо)&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Haqiqiylik: qalbakilashtirish aniqlandi (harakatsiz yoki emulyatsiya qilingan yuz)&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Liveness: Spoofing detected (static or emulated face)&quot;
+            /// </summary>
+            public const string Vision_LivenessStaticSpoof = "Vision_LivenessStaticSpoof";
+
+            /// <summary>
+            /// Key: <c>Vision_LivenessUnverified</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Проверка подлинности: не подтверждена&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Haqiqiylik: tasdiqlanmagan&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Liveness: Unverified&quot;
+            /// </summary>
+            public const string Vision_LivenessUnverified = "Vision_LivenessUnverified";
+
+            /// <summary>
+            /// Key: <c>Vision_LivenessUnverifiedRemote</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Проверка подлинности не подтверждена (удалённо)&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Haqiqiylik tasdiqlanmagan (masofaviy)&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Liveness: Unverified (remote)&quot;
+            /// </summary>
+            public const string Vision_LivenessUnverifiedRemote = "Vision_LivenessUnverifiedRemote";
+
+            /// <summary>
+            /// Key: <c>Vision_LivenessVerified</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Проверка подлинности пройдена (обнаружены микродвижения)&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Haqiqiylik tasdiqlandi (mikroharakatlar aniqlandi)&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Liveness: Verified (micro-movements detected)&quot;
+            /// </summary>
+            public const string Vision_LivenessVerified = "Vision_LivenessVerified";
+
+            /// <summary>
+            /// Key: <c>Vision_LivenessVerifying</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Проверка подлинности: выполняется (не двигайтесь...)&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Haqiqiylik tekshirilmoqda (qimirlamang...)&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Liveness: Verifying (keep still...)&quot;
+            /// </summary>
+            public const string Vision_LivenessVerifying = "Vision_LivenessVerifying";
+
+            /// <summary>
+            /// Key: <c>Vision_LowFaceConfidence</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Низкая уверенность распознавания. Посмотрите прямо в камеру.&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yuzni aniqlash ishonchliligi past. Kameraga to‘g‘ri qarang.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Low face detection confidence. Look directly at the camera.&quot;
+            /// </summary>
+            public const string Vision_LowFaceConfidence = "Vision_LowFaceConfidence";
+
+            /// <summary>
+            /// Key: <c>Vision_MatchThresholdFormat</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Порог совпадения ({0:F2})&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Moslik chegarasi ({0:F2})&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Match threshold ({0:F2})&quot;
+            /// </summary>
+            public const string Vision_MatchThresholdFormat = "Vision_MatchThresholdFormat";
+
+            /// <summary>
+            /// Key: <c>Vision_MaxFps</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Максимальная частота кадров&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Maksimal FPS&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Maximum FPS&quot;
+            /// </summary>
+            public const string Vision_MaxFps = "Vision_MaxFps";
+
+            /// <summary>
+            /// Key: <c>Vision_NoActiveAgents</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Активные сессии настольных агентов не найдены.&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Faol ish stoli agent seanslari topilmadi.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;No active desktop agent sessions detected.&quot;
+            /// </summary>
+            public const string Vision_NoActiveAgents = "Vision_NoActiveAgents";
+
+            /// <summary>
+            /// Key: <c>Vision_NoActiveCalls</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Нет активных звонков. Выберите комнату и начните аудио- или видеозвонок.&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Faol qo‘ng‘iroqlar yo‘q. Xonani tanlab, audio yoki video qo‘ng‘iroqni boshlang.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;No active calls. Select a room and start an audio or video call.&quot;
+            /// </summary>
+            public const string Vision_NoActiveCalls = "Vision_NoActiveCalls";
+
+            /// <summary>
+            /// Key: <c>Vision_NoFaceDetected</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Лицо не обнаружено. Расположите лицо прямо перед камерой.&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yuz aniqlanmadi. Yuzingizni kamera qarshisiga aniq joylashtiring.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;No face detected. Position your face clearly in front of the camera.&quot;
+            /// </summary>
+            public const string Vision_NoFaceDetected = "Vision_NoFaceDetected";
+
+            /// <summary>
+            /// Key: <c>Vision_NoRecognizedFaces</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;В кадре не распознаны лица.&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Kadrda tanilgan yuzlar yo‘q.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;No recognized faces in frame.&quot;
+            /// </summary>
+            public const string Vision_NoRecognizedFaces = "Vision_NoRecognizedFaces";
+
+            /// <summary>
+            /// Key: <c>Vision_Online</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;В сети&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Tarmoqda&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Online&quot;
+            /// </summary>
+            public const string Vision_Online = "Vision_Online";
+
+            /// <summary>
+            /// Key: <c>Vision_OpenRoomOnOperatorPc</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Откройте эту комнату на ПК оператора, чтобы установить связь.&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Aloqani boshlash uchun ushbu xonani operator kompyuterida oching.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Open this room on the operator's PC to start communication.&quot;
+            /// </summary>
+            public const string Vision_OpenRoomOnOperatorPc = "Vision_OpenRoomOnOperatorPc";
+
+            /// <summary>
+            /// Key: <c>Vision_Operator</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Оператор&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Operator&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Operator&quot;
+            /// </summary>
+            public const string Vision_Operator = "Vision_Operator";
+
+            /// <summary>
+            /// Key: <c>Vision_PageTitle</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;AI-детектор и обработчик видеопотока&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;AI detektori va video oqim protsessori&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;AI detector and stream processor&quot;
+            /// </summary>
+            public const string Vision_PageTitle = "Vision_PageTitle";
+
+            /// <summary>
+            /// Key: <c>Vision_PartnerConnected</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Партнёр подключён&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Hamkor ulandi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Partner is connected&quot;
+            /// </summary>
+            public const string Vision_PartnerConnected = "Vision_PartnerConnected";
+
+            /// <summary>
+            /// Key: <c>Vision_ReadyToScan</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Готово к сканированию лица.&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yuzni skanerlashga tayyor.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Ready to scan a face.&quot;
+            /// </summary>
+            public const string Vision_ReadyToScan = "Vision_ReadyToScan";
+
+            /// <summary>
+            /// Key: <c>Vision_RecognizedFormat</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Распознано: {0}&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Tanildi: {0}&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Recognized: {0}&quot;
+            /// </summary>
+            public const string Vision_RecognizedFormat = "Vision_RecognizedFormat";
+
+            /// <summary>
+            /// Key: <c>Vision_Refresh</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Обновить&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yangilash&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Refresh&quot;
+            /// </summary>
+            public const string Vision_Refresh = "Vision_Refresh";
+
+            /// <summary>
+            /// Key: <c>Vision_RegisterFaceVector</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Зарегистрировать вектор лица&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yuz vektorini ro‘yxatdan o‘tkazish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Register face vector&quot;
+            /// </summary>
+            public const string Vision_RegisterFaceVector = "Vision_RegisterFaceVector";
+
+            /// <summary>
+            /// Key: <c>Vision_RegistrationFailedFormat</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Не удалось зарегистрировать лицо: {0}&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ro‘yxatdan o‘tkazib bo‘lmadi: {0}&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Registration failed: {0}&quot;
+            /// </summary>
+            public const string Vision_RegistrationFailedFormat = "Vision_RegistrationFailedFormat";
+
+            /// <summary>
+            /// Key: <c>Vision_RegistrationName</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Имя для регистрации&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ro‘yxatdan o‘tkazish nomi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Registration name&quot;
+            /// </summary>
+            public const string Vision_RegistrationName = "Vision_RegistrationName";
+
+            /// <summary>
+            /// Key: <c>Vision_RegistrationSucceededFormat</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Пользователь «{0}» успешно зарегистрирован!&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;“{0}” foydalanuvchisi muvaffaqiyatli ro‘yxatdan o‘tkazildi!&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Successfully registered user '{0}'!&quot;
+            /// </summary>
+            public const string Vision_RegistrationSucceededFormat = "Vision_RegistrationSucceededFormat";
+
+            /// <summary>
+            /// Key: <c>Vision_RemoteDetectionActive</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Удалённое распознавание активно&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Masofaviy aniqlash faol&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Remote detection active&quot;
+            /// </summary>
+            public const string Vision_RemoteDetectionActive = "Vision_RemoteDetectionActive";
+
+            /// <summary>
+            /// Key: <c>Vision_RemoteOperatorWaiting</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Ожидается удалённый оператор. Начните демонстрацию, чтобы передать экран.&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Masofaviy operator kutilmoqda. Ekranni uzatish uchun ulashishni boshlang.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Your remote operator is waiting. Start sharing to send your screen.&quot;
+            /// </summary>
+            public const string Vision_RemoteOperatorWaiting = "Vision_RemoteOperatorWaiting";
+
+            /// <summary>
+            /// Key: <c>Vision_RemoteSupportInactive</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Сессия удалённой поддержки неактивна. Нажмите «Подключиться», чтобы захватить поток.&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Masofaviy yordam seansi faol emas. Oqimni olish uchun Ulanish tugmasini tanlang.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Remote support is inactive. Select Connect to capture the stream.&quot;
+            /// </summary>
+            public const string Vision_RemoteSupportInactive = "Vision_RemoteSupportInactive";
+
+            /// <summary>
+            /// Key: <c>Vision_RoomFormat</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Комната: {0}&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Xona: {0}&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Room: {0}&quot;
+            /// </summary>
+            public const string Vision_RoomFormat = "Vision_RoomFormat";
+
+            /// <summary>
+            /// Key: <c>Vision_SaveFaceFailed</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Не удалось сохранить лицо в векторной базе данных.&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yuzni vektor ma’lumotlar bazasiga saqlab bo‘lmadi.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Failed to save face in the vector database.&quot;
+            /// </summary>
+            public const string Vision_SaveFaceFailed = "Vision_SaveFaceFailed";
+
+            /// <summary>
+            /// Key: <c>Vision_ScannerDiagnostics</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Диагностика сканера&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Skaner diagnostikasi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Scanner diagnostics&quot;
+            /// </summary>
+            public const string Vision_ScannerDiagnostics = "Vision_ScannerDiagnostics";
+
+            /// <summary>
+            /// Key: <c>Vision_ScannerStopped</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Сканер остановлен&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Skaner to‘xtatilgan&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Scanner stopped&quot;
+            /// </summary>
+            public const string Vision_ScannerStopped = "Vision_ScannerStopped";
+
+            /// <summary>
+            /// Key: <c>Vision_ScanToRegisterUserFormat</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Просканируйте лицо для регистрации пользователя «{0}»...&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;“{0}” foydalanuvchisini ro‘yxatdan o‘tkazish uchun yuzni skanerlang...&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Scan a face to register user '{0}'...&quot;
+            /// </summary>
+            public const string Vision_ScanToRegisterUserFormat = "Vision_ScanToRegisterUserFormat";
+
+            /// <summary>
+            /// Key: <c>Vision_SessionConfig</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Настройки сессии&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Seans sozlamalari&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Session configuration&quot;
+            /// </summary>
+            public const string Vision_SessionConfig = "Vision_SessionConfig";
+
+            /// <summary>
+            /// Key: <c>Vision_SessionFormat</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Сессия: {0}&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Seans: {0}&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Session: {0}&quot;
+            /// </summary>
+            public const string Vision_SessionFormat = "Vision_SessionFormat";
+
+            /// <summary>
+            /// Key: <c>Vision_StartAudioCall</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Начать аудиозвонок&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Audio qo‘ng‘iroqni boshlash&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Start audio call&quot;
+            /// </summary>
+            public const string Vision_StartAudioCall = "Vision_StartAudioCall";
+
+            /// <summary>
+            /// Key: <c>Vision_StartScan</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Начать сканирование&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Skanerlashni boshlash&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Start scan&quot;
+            /// </summary>
+            public const string Vision_StartScan = "Vision_StartScan";
+
+            /// <summary>
+            /// Key: <c>Vision_StartShare</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Начать демонстрацию&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ulashishni boshlash&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Start share&quot;
+            /// </summary>
+            public const string Vision_StartShare = "Vision_StartShare";
+
+            /// <summary>
+            /// Key: <c>Vision_StartStream</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Запустить поток&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Oqimni boshlash&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Start stream&quot;
+            /// </summary>
+            public const string Vision_StartStream = "Vision_StartStream";
+
+            /// <summary>
+            /// Key: <c>Vision_StartVideoCall</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Начать видеозвонок&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Video qo‘ng‘iroqni boshlash&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Start video call&quot;
+            /// </summary>
+            public const string Vision_StartVideoCall = "Vision_StartVideoCall";
+
+            /// <summary>
+            /// Key: <c>Vision_StartWebcam</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Запустить веб-камеру&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Veb-kamerani ishga tushirish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Start webcam&quot;
+            /// </summary>
+            public const string Vision_StartWebcam = "Vision_StartWebcam";
+
+            /// <summary>
+            /// Key: <c>Vision_Stop</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Остановить&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;To‘xtatish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Stop&quot;
+            /// </summary>
+            public const string Vision_Stop = "Vision_Stop";
+
+            /// <summary>
+            /// Key: <c>Vision_Stopped</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Остановлено&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;To‘xtatilgan&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Stopped&quot;
+            /// </summary>
+            public const string Vision_Stopped = "Vision_Stopped";
+
+            /// <summary>
+            /// Key: <c>Vision_StopScan</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Остановить сканирование&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Skanerlashni to‘xtatish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Stop scan&quot;
+            /// </summary>
+            public const string Vision_StopScan = "Vision_StopScan";
+
+            /// <summary>
+            /// Key: <c>Vision_StreamModes</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Режимы потока&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Oqim rejimlari&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Stream modes&quot;
+            /// </summary>
+            public const string Vision_StreamModes = "Vision_StreamModes";
+
+            /// <summary>
+            /// Key: <c>Vision_StreamNotStarted</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Поток не запущен. Настройте параметры и нажмите «Запустить».&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Oqim boshlanmadi. Sozlamalarni kiriting va Boshlash tugmasini tanlang.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Stream not started. Configure the settings and select Start.&quot;
+            /// </summary>
+            public const string Vision_StreamNotStarted = "Vision_StreamNotStarted";
+
+            /// <summary>
+            /// Key: <c>Vision_StreamSourceFilePath</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Источник потока / путь к файлу&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Oqim manbasi / fayl yo‘li&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Stream source / file path&quot;
+            /// </summary>
+            public const string Vision_StreamSourceFilePath = "Vision_StreamSourceFilePath";
+
+            /// <summary>
+            /// Key: <c>Vision_StreamSourceHelp</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Укажите общедоступный адрес видеопотока или путь к локальному MP4.&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ommaviy video oqimi manzili yoki mahalliy MP4 fayl yo‘lini kiriting.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Try public video stream URLs or local MP4 paths.&quot;
+            /// </summary>
+            public const string Vision_StreamSourceHelp = "Vision_StreamSourceHelp";
+
+            /// <summary>
+            /// Key: <c>Vision_StreamSourcePlaceholder</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;RTSP- или HTTP-адрес либо локальный путь к файлу&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;RTSP yoki HTTP manzili yoxud mahalliy fayl yo‘li&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;RTSP or HTTP URL, or local file path&quot;
+            /// </summary>
+            public const string Vision_StreamSourcePlaceholder = "Vision_StreamSourcePlaceholder";
+
+            /// <summary>
+            /// Key: <c>Vision_Support</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Поддержка&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yordam&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Support&quot;
+            /// </summary>
+            public const string Vision_Support = "Vision_Support";
+
+            /// <summary>
+            /// Key: <c>Vision_Title</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;AI-детектор&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;AI detektori&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;AI Detector&quot;
+            /// </summary>
+            public const string Vision_Title = "Vision_Title";
+
+            /// <summary>
+            /// Key: <c>Vision_VoiceCallActive</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Голосовой звонок активен&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ovozli qo‘ng‘iroq faol&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Voice call active&quot;
+            /// </summary>
+            public const string Vision_VoiceCallActive = "Vision_VoiceCallActive";
+
+            /// <summary>
+            /// Key: <c>Vision_Webcam</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Веб-камера&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Veb-kamera&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Webcam&quot;
+            /// </summary>
+            public const string Vision_Webcam = "Vision_Webcam";
+
+            /// <summary>
+            /// Key: <c>Vision_WebcamActive</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Веб-камера активна&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Veb-kamera faol&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Webcam active&quot;
+            /// </summary>
+            public const string Vision_WebcamActive = "Vision_WebcamActive";
+
+            /// <summary>
+            /// Key: <c>Vision_WebcamControls</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Управление веб-камерой&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Veb-kamera boshqaruvi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Webcam controls&quot;
+            /// </summary>
+            public const string Vision_WebcamControls = "Vision_WebcamControls";
+
+            /// <summary>
+            /// Key: <c>Vision_WebRtcDiagnostics</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Диагностика WebRTC&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;WebRTC diagnostikasi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;WebRTC diagnostics&quot;
+            /// </summary>
+            public const string Vision_WebRtcDiagnostics = "Vision_WebRtcDiagnostics";
+
+            /// <summary>
+            /// Key: <c>Vision_Width</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Ширина&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Eni&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Width&quot;
+            /// </summary>
+            public const string Vision_Width = "Vision_Width";
+
+            /// <summary>
+            /// Key: <c>Vision_ActiveAgents</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Активные агенты&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Faol agentlar&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Active agents&quot;
+            /// </summary>
+            public const string VisionActiveAgents = "Vision_ActiveAgents";
+
+            /// <summary>
+            /// Key: <c>Vision_ActiveSessionId</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;ID активной сессии&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Faol seans ID&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Active session ID&quot;
+            /// </summary>
+            public const string VisionActiveSessionId = "Vision_ActiveSessionId";
+
+            /// <summary>
+            /// Key: <c>Vision_AwaitingConnection</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Ожидание подключения...&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ulanish kutilmoqda...&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Awaiting connection...&quot;
+            /// </summary>
+            public const string VisionAwaitingConnection = "Vision_AwaitingConnection";
+
+            /// <summary>
+            /// Key: <c>Vision_AwaitingOperator</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Ожидание оператора...&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Operator kutilmoqda...&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Awaiting operator...&quot;
+            /// </summary>
+            public const string VisionAwaitingOperator = "Vision_AwaitingOperator";
+
+            /// <summary>
+            /// Key: <c>Vision_Breadcrumb</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Навигационная цепочка&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yo‘l ko‘rsatkichi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Breadcrumb&quot;
+            /// </summary>
+            public const string VisionBreadcrumb = "Vision_Breadcrumb";
+
+            /// <summary>
+            /// Key: <c>Vision_Call</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Звонок&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Qo‘ng‘iroq&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Call&quot;
+            /// </summary>
+            public const string VisionCall = "Vision_Call";
+
+            /// <summary>
+            /// Key: <c>Vision_CallConfiguration</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Настройки звонка&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Qo‘ng‘iroq sozlamalari&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Call configuration&quot;
+            /// </summary>
+            public const string VisionCallConfiguration = "Vision_CallConfiguration";
+
+            /// <summary>
+            /// Key: <c>Vision_CallRoomId</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;ID комнаты звонка&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Qo‘ng‘iroq xonasi ID&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Call room ID&quot;
+            /// </summary>
+            public const string VisionCallRoomId = "Vision_CallRoomId";
+
+            /// <summary>
+            /// Key: <c>Vision_CameraDevice</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Устройство камеры&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Kamera qurilmasi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Camera device&quot;
+            /// </summary>
+            public const string VisionCameraDevice = "Vision_CameraDevice";
+
+            /// <summary>
+            /// Key: <c>Vision_CameraRationale</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Доступ к камере используется только для обнаружения объектов ИИ и биометрии Face ID. Видео обрабатывается локально и безопасно.&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Kameraga kirish faqat AI obyektlarni aniqlashi va Face ID biometrikasi uchun ishlatiladi. Video mahalliy va xavfsiz qayta ishlanadi.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Camera access is used only for AI object detection and Face ID biometrics. Video is processed locally and securely.&quot;
+            /// </summary>
+            public const string VisionCameraRationale = "Vision_CameraRationale";
+
+            /// <summary>
+            /// Key: <c>Vision_CaptureFrame</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Снять кадр&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Kadrni olish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Capture frame&quot;
+            /// </summary>
+            public const string VisionCaptureFrame = "Vision_CaptureFrame";
+
+            /// <summary>
+            /// Key: <c>Vision_ChooseRole</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Выберите роль&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Rolni tanlang&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Choose a role&quot;
+            /// </summary>
+            public const string VisionChooseRole = "Vision_ChooseRole";
+
+            /// <summary>
+            /// Key: <c>Vision_ClearLogs</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Очистить журналы&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Jurnallarni tozalash&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Clear logs&quot;
+            /// </summary>
+            public const string VisionClearLogs = "Vision_ClearLogs";
+
+            /// <summary>
+            /// Key: <c>Vision_Client</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Клиент&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Mijoz&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Client&quot;
+            /// </summary>
+            public const string VisionClient = "Vision_Client";
+
+            /// <summary>
+            /// Key: <c>Vision_Connect</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Подключиться&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ulanish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Connect&quot;
+            /// </summary>
+            public const string VisionConnect = "Vision_Connect";
+
+            /// <summary>
+            /// Key: <c>Vision_ConnectionStatus</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Состояние подключения&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ulanish holati&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Connection status&quot;
+            /// </summary>
+            public const string VisionConnectionStatus = "Vision_ConnectionStatus";
+
+            /// <summary>
+            /// Key: <c>Vision_ConnectSession</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Подключиться к сессии&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Seansga ulanish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Connect session&quot;
+            /// </summary>
+            public const string VisionConnectSession = "Vision_ConnectSession";
+
+            /// <summary>
+            /// Key: <c>Vision_Controls</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Настройки детектора&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Aniqlash boshqaruvlari&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Detection controls&quot;
+            /// </summary>
+            public const string VisionControls = "Vision_Controls";
+
+            /// <summary>
+            /// Key: <c>Vision_DefaultCamera</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Камера по умолчанию&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Standart kamera&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Default camera&quot;
+            /// </summary>
+            public const string VisionDefaultCamera = "Vision_DefaultCamera";
+
+            /// <summary>
+            /// Key: <c>Vision_DetectionOverlay</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Обнаруженные объекты и ограничивающие рамки&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Aniqlangan obyektlar va ularning chegaralovchi ramkalari&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Detected objects and their bounding boxes&quot;
+            /// </summary>
+            public const string VisionDetectionOverlay = "Vision_DetectionOverlay";
+
+            /// <summary>
+            /// Key: <c>Vision_Disconnect</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Отключиться&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Uzish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Disconnect&quot;
+            /// </summary>
+            public const string VisionDisconnect = "Vision_Disconnect";
+
+            /// <summary>
+            /// Key: <c>Vision_EmulatorMode</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Режим эмуляции (модели ONNX не найдены)&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Emulyator rejimi (ONNX modellari topilmadi)&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Emulator mode (no ONNX models found)&quot;
+            /// </summary>
+            public const string VisionEmulatorMode = "Vision_EmulatorMode";
+
+            /// <summary>
+            /// Key: <c>Vision_EnterUserName</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Введите имя пользователя для регистрации...&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ro‘yxatdan o‘tkazish uchun foydalanuvchi nomini kiriting...&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Enter the user's name to register...&quot;
+            /// </summary>
+            public const string VisionEnterUserName = "Vision_EnterUserName";
+
+            /// <summary>
+            /// Key: <c>Vision_EnterUserNameFirst</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Сначала введите имя пользователя.&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Avval foydalanuvchi nomini kiriting.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Enter a user name first.&quot;
+            /// </summary>
+            public const string VisionEnterUserNameFirst = "Vision_EnterUserNameFirst";
+
+            /// <summary>
+            /// Key: <c>Vision_FaceId</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Распознавание лиц&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Face ID&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Face ID&quot;
+            /// </summary>
+            public const string VisionFaceId = "Vision_FaceId";
+
+            /// <summary>
+            /// Key: <c>Vision_FaceIdBiometrics</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Биометрия Face ID&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Face ID biometrikasi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Face ID biometrics&quot;
+            /// </summary>
+            public const string VisionFaceIdBiometrics = "Vision_FaceIdBiometrics";
+
+            /// <summary>
+            /// Key: <c>Vision_FaceOutOfFrame</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Лицо частично за пределами кадра.&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yuzning bir qismi kadrdan tashqarida.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Face is partially out of frame.&quot;
+            /// </summary>
+            public const string VisionFaceOutOfFrame = "Vision_FaceOutOfFrame";
+
+            /// <summary>
+            /// Key: <c>Vision_FaceScannerActive</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Сканер лица активен&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yuz skaneri faol&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Face scanner active&quot;
+            /// </summary>
+            public const string VisionFaceScannerActive = "Vision_FaceScannerActive";
+
+            /// <summary>
+            /// Key: <c>Vision_FaceTooFar</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Лицо слишком далеко от камеры.&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yuz kameradan juda uzoqda.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Face is too far from the camera.&quot;
+            /// </summary>
+            public const string VisionFaceTooFar = "Vision_FaceTooFar";
+
+            /// <summary>
+            /// Key: <c>Vision_FfmpegAnalysisCancelled</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Анализ потока FFmpeg отменён пользователем.&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;FFmpeg oqim tahlili foydalanuvchi tomonidan bekor qilindi.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;FFmpeg stream analysis cancelled by user.&quot;
+            /// </summary>
+            public const string VisionFfmpegAnalysisCancelled = "Vision_FfmpegAnalysisCancelled";
+
+            /// <summary>
+            /// Key: <c>Vision_FfmpegAnalysisStarting</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Запуск видеопроигрывателя и серверного анализа потока...&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Video pleyer va oqimni serverda tahlil qilish ishga tushirilmoqda...&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Starting native video player and server-side analysis stream...&quot;
+            /// </summary>
+            public const string VisionFfmpegAnalysisStarting = "Vision_FfmpegAnalysisStarting";
+
+            /// <summary>
+            /// Key: <c>Vision_FfmpegAnalysisStopped</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Анализ потока FFmpeg остановлен.&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;FFmpeg oqim tahlili to‘xtatildi.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;FFmpeg stream analysis stopped.&quot;
+            /// </summary>
+            public const string VisionFfmpegAnalysisStopped = "Vision_FfmpegAnalysisStopped";
+
+            /// <summary>
+            /// Key: <c>Vision_FfmpegConfiguration</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Настройки FFmpeg&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;FFmpeg sozlamalari&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;FFmpeg configuration&quot;
+            /// </summary>
+            public const string VisionFfmpegConfiguration = "Vision_FfmpegConfiguration";
+
+            /// <summary>
+            /// Key: <c>Vision_FfmpegDiagnostics</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Диагностика FFmpeg&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;FFmpeg diagnostikasi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;FFmpeg diagnostics&quot;
+            /// </summary>
+            public const string VisionFfmpegDiagnostics = "Vision_FfmpegDiagnostics";
+
+            /// <summary>
+            /// Key: <c>Vision_FfmpegPathOptional</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Путь к FFmpeg (необязательно)&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;FFmpeg yo‘li (ixtiyoriy)&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;FFmpeg path (optional)&quot;
+            /// </summary>
+            public const string VisionFfmpegPathOptional = "Vision_FfmpegPathOptional";
+
+            /// <summary>
+            /// Key: <c>Vision_FfmpegStandaloneDisabled</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Анализ потока FFmpeg отключён в автономном режиме без FFmpegProcessor.&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;FFmpegProcessor bo‘lmagan mustaqil rejimda FFmpeg oqim tahlili o‘chirilgan.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;FFmpeg stream analysis is disabled in standalone mode without FFmpegProcessor.&quot;
+            /// </summary>
+            public const string VisionFfmpegStandaloneDisabled = "Vision_FfmpegStandaloneDisabled";
+
+            /// <summary>
+            /// Key: <c>Vision_FfmpegStreaming</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Поток FFmpeg&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;FFmpeg oqimi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;FFmpeg streaming&quot;
+            /// </summary>
+            public const string VisionFfmpegStreaming = "Vision_FfmpegStreaming";
+
+            /// <summary>
+            /// Key: <c>Vision_FfprobePathOptional</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Путь к FFprobe (необязательно)&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;FFprobe yo‘li (ixtiyoriy)&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;FFprobe path (optional)&quot;
+            /// </summary>
+            public const string VisionFfprobePathOptional = "Vision_FfprobePathOptional";
+
+            /// <summary>
+            /// Key: <c>Vision_Format</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Формат&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Format&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Format&quot;
+            /// </summary>
+            public const string VisionFormat = "Vision_Format";
+
+            /// <summary>
+            /// Key: <c>Vision_Fps</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Кадров/с:&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;FPS:&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;FPS:&quot;
+            /// </summary>
+            public const string VisionFps = "Vision_Fps";
+
+            /// <summary>
+            /// Key: <c>Vision_Frames</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Кадры:&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Kadrlar:&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Frames:&quot;
+            /// </summary>
+            public const string VisionFrames = "Vision_Frames";
+
+            /// <summary>
+            /// Key: <c>Vision_HangUp</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Завершить звонок&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Qo‘ng‘iroqni tugatish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Hang up&quot;
+            /// </summary>
+            public const string VisionHangUp = "Vision_HangUp";
+
+            /// <summary>
+            /// Key: <c>Vision_Height</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Высота&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Bo‘yi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Height&quot;
+            /// </summary>
+            public const string VisionHeight = "Vision_Height";
+
+            /// <summary>
+            /// Key: <c>Vision_Inference</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Обработка:&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Tahlil:&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Inference:&quot;
+            /// </summary>
+            public const string VisionInference = "Vision_Inference";
+
+            /// <summary>
+            /// Key: <c>Vision_LiveDetectionPreview</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Предпросмотр распознавания в реальном времени&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Jonli aniqlash ko‘rinishi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Live detection preview&quot;
+            /// </summary>
+            public const string VisionLiveDetectionPreview = "Vision_LiveDetectionPreview";
+
+            /// <summary>
+            /// Key: <c>Vision_LivenessNoFace</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Проверка подлинности: лицо не обнаружено&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Haqiqiylik: yuz aniqlanmadi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Liveness: No face detected&quot;
+            /// </summary>
+            public const string VisionLivenessNoFace = "Vision_LivenessNoFace";
+
+            /// <summary>
+            /// Key: <c>Vision_LivenessSpoofingFormat</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Проверка подлинности: обнаружена подмена ({0})&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Haqiqiylik: qalbakilashtirish aniqlandi ({0})&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Liveness: Spoofing detected ({0})&quot;
+            /// </summary>
+            public const string VisionLivenessSpoofingFormat = "Vision_LivenessSpoofingFormat";
+
+            /// <summary>
+            /// Key: <c>Vision_LivenessStaticSpoof</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Проверка подлинности: обнаружена подмена (неподвижное или эмулированное лицо)&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Haqiqiylik: qalbakilashtirish aniqlandi (harakatsiz yoki emulyatsiya qilingan yuz)&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Liveness: Spoofing detected (static or emulated face)&quot;
+            /// </summary>
+            public const string VisionLivenessStaticSpoof = "Vision_LivenessStaticSpoof";
+
+            /// <summary>
+            /// Key: <c>Vision_LivenessUnverified</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Проверка подлинности: не подтверждена&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Haqiqiylik: tasdiqlanmagan&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Liveness: Unverified&quot;
+            /// </summary>
+            public const string VisionLivenessUnverified = "Vision_LivenessUnverified";
+
+            /// <summary>
+            /// Key: <c>Vision_LivenessUnverifiedRemote</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Проверка подлинности не подтверждена (удалённо)&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Haqiqiylik tasdiqlanmagan (masofaviy)&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Liveness: Unverified (remote)&quot;
+            /// </summary>
+            public const string VisionLivenessUnverifiedRemote = "Vision_LivenessUnverifiedRemote";
+
+            /// <summary>
+            /// Key: <c>Vision_LivenessVerified</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Проверка подлинности пройдена (обнаружены микродвижения)&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Haqiqiylik tasdiqlandi (mikroharakatlar aniqlandi)&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Liveness: Verified (micro-movements detected)&quot;
+            /// </summary>
+            public const string VisionLivenessVerified = "Vision_LivenessVerified";
+
+            /// <summary>
+            /// Key: <c>Vision_LivenessVerifying</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Проверка подлинности: выполняется (не двигайтесь...)&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Haqiqiylik tekshirilmoqda (qimirlamang...)&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Liveness: Verifying (keep still...)&quot;
+            /// </summary>
+            public const string VisionLivenessVerifying = "Vision_LivenessVerifying";
+
+            /// <summary>
+            /// Key: <c>Vision_LowFaceConfidence</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Низкая уверенность распознавания. Посмотрите прямо в камеру.&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yuzni aniqlash ishonchliligi past. Kameraga to‘g‘ri qarang.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Low face detection confidence. Look directly at the camera.&quot;
+            /// </summary>
+            public const string VisionLowFaceConfidence = "Vision_LowFaceConfidence";
+
+            /// <summary>
+            /// Key: <c>Vision_MatchThresholdFormat</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Порог совпадения ({0:F2})&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Moslik chegarasi ({0:F2})&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Match threshold ({0:F2})&quot;
+            /// </summary>
+            public const string VisionMatchThresholdFormat = "Vision_MatchThresholdFormat";
+
+            /// <summary>
+            /// Key: <c>Vision_MaxFps</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Максимальная частота кадров&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Maksimal FPS&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Maximum FPS&quot;
+            /// </summary>
+            public const string VisionMaxFps = "Vision_MaxFps";
+
+            /// <summary>
+            /// Key: <c>Vision_NoActiveAgents</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Активные сессии настольных агентов не найдены.&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Faol ish stoli agent seanslari topilmadi.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;No active desktop agent sessions detected.&quot;
+            /// </summary>
+            public const string VisionNoActiveAgents = "Vision_NoActiveAgents";
+
+            /// <summary>
+            /// Key: <c>Vision_NoActiveCalls</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Нет активных звонков. Выберите комнату и начните аудио- или видеозвонок.&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Faol qo‘ng‘iroqlar yo‘q. Xonani tanlab, audio yoki video qo‘ng‘iroqni boshlang.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;No active calls. Select a room and start an audio or video call.&quot;
+            /// </summary>
+            public const string VisionNoActiveCalls = "Vision_NoActiveCalls";
+
+            /// <summary>
+            /// Key: <c>Vision_NoFaceDetected</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Лицо не обнаружено. Расположите лицо прямо перед камерой.&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yuz aniqlanmadi. Yuzingizni kamera qarshisiga aniq joylashtiring.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;No face detected. Position your face clearly in front of the camera.&quot;
+            /// </summary>
+            public const string VisionNoFaceDetected = "Vision_NoFaceDetected";
+
+            /// <summary>
+            /// Key: <c>Vision_NoRecognizedFaces</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;В кадре не распознаны лица.&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Kadrda tanilgan yuzlar yo‘q.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;No recognized faces in frame.&quot;
+            /// </summary>
+            public const string VisionNoRecognizedFaces = "Vision_NoRecognizedFaces";
+
+            /// <summary>
+            /// Key: <c>Vision_Online</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;В сети&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Tarmoqda&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Online&quot;
+            /// </summary>
+            public const string VisionOnline = "Vision_Online";
+
+            /// <summary>
+            /// Key: <c>Vision_OpenRoomOnOperatorPc</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Откройте эту комнату на ПК оператора, чтобы установить связь.&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Aloqani boshlash uchun ushbu xonani operator kompyuterida oching.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Open this room on the operator's PC to start communication.&quot;
+            /// </summary>
+            public const string VisionOpenRoomOnOperatorPc = "Vision_OpenRoomOnOperatorPc";
+
+            /// <summary>
+            /// Key: <c>Vision_Operator</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Оператор&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Operator&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Operator&quot;
+            /// </summary>
+            public const string VisionOperator = "Vision_Operator";
+
+            /// <summary>
+            /// Key: <c>Vision_PageTitle</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;AI-детектор и обработчик видеопотока&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;AI detektori va video oqim protsessori&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;AI detector and stream processor&quot;
+            /// </summary>
+            public const string VisionPageTitle = "Vision_PageTitle";
+
+            /// <summary>
+            /// Key: <c>Vision_PartnerConnected</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Партнёр подключён&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Hamkor ulandi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Partner is connected&quot;
+            /// </summary>
+            public const string VisionPartnerConnected = "Vision_PartnerConnected";
+
+            /// <summary>
+            /// Key: <c>Vision_ReadyToScan</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Готово к сканированию лица.&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yuzni skanerlashga tayyor.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Ready to scan a face.&quot;
+            /// </summary>
+            public const string VisionReadyToScan = "Vision_ReadyToScan";
+
+            /// <summary>
+            /// Key: <c>Vision_RecognizedFormat</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Распознано: {0}&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Tanildi: {0}&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Recognized: {0}&quot;
+            /// </summary>
+            public const string VisionRecognizedFormat = "Vision_RecognizedFormat";
+
+            /// <summary>
+            /// Key: <c>Vision_Refresh</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Обновить&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yangilash&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Refresh&quot;
+            /// </summary>
+            public const string VisionRefresh = "Vision_Refresh";
+
+            /// <summary>
+            /// Key: <c>Vision_Refresh</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Обновить&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yangilash&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Refresh&quot;
+            /// </summary>
+            public const string VisionRefreshText = "Vision_Refresh";
+
+            /// <summary>
+            /// Key: <c>Vision_RegisterFaceVector</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Зарегистрировать вектор лица&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yuz vektorini ro‘yxatdan o‘tkazish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Register face vector&quot;
+            /// </summary>
+            public const string VisionRegisterFaceVector = "Vision_RegisterFaceVector";
+
+            /// <summary>
+            /// Key: <c>Vision_RegistrationFailedFormat</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Не удалось зарегистрировать лицо: {0}&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ro‘yxatdan o‘tkazib bo‘lmadi: {0}&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Registration failed: {0}&quot;
+            /// </summary>
+            public const string VisionRegistrationFailedFormat = "Vision_RegistrationFailedFormat";
+
+            /// <summary>
+            /// Key: <c>Vision_RegistrationName</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Имя для регистрации&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ro‘yxatdan o‘tkazish nomi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Registration name&quot;
+            /// </summary>
+            public const string VisionRegistrationName = "Vision_RegistrationName";
+
+            /// <summary>
+            /// Key: <c>Vision_RegistrationSucceededFormat</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Пользователь «{0}» успешно зарегистрирован!&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;“{0}” foydalanuvchisi muvaffaqiyatli ro‘yxatdan o‘tkazildi!&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Successfully registered user '{0}'!&quot;
+            /// </summary>
+            public const string VisionRegistrationSucceededFormat = "Vision_RegistrationSucceededFormat";
+
+            /// <summary>
+            /// Key: <c>Vision_RemoteDetectionActive</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Удалённое распознавание активно&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Masofaviy aniqlash faol&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Remote detection active&quot;
+            /// </summary>
+            public const string VisionRemoteDetectionActive = "Vision_RemoteDetectionActive";
+
+            /// <summary>
+            /// Key: <c>Vision_RemoteOperatorWaiting</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Ожидается удалённый оператор. Начните демонстрацию, чтобы передать экран.&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Masofaviy operator kutilmoqda. Ekranni uzatish uchun ulashishni boshlang.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Your remote operator is waiting. Start sharing to send your screen.&quot;
+            /// </summary>
+            public const string VisionRemoteOperatorWaiting = "Vision_RemoteOperatorWaiting";
+
+            /// <summary>
+            /// Key: <c>Vision_RemoteSupportInactive</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Сессия удалённой поддержки неактивна. Нажмите «Подключиться», чтобы захватить поток.&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Masofaviy yordam seansi faol emas. Oqimni olish uchun Ulanish tugmasini tanlang.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Remote support is inactive. Select Connect to capture the stream.&quot;
+            /// </summary>
+            public const string VisionRemoteSupportInactive = "Vision_RemoteSupportInactive";
+
+            /// <summary>
+            /// Key: <c>Vision_RoomFormat</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Комната: {0}&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Xona: {0}&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Room: {0}&quot;
+            /// </summary>
+            public const string VisionRoomFormat = "Vision_RoomFormat";
+
+            /// <summary>
+            /// Key: <c>Vision_SaveFaceFailed</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Не удалось сохранить лицо в векторной базе данных.&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yuzni vektor ma’lumotlar bazasiga saqlab bo‘lmadi.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Failed to save face in the vector database.&quot;
+            /// </summary>
+            public const string VisionSaveFaceFailed = "Vision_SaveFaceFailed";
+
+            /// <summary>
+            /// Key: <c>Vision_ScannerDiagnostics</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Диагностика сканера&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Skaner diagnostikasi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Scanner diagnostics&quot;
+            /// </summary>
+            public const string VisionScannerDiagnostics = "Vision_ScannerDiagnostics";
+
+            /// <summary>
+            /// Key: <c>Vision_ScannerStopped</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Сканер остановлен&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Skaner to‘xtatilgan&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Scanner stopped&quot;
+            /// </summary>
+            public const string VisionScannerStopped = "Vision_ScannerStopped";
+
+            /// <summary>
+            /// Key: <c>Vision_ScanToRegisterUserFormat</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Просканируйте лицо для регистрации пользователя «{0}»...&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;“{0}” foydalanuvchisini ro‘yxatdan o‘tkazish uchun yuzni skanerlang...&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Scan a face to register user '{0}'...&quot;
+            /// </summary>
+            public const string VisionScanToRegisterUserFormat = "Vision_ScanToRegisterUserFormat";
+
+            /// <summary>
+            /// Key: <c>Vision_SessionConfig</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Настройки сессии&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Seans sozlamalari&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Session configuration&quot;
+            /// </summary>
+            public const string VisionSessionConfig = "Vision_SessionConfig";
+
+            /// <summary>
+            /// Key: <c>Vision_SessionFormat</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Сессия: {0}&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Seans: {0}&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Session: {0}&quot;
+            /// </summary>
+            public const string VisionSessionFormat = "Vision_SessionFormat";
+
+            /// <summary>
+            /// Key: <c>Vision_StartAudioCall</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Начать аудиозвонок&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Audio qo‘ng‘iroqni boshlash&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Start audio call&quot;
+            /// </summary>
+            public const string VisionStartAudioCall = "Vision_StartAudioCall";
+
+            /// <summary>
+            /// Key: <c>Vision_StartScan</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Начать сканирование&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Skanerlashni boshlash&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Start scan&quot;
+            /// </summary>
+            public const string VisionStartScan = "Vision_StartScan";
+
+            /// <summary>
+            /// Key: <c>Vision_StartShare</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Начать демонстрацию&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ulashishni boshlash&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Start share&quot;
+            /// </summary>
+            public const string VisionStartShare = "Vision_StartShare";
+
+            /// <summary>
+            /// Key: <c>Vision_StartStream</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Запустить поток&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Oqimni boshlash&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Start stream&quot;
+            /// </summary>
+            public const string VisionStartStream = "Vision_StartStream";
+
+            /// <summary>
+            /// Key: <c>Vision_StartVideoCall</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Начать видеозвонок&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Video qo‘ng‘iroqni boshlash&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Start video call&quot;
+            /// </summary>
+            public const string VisionStartVideoCall = "Vision_StartVideoCall";
+
+            /// <summary>
+            /// Key: <c>Vision_StartWebcam</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Запустить веб-камеру&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Veb-kamerani ishga tushirish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Start webcam&quot;
+            /// </summary>
+            public const string VisionStartWebcam = "Vision_StartWebcam";
+
+            /// <summary>
+            /// Key: <c>Vision_Stop</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Остановить&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;To‘xtatish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Stop&quot;
+            /// </summary>
+            public const string VisionStop = "Vision_Stop";
+
+            /// <summary>
+            /// Key: <c>Vision_Stopped</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Остановлено&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;To‘xtatilgan&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Stopped&quot;
+            /// </summary>
+            public const string VisionStopped = "Vision_Stopped";
+
+            /// <summary>
+            /// Key: <c>Vision_StopScan</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Остановить сканирование&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Skanerlashni to‘xtatish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Stop scan&quot;
+            /// </summary>
+            public const string VisionStopScan = "Vision_StopScan";
+
+            /// <summary>
+            /// Key: <c>Vision_StreamModes</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Режимы потока&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Oqim rejimlari&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Stream modes&quot;
+            /// </summary>
+            public const string VisionStreamModes = "Vision_StreamModes";
+
+            /// <summary>
+            /// Key: <c>Vision_StreamNotStarted</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Поток не запущен. Настройте параметры и нажмите «Запустить».&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Oqim boshlanmadi. Sozlamalarni kiriting va Boshlash tugmasini tanlang.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Stream not started. Configure the settings and select Start.&quot;
+            /// </summary>
+            public const string VisionStreamNotStarted = "Vision_StreamNotStarted";
+
+            /// <summary>
+            /// Key: <c>Vision_StreamSourceFilePath</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Источник потока / путь к файлу&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Oqim manbasi / fayl yo‘li&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Stream source / file path&quot;
+            /// </summary>
+            public const string VisionStreamSourceFilePath = "Vision_StreamSourceFilePath";
+
+            /// <summary>
+            /// Key: <c>Vision_StreamSourceHelp</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Укажите общедоступный адрес видеопотока или путь к локальному MP4.&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ommaviy video oqimi manzili yoki mahalliy MP4 fayl yo‘lini kiriting.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Try public video stream URLs or local MP4 paths.&quot;
+            /// </summary>
+            public const string VisionStreamSourceHelp = "Vision_StreamSourceHelp";
+
+            /// <summary>
+            /// Key: <c>Vision_StreamSourcePlaceholder</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;RTSP- или HTTP-адрес либо локальный путь к файлу&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;RTSP yoki HTTP manzili yoxud mahalliy fayl yo‘li&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;RTSP or HTTP URL, or local file path&quot;
+            /// </summary>
+            public const string VisionStreamSourcePlaceholder = "Vision_StreamSourcePlaceholder";
+
+            /// <summary>
+            /// Key: <c>Vision_Support</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Поддержка&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yordam&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Support&quot;
+            /// </summary>
+            public const string VisionSupport = "Vision_Support";
+
+            /// <summary>
+            /// Key: <c>Vision_Support</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Поддержка&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yordam&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Support&quot;
+            /// </summary>
+            public const string VisionSupportText = "Vision_Support";
+
+            /// <summary>
+            /// Key: <c>Vision_Title</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;AI-детектор&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;AI detektori&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;AI Detector&quot;
+            /// </summary>
+            public const string VisionTitle = "Vision_Title";
+
+            /// <summary>
+            /// Key: <c>Vision_VoiceCallActive</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Голосовой звонок активен&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ovozli qo‘ng‘iroq faol&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Voice call active&quot;
+            /// </summary>
+            public const string VisionVoiceCallActive = "Vision_VoiceCallActive";
+
+            /// <summary>
+            /// Key: <c>Vision_Webcam</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Веб-камера&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Veb-kamera&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Webcam&quot;
+            /// </summary>
+            public const string VisionWebcam = "Vision_Webcam";
+
+            /// <summary>
+            /// Key: <c>Vision_WebcamActive</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Веб-камера активна&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Veb-kamera faol&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Webcam active&quot;
+            /// </summary>
+            public const string VisionWebcamActive = "Vision_WebcamActive";
+
+            /// <summary>
+            /// Key: <c>Vision_WebcamControls</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Управление веб-камерой&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Veb-kamera boshqaruvi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Webcam controls&quot;
+            /// </summary>
+            public const string VisionWebcamControls = "Vision_WebcamControls";
+
+            /// <summary>
+            /// Key: <c>Vision_WebRtcDiagnostics</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Диагностика WebRTC&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;WebRTC diagnostikasi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;WebRTC diagnostics&quot;
+            /// </summary>
+            public const string VisionWebRtcDiagnostics = "Vision_WebRtcDiagnostics";
+
+            /// <summary>
+            /// Key: <c>Vision_Width</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Ширина&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Eni&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Width&quot;
+            /// </summary>
+            public const string VisionWidth = "Vision_Width";
+
+            /// <summary>
+            /// Key: <c>Vision_VoiceCallActive</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Голосовой звонок активен&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ovozli qo‘ng‘iroq faol&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Voice call active&quot;
+            /// </summary>
+            public const string VoiceCallActive = "Vision_VoiceCallActive";
+
+            /// <summary>
+            /// Key: <c>Vision_Webcam</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Веб-камера&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Veb-kamera&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Webcam&quot;
+            /// </summary>
+            public const string Webcam = "Vision_Webcam";
+
+            /// <summary>
+            /// Key: <c>Vision_WebcamActive</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Веб-камера активна&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Veb-kamera faol&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Webcam active&quot;
+            /// </summary>
+            public const string WebcamActive = "Vision_WebcamActive";
+
+            /// <summary>
+            /// Key: <c>Vision_WebcamControls</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Управление веб-камерой&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Veb-kamera boshqaruvi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Webcam controls&quot;
+            /// </summary>
+            public const string WebcamControls = "Vision_WebcamControls";
+
+            /// <summary>
+            /// Key: <c>Vision_WebRtcDiagnostics</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Диагностика WebRTC&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;WebRTC diagnostikasi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;WebRTC diagnostics&quot;
+            /// </summary>
+            public const string WebRtcDiagnostics = "Vision_WebRtcDiagnostics";
+
+            /// <summary>
+            /// Key: <c>Vision_Width</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Ширина&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Eni&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Width&quot;
+            /// </summary>
+            public const string WidthText = "Vision_Width";
+
+        }
+
         #region Flat Constants (Backward Compatibility & Global Access)
 
         /// <summary>
@@ -39727,6 +42262,14 @@ namespace Assets.Constants
         /// &#x1F1EC;&#x1F1E7; EN: &quot;Description&quot;
         /// </summary>
         public const string DescriptionText = "Description";
+
+        /// <summary>
+        /// Key: <c>DetectionControls</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Настройки детектора&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Aniqlash boshqaruvlari&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Detection controls&quot;
+        /// </summary>
+        public const string DetectionControls = "DetectionControls";
 
         /// <summary>
         /// Key: <c>Digital_ActivateAccess</c><br/>
@@ -54561,6 +57104,62 @@ namespace Assets.Constants
         public const string SmartDataViewTable = "SmartDataView_Table";
 
         /// <summary>
+        /// Key: <c>SmartFormCannotCreateType</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Не удалось создать экземпляр типа {0}&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;{0} nusxasini yaratib bo‘lmadi&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Unable to create an instance of {0}&quot;
+        /// </summary>
+        public const string SmartFormCannotCreateType = "SmartFormCannotCreateType";
+
+        /// <summary>
+        /// Key: <c>SmartFormCheckboxReadError</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Не удалось прочитать значение флажка «{0}»&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;“{0}” belgilash katagi qiymatini o‘qib bo‘lmadi&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Unable to read the value for checkbox '{0}'&quot;
+        /// </summary>
+        public const string SmartFormCheckboxReadError = "SmartFormCheckboxReadError";
+
+        /// <summary>
+        /// Key: <c>SmartFormEnumFallback</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Не удалось отобразить «{0}» в виде чипов; используется список выбора&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;“{0}”ni chiplar ko‘rinishida ko‘rsatib bo‘lmadi; tanlash ro‘yxati ishlatiladi&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Unable to display '{0}' as chips; using a select control instead&quot;
+        /// </summary>
+        public const string SmartFormEnumFallback = "SmartFormEnumFallback";
+
+        /// <summary>
+        /// Key: <c>SmartFormEnumInvalidType</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;«{0}» не является типом перечисления&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;“{0}” enum turi emas&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;'{0}' is not an enum type&quot;
+        /// </summary>
+        public const string SmartFormEnumInvalidType = "SmartFormEnumInvalidType";
+
+        /// <summary>
+        /// Key: <c>SmartFormEnumRenderError</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Не удалось отобразить список значений «{0}»&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;“{0}” enum tanlagichini ko‘rsatib bo‘lmadi&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Unable to render the enum selector for '{0}'&quot;
+        /// </summary>
+        public const string SmartFormEnumRenderError = "SmartFormEnumRenderError";
+
+        /// <summary>
+        /// Key: <c>SmartFormRenderFieldError</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Не удалось отобразить поле «{0}»: {1}&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;“{0}” maydonini ko‘rsatib bo‘lmadi: {1}&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Unable to render field '{0}': {1}&quot;
+        /// </summary>
+        public const string SmartFormRenderFieldError = "SmartFormRenderFieldError";
+
+        /// <summary>
+        /// Key: <c>SmartFormSmartCheckboxFallback</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Не удалось отобразить «{0}» как набор флажков; используется список выбора&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;“{0}”ni aqlli belgilash kataklari sifatida ko‘rsatib bo‘lmadi; tanlash ro‘yxati ishlatiladi&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Unable to display '{0}' as smart checkboxes; using a select control instead&quot;
+        /// </summary>
+        public const string SmartFormSmartCheckboxFallback = "SmartFormSmartCheckboxFallback";
+
+        /// <summary>
         /// Key: <c>SmartGrid_Disabled</c><br/>
         /// &#x1F1F7;&#x1F1FA; RU: &quot;отключено&quot;<br/>
         /// &#x1F1FA;&#x1F1FF; UZ: &quot;o'chirilgan&quot;<br/>
@@ -57815,6 +60414,1654 @@ namespace Assets.Constants
         /// &#x1F1EC;&#x1F1E7; EN: &quot;3D Model Viewer • Socratic&quot;
         /// </summary>
         public const string Viewer3dPageTitle = "Viewer3d_PageTitle";
+
+        /// <summary>
+        /// Key: <c>Vision_ActiveAgents</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Активные агенты&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Faol agentlar&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Active agents&quot;
+        /// </summary>
+        public const string Vision_ActiveAgents = "Vision_ActiveAgents";
+
+        /// <summary>
+        /// Key: <c>Vision_ActiveSessionId</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;ID активной сессии&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Faol seans ID&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Active session ID&quot;
+        /// </summary>
+        public const string Vision_ActiveSessionId = "Vision_ActiveSessionId";
+
+        /// <summary>
+        /// Key: <c>Vision_AwaitingConnection</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Ожидание подключения...&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ulanish kutilmoqda...&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Awaiting connection...&quot;
+        /// </summary>
+        public const string Vision_AwaitingConnection = "Vision_AwaitingConnection";
+
+        /// <summary>
+        /// Key: <c>Vision_AwaitingOperator</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Ожидание оператора...&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Operator kutilmoqda...&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Awaiting operator...&quot;
+        /// </summary>
+        public const string Vision_AwaitingOperator = "Vision_AwaitingOperator";
+
+        /// <summary>
+        /// Key: <c>Vision_Breadcrumb</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Навигационная цепочка&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yo‘l ko‘rsatkichi&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Breadcrumb&quot;
+        /// </summary>
+        public const string Vision_Breadcrumb = "Vision_Breadcrumb";
+
+        /// <summary>
+        /// Key: <c>Vision_Call</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Звонок&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Qo‘ng‘iroq&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Call&quot;
+        /// </summary>
+        public const string Vision_Call = "Vision_Call";
+
+        /// <summary>
+        /// Key: <c>Vision_CallConfiguration</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Настройки звонка&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Qo‘ng‘iroq sozlamalari&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Call configuration&quot;
+        /// </summary>
+        public const string Vision_CallConfiguration = "Vision_CallConfiguration";
+
+        /// <summary>
+        /// Key: <c>Vision_CallRoomId</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;ID комнаты звонка&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Qo‘ng‘iroq xonasi ID&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Call room ID&quot;
+        /// </summary>
+        public const string Vision_CallRoomId = "Vision_CallRoomId";
+
+        /// <summary>
+        /// Key: <c>Vision_CameraDevice</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Устройство камеры&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Kamera qurilmasi&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Camera device&quot;
+        /// </summary>
+        public const string Vision_CameraDevice = "Vision_CameraDevice";
+
+        /// <summary>
+        /// Key: <c>Vision_CameraRationale</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Доступ к камере используется только для обнаружения объектов ИИ и биометрии Face ID. Видео обрабатывается локально и безопасно.&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Kameraga kirish faqat AI obyektlarni aniqlashi va Face ID biometrikasi uchun ishlatiladi. Video mahalliy va xavfsiz qayta ishlanadi.&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Camera access is used only for AI object detection and Face ID biometrics. Video is processed locally and securely.&quot;
+        /// </summary>
+        public const string Vision_CameraRationale = "Vision_CameraRationale";
+
+        /// <summary>
+        /// Key: <c>Vision_CaptureFrame</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Снять кадр&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Kadrni olish&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Capture frame&quot;
+        /// </summary>
+        public const string Vision_CaptureFrame = "Vision_CaptureFrame";
+
+        /// <summary>
+        /// Key: <c>Vision_ChooseRole</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Выберите роль&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Rolni tanlang&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Choose a role&quot;
+        /// </summary>
+        public const string Vision_ChooseRole = "Vision_ChooseRole";
+
+        /// <summary>
+        /// Key: <c>Vision_ClearLogs</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Очистить журналы&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Jurnallarni tozalash&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Clear logs&quot;
+        /// </summary>
+        public const string Vision_ClearLogs = "Vision_ClearLogs";
+
+        /// <summary>
+        /// Key: <c>Vision_Client</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Клиент&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Mijoz&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Client&quot;
+        /// </summary>
+        public const string Vision_Client = "Vision_Client";
+
+        /// <summary>
+        /// Key: <c>Vision_Connect</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Подключиться&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ulanish&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Connect&quot;
+        /// </summary>
+        public const string Vision_Connect = "Vision_Connect";
+
+        /// <summary>
+        /// Key: <c>Vision_ConnectionStatus</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Состояние подключения&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ulanish holati&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Connection status&quot;
+        /// </summary>
+        public const string Vision_ConnectionStatus = "Vision_ConnectionStatus";
+
+        /// <summary>
+        /// Key: <c>Vision_ConnectSession</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Подключиться к сессии&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Seansga ulanish&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Connect session&quot;
+        /// </summary>
+        public const string Vision_ConnectSession = "Vision_ConnectSession";
+
+        /// <summary>
+        /// Key: <c>Vision_Controls</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Настройки детектора&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Aniqlash boshqaruvlari&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Detection controls&quot;
+        /// </summary>
+        public const string Vision_Controls = "Vision_Controls";
+
+        /// <summary>
+        /// Key: <c>Vision_DefaultCamera</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Камера по умолчанию&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Standart kamera&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Default camera&quot;
+        /// </summary>
+        public const string Vision_DefaultCamera = "Vision_DefaultCamera";
+
+        /// <summary>
+        /// Key: <c>Vision_DetectionOverlay</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Обнаруженные объекты и ограничивающие рамки&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Aniqlangan obyektlar va ularning chegaralovchi ramkalari&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Detected objects and their bounding boxes&quot;
+        /// </summary>
+        public const string Vision_DetectionOverlay = "Vision_DetectionOverlay";
+
+        /// <summary>
+        /// Key: <c>Vision_Disconnect</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Отключиться&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Uzish&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Disconnect&quot;
+        /// </summary>
+        public const string Vision_Disconnect = "Vision_Disconnect";
+
+        /// <summary>
+        /// Key: <c>Vision_EmulatorMode</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Режим эмуляции (модели ONNX не найдены)&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Emulyator rejimi (ONNX modellari topilmadi)&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Emulator mode (no ONNX models found)&quot;
+        /// </summary>
+        public const string Vision_EmulatorMode = "Vision_EmulatorMode";
+
+        /// <summary>
+        /// Key: <c>Vision_EnterUserName</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Введите имя пользователя для регистрации...&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ro‘yxatdan o‘tkazish uchun foydalanuvchi nomini kiriting...&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Enter the user's name to register...&quot;
+        /// </summary>
+        public const string Vision_EnterUserName = "Vision_EnterUserName";
+
+        /// <summary>
+        /// Key: <c>Vision_EnterUserNameFirst</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Сначала введите имя пользователя.&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Avval foydalanuvchi nomini kiriting.&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Enter a user name first.&quot;
+        /// </summary>
+        public const string Vision_EnterUserNameFirst = "Vision_EnterUserNameFirst";
+
+        /// <summary>
+        /// Key: <c>Vision_FaceId</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Распознавание лиц&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Face ID&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Face ID&quot;
+        /// </summary>
+        public const string Vision_FaceId = "Vision_FaceId";
+
+        /// <summary>
+        /// Key: <c>Vision_FaceIdBiometrics</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Биометрия Face ID&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Face ID biometrikasi&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Face ID biometrics&quot;
+        /// </summary>
+        public const string Vision_FaceIdBiometrics = "Vision_FaceIdBiometrics";
+
+        /// <summary>
+        /// Key: <c>Vision_FaceOutOfFrame</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Лицо частично за пределами кадра.&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yuzning bir qismi kadrdan tashqarida.&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Face is partially out of frame.&quot;
+        /// </summary>
+        public const string Vision_FaceOutOfFrame = "Vision_FaceOutOfFrame";
+
+        /// <summary>
+        /// Key: <c>Vision_FaceScannerActive</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Сканер лица активен&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yuz skaneri faol&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Face scanner active&quot;
+        /// </summary>
+        public const string Vision_FaceScannerActive = "Vision_FaceScannerActive";
+
+        /// <summary>
+        /// Key: <c>Vision_FaceTooFar</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Лицо слишком далеко от камеры.&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yuz kameradan juda uzoqda.&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Face is too far from the camera.&quot;
+        /// </summary>
+        public const string Vision_FaceTooFar = "Vision_FaceTooFar";
+
+        /// <summary>
+        /// Key: <c>Vision_FfmpegAnalysisCancelled</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Анализ потока FFmpeg отменён пользователем.&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;FFmpeg oqim tahlili foydalanuvchi tomonidan bekor qilindi.&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;FFmpeg stream analysis cancelled by user.&quot;
+        /// </summary>
+        public const string Vision_FfmpegAnalysisCancelled = "Vision_FfmpegAnalysisCancelled";
+
+        /// <summary>
+        /// Key: <c>Vision_FfmpegAnalysisStarting</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Запуск видеопроигрывателя и серверного анализа потока...&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Video pleyer va oqimni serverda tahlil qilish ishga tushirilmoqda...&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Starting native video player and server-side analysis stream...&quot;
+        /// </summary>
+        public const string Vision_FfmpegAnalysisStarting = "Vision_FfmpegAnalysisStarting";
+
+        /// <summary>
+        /// Key: <c>Vision_FfmpegAnalysisStopped</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Анализ потока FFmpeg остановлен.&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;FFmpeg oqim tahlili to‘xtatildi.&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;FFmpeg stream analysis stopped.&quot;
+        /// </summary>
+        public const string Vision_FfmpegAnalysisStopped = "Vision_FfmpegAnalysisStopped";
+
+        /// <summary>
+        /// Key: <c>Vision_FfmpegConfiguration</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Настройки FFmpeg&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;FFmpeg sozlamalari&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;FFmpeg configuration&quot;
+        /// </summary>
+        public const string Vision_FfmpegConfiguration = "Vision_FfmpegConfiguration";
+
+        /// <summary>
+        /// Key: <c>Vision_FfmpegDiagnostics</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Диагностика FFmpeg&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;FFmpeg diagnostikasi&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;FFmpeg diagnostics&quot;
+        /// </summary>
+        public const string Vision_FfmpegDiagnostics = "Vision_FfmpegDiagnostics";
+
+        /// <summary>
+        /// Key: <c>Vision_FfmpegPathOptional</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Путь к FFmpeg (необязательно)&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;FFmpeg yo‘li (ixtiyoriy)&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;FFmpeg path (optional)&quot;
+        /// </summary>
+        public const string Vision_FfmpegPathOptional = "Vision_FfmpegPathOptional";
+
+        /// <summary>
+        /// Key: <c>Vision_FfmpegStandaloneDisabled</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Анализ потока FFmpeg отключён в автономном режиме без FFmpegProcessor.&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;FFmpegProcessor bo‘lmagan mustaqil rejimda FFmpeg oqim tahlili o‘chirilgan.&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;FFmpeg stream analysis is disabled in standalone mode without FFmpegProcessor.&quot;
+        /// </summary>
+        public const string Vision_FfmpegStandaloneDisabled = "Vision_FfmpegStandaloneDisabled";
+
+        /// <summary>
+        /// Key: <c>Vision_FfmpegStreaming</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Поток FFmpeg&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;FFmpeg oqimi&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;FFmpeg streaming&quot;
+        /// </summary>
+        public const string Vision_FfmpegStreaming = "Vision_FfmpegStreaming";
+
+        /// <summary>
+        /// Key: <c>Vision_FfprobePathOptional</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Путь к FFprobe (необязательно)&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;FFprobe yo‘li (ixtiyoriy)&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;FFprobe path (optional)&quot;
+        /// </summary>
+        public const string Vision_FfprobePathOptional = "Vision_FfprobePathOptional";
+
+        /// <summary>
+        /// Key: <c>Vision_Format</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Формат&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Format&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Format&quot;
+        /// </summary>
+        public const string Vision_Format = "Vision_Format";
+
+        /// <summary>
+        /// Key: <c>Vision_Fps</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Кадров/с:&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;FPS:&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;FPS:&quot;
+        /// </summary>
+        public const string Vision_Fps = "Vision_Fps";
+
+        /// <summary>
+        /// Key: <c>Vision_Frames</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Кадры:&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Kadrlar:&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Frames:&quot;
+        /// </summary>
+        public const string Vision_Frames = "Vision_Frames";
+
+        /// <summary>
+        /// Key: <c>Vision_HangUp</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Завершить звонок&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Qo‘ng‘iroqni tugatish&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Hang up&quot;
+        /// </summary>
+        public const string Vision_HangUp = "Vision_HangUp";
+
+        /// <summary>
+        /// Key: <c>Vision_Height</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Высота&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Bo‘yi&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Height&quot;
+        /// </summary>
+        public const string Vision_Height = "Vision_Height";
+
+        /// <summary>
+        /// Key: <c>Vision_Inference</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Обработка:&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Tahlil:&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Inference:&quot;
+        /// </summary>
+        public const string Vision_Inference = "Vision_Inference";
+
+        /// <summary>
+        /// Key: <c>Vision_LiveDetectionPreview</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Предпросмотр распознавания в реальном времени&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Jonli aniqlash ko‘rinishi&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Live detection preview&quot;
+        /// </summary>
+        public const string Vision_LiveDetectionPreview = "Vision_LiveDetectionPreview";
+
+        /// <summary>
+        /// Key: <c>Vision_LivenessNoFace</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Проверка подлинности: лицо не обнаружено&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Haqiqiylik: yuz aniqlanmadi&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Liveness: No face detected&quot;
+        /// </summary>
+        public const string Vision_LivenessNoFace = "Vision_LivenessNoFace";
+
+        /// <summary>
+        /// Key: <c>Vision_LivenessSpoofingFormat</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Проверка подлинности: обнаружена подмена ({0})&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Haqiqiylik: qalbakilashtirish aniqlandi ({0})&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Liveness: Spoofing detected ({0})&quot;
+        /// </summary>
+        public const string Vision_LivenessSpoofingFormat = "Vision_LivenessSpoofingFormat";
+
+        /// <summary>
+        /// Key: <c>Vision_LivenessStaticSpoof</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Проверка подлинности: обнаружена подмена (неподвижное или эмулированное лицо)&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Haqiqiylik: qalbakilashtirish aniqlandi (harakatsiz yoki emulyatsiya qilingan yuz)&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Liveness: Spoofing detected (static or emulated face)&quot;
+        /// </summary>
+        public const string Vision_LivenessStaticSpoof = "Vision_LivenessStaticSpoof";
+
+        /// <summary>
+        /// Key: <c>Vision_LivenessUnverified</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Проверка подлинности: не подтверждена&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Haqiqiylik: tasdiqlanmagan&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Liveness: Unverified&quot;
+        /// </summary>
+        public const string Vision_LivenessUnverified = "Vision_LivenessUnverified";
+
+        /// <summary>
+        /// Key: <c>Vision_LivenessUnverifiedRemote</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Проверка подлинности не подтверждена (удалённо)&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Haqiqiylik tasdiqlanmagan (masofaviy)&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Liveness: Unverified (remote)&quot;
+        /// </summary>
+        public const string Vision_LivenessUnverifiedRemote = "Vision_LivenessUnverifiedRemote";
+
+        /// <summary>
+        /// Key: <c>Vision_LivenessVerified</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Проверка подлинности пройдена (обнаружены микродвижения)&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Haqiqiylik tasdiqlandi (mikroharakatlar aniqlandi)&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Liveness: Verified (micro-movements detected)&quot;
+        /// </summary>
+        public const string Vision_LivenessVerified = "Vision_LivenessVerified";
+
+        /// <summary>
+        /// Key: <c>Vision_LivenessVerifying</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Проверка подлинности: выполняется (не двигайтесь...)&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Haqiqiylik tekshirilmoqda (qimirlamang...)&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Liveness: Verifying (keep still...)&quot;
+        /// </summary>
+        public const string Vision_LivenessVerifying = "Vision_LivenessVerifying";
+
+        /// <summary>
+        /// Key: <c>Vision_LowFaceConfidence</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Низкая уверенность распознавания. Посмотрите прямо в камеру.&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yuzni aniqlash ishonchliligi past. Kameraga to‘g‘ri qarang.&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Low face detection confidence. Look directly at the camera.&quot;
+        /// </summary>
+        public const string Vision_LowFaceConfidence = "Vision_LowFaceConfidence";
+
+        /// <summary>
+        /// Key: <c>Vision_MatchThresholdFormat</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Порог совпадения ({0:F2})&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Moslik chegarasi ({0:F2})&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Match threshold ({0:F2})&quot;
+        /// </summary>
+        public const string Vision_MatchThresholdFormat = "Vision_MatchThresholdFormat";
+
+        /// <summary>
+        /// Key: <c>Vision_MaxFps</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Максимальная частота кадров&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Maksimal FPS&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Maximum FPS&quot;
+        /// </summary>
+        public const string Vision_MaxFps = "Vision_MaxFps";
+
+        /// <summary>
+        /// Key: <c>Vision_NoActiveAgents</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Активные сессии настольных агентов не найдены.&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Faol ish stoli agent seanslari topilmadi.&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;No active desktop agent sessions detected.&quot;
+        /// </summary>
+        public const string Vision_NoActiveAgents = "Vision_NoActiveAgents";
+
+        /// <summary>
+        /// Key: <c>Vision_NoActiveCalls</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Нет активных звонков. Выберите комнату и начните аудио- или видеозвонок.&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Faol qo‘ng‘iroqlar yo‘q. Xonani tanlab, audio yoki video qo‘ng‘iroqni boshlang.&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;No active calls. Select a room and start an audio or video call.&quot;
+        /// </summary>
+        public const string Vision_NoActiveCalls = "Vision_NoActiveCalls";
+
+        /// <summary>
+        /// Key: <c>Vision_NoFaceDetected</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Лицо не обнаружено. Расположите лицо прямо перед камерой.&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yuz aniqlanmadi. Yuzingizni kamera qarshisiga aniq joylashtiring.&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;No face detected. Position your face clearly in front of the camera.&quot;
+        /// </summary>
+        public const string Vision_NoFaceDetected = "Vision_NoFaceDetected";
+
+        /// <summary>
+        /// Key: <c>Vision_NoRecognizedFaces</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;В кадре не распознаны лица.&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Kadrda tanilgan yuzlar yo‘q.&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;No recognized faces in frame.&quot;
+        /// </summary>
+        public const string Vision_NoRecognizedFaces = "Vision_NoRecognizedFaces";
+
+        /// <summary>
+        /// Key: <c>Vision_Online</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;В сети&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Tarmoqda&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Online&quot;
+        /// </summary>
+        public const string Vision_Online = "Vision_Online";
+
+        /// <summary>
+        /// Key: <c>Vision_OpenRoomOnOperatorPc</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Откройте эту комнату на ПК оператора, чтобы установить связь.&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Aloqani boshlash uchun ushbu xonani operator kompyuterida oching.&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Open this room on the operator's PC to start communication.&quot;
+        /// </summary>
+        public const string Vision_OpenRoomOnOperatorPc = "Vision_OpenRoomOnOperatorPc";
+
+        /// <summary>
+        /// Key: <c>Vision_Operator</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Оператор&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Operator&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Operator&quot;
+        /// </summary>
+        public const string Vision_Operator = "Vision_Operator";
+
+        /// <summary>
+        /// Key: <c>Vision_PageTitle</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;AI-детектор и обработчик видеопотока&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;AI detektori va video oqim protsessori&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;AI detector and stream processor&quot;
+        /// </summary>
+        public const string Vision_PageTitle = "Vision_PageTitle";
+
+        /// <summary>
+        /// Key: <c>Vision_PartnerConnected</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Партнёр подключён&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Hamkor ulandi&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Partner is connected&quot;
+        /// </summary>
+        public const string Vision_PartnerConnected = "Vision_PartnerConnected";
+
+        /// <summary>
+        /// Key: <c>Vision_ReadyToScan</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Готово к сканированию лица.&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yuzni skanerlashga tayyor.&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Ready to scan a face.&quot;
+        /// </summary>
+        public const string Vision_ReadyToScan = "Vision_ReadyToScan";
+
+        /// <summary>
+        /// Key: <c>Vision_RecognizedFormat</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Распознано: {0}&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Tanildi: {0}&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Recognized: {0}&quot;
+        /// </summary>
+        public const string Vision_RecognizedFormat = "Vision_RecognizedFormat";
+
+        /// <summary>
+        /// Key: <c>Vision_Refresh</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Обновить&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yangilash&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Refresh&quot;
+        /// </summary>
+        public const string Vision_Refresh = "Vision_Refresh";
+
+        /// <summary>
+        /// Key: <c>Vision_RegisterFaceVector</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Зарегистрировать вектор лица&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yuz vektorini ro‘yxatdan o‘tkazish&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Register face vector&quot;
+        /// </summary>
+        public const string Vision_RegisterFaceVector = "Vision_RegisterFaceVector";
+
+        /// <summary>
+        /// Key: <c>Vision_RegistrationFailedFormat</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Не удалось зарегистрировать лицо: {0}&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ro‘yxatdan o‘tkazib bo‘lmadi: {0}&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Registration failed: {0}&quot;
+        /// </summary>
+        public const string Vision_RegistrationFailedFormat = "Vision_RegistrationFailedFormat";
+
+        /// <summary>
+        /// Key: <c>Vision_RegistrationName</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Имя для регистрации&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ro‘yxatdan o‘tkazish nomi&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Registration name&quot;
+        /// </summary>
+        public const string Vision_RegistrationName = "Vision_RegistrationName";
+
+        /// <summary>
+        /// Key: <c>Vision_RegistrationSucceededFormat</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Пользователь «{0}» успешно зарегистрирован!&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;“{0}” foydalanuvchisi muvaffaqiyatli ro‘yxatdan o‘tkazildi!&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Successfully registered user '{0}'!&quot;
+        /// </summary>
+        public const string Vision_RegistrationSucceededFormat = "Vision_RegistrationSucceededFormat";
+
+        /// <summary>
+        /// Key: <c>Vision_RemoteDetectionActive</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Удалённое распознавание активно&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Masofaviy aniqlash faol&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Remote detection active&quot;
+        /// </summary>
+        public const string Vision_RemoteDetectionActive = "Vision_RemoteDetectionActive";
+
+        /// <summary>
+        /// Key: <c>Vision_RemoteOperatorWaiting</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Ожидается удалённый оператор. Начните демонстрацию, чтобы передать экран.&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Masofaviy operator kutilmoqda. Ekranni uzatish uchun ulashishni boshlang.&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Your remote operator is waiting. Start sharing to send your screen.&quot;
+        /// </summary>
+        public const string Vision_RemoteOperatorWaiting = "Vision_RemoteOperatorWaiting";
+
+        /// <summary>
+        /// Key: <c>Vision_RemoteSupportInactive</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Сессия удалённой поддержки неактивна. Нажмите «Подключиться», чтобы захватить поток.&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Masofaviy yordam seansi faol emas. Oqimni olish uchun Ulanish tugmasini tanlang.&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Remote support is inactive. Select Connect to capture the stream.&quot;
+        /// </summary>
+        public const string Vision_RemoteSupportInactive = "Vision_RemoteSupportInactive";
+
+        /// <summary>
+        /// Key: <c>Vision_RoomFormat</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Комната: {0}&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Xona: {0}&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Room: {0}&quot;
+        /// </summary>
+        public const string Vision_RoomFormat = "Vision_RoomFormat";
+
+        /// <summary>
+        /// Key: <c>Vision_SaveFaceFailed</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Не удалось сохранить лицо в векторной базе данных.&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yuzni vektor ma’lumotlar bazasiga saqlab bo‘lmadi.&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Failed to save face in the vector database.&quot;
+        /// </summary>
+        public const string Vision_SaveFaceFailed = "Vision_SaveFaceFailed";
+
+        /// <summary>
+        /// Key: <c>Vision_ScannerDiagnostics</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Диагностика сканера&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Skaner diagnostikasi&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Scanner diagnostics&quot;
+        /// </summary>
+        public const string Vision_ScannerDiagnostics = "Vision_ScannerDiagnostics";
+
+        /// <summary>
+        /// Key: <c>Vision_ScannerStopped</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Сканер остановлен&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Skaner to‘xtatilgan&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Scanner stopped&quot;
+        /// </summary>
+        public const string Vision_ScannerStopped = "Vision_ScannerStopped";
+
+        /// <summary>
+        /// Key: <c>Vision_ScanToRegisterUserFormat</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Просканируйте лицо для регистрации пользователя «{0}»...&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;“{0}” foydalanuvchisini ro‘yxatdan o‘tkazish uchun yuzni skanerlang...&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Scan a face to register user '{0}'...&quot;
+        /// </summary>
+        public const string Vision_ScanToRegisterUserFormat = "Vision_ScanToRegisterUserFormat";
+
+        /// <summary>
+        /// Key: <c>Vision_SessionConfig</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Настройки сессии&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Seans sozlamalari&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Session configuration&quot;
+        /// </summary>
+        public const string Vision_SessionConfig = "Vision_SessionConfig";
+
+        /// <summary>
+        /// Key: <c>Vision_SessionFormat</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Сессия: {0}&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Seans: {0}&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Session: {0}&quot;
+        /// </summary>
+        public const string Vision_SessionFormat = "Vision_SessionFormat";
+
+        /// <summary>
+        /// Key: <c>Vision_StartAudioCall</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Начать аудиозвонок&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Audio qo‘ng‘iroqni boshlash&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Start audio call&quot;
+        /// </summary>
+        public const string Vision_StartAudioCall = "Vision_StartAudioCall";
+
+        /// <summary>
+        /// Key: <c>Vision_StartScan</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Начать сканирование&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Skanerlashni boshlash&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Start scan&quot;
+        /// </summary>
+        public const string Vision_StartScan = "Vision_StartScan";
+
+        /// <summary>
+        /// Key: <c>Vision_StartShare</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Начать демонстрацию&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ulashishni boshlash&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Start share&quot;
+        /// </summary>
+        public const string Vision_StartShare = "Vision_StartShare";
+
+        /// <summary>
+        /// Key: <c>Vision_StartStream</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Запустить поток&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Oqimni boshlash&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Start stream&quot;
+        /// </summary>
+        public const string Vision_StartStream = "Vision_StartStream";
+
+        /// <summary>
+        /// Key: <c>Vision_StartVideoCall</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Начать видеозвонок&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Video qo‘ng‘iroqni boshlash&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Start video call&quot;
+        /// </summary>
+        public const string Vision_StartVideoCall = "Vision_StartVideoCall";
+
+        /// <summary>
+        /// Key: <c>Vision_StartWebcam</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Запустить веб-камеру&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Veb-kamerani ishga tushirish&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Start webcam&quot;
+        /// </summary>
+        public const string Vision_StartWebcam = "Vision_StartWebcam";
+
+        /// <summary>
+        /// Key: <c>Vision_Stop</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Остановить&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;To‘xtatish&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Stop&quot;
+        /// </summary>
+        public const string Vision_Stop = "Vision_Stop";
+
+        /// <summary>
+        /// Key: <c>Vision_Stopped</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Остановлено&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;To‘xtatilgan&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Stopped&quot;
+        /// </summary>
+        public const string Vision_Stopped = "Vision_Stopped";
+
+        /// <summary>
+        /// Key: <c>Vision_StopScan</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Остановить сканирование&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Skanerlashni to‘xtatish&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Stop scan&quot;
+        /// </summary>
+        public const string Vision_StopScan = "Vision_StopScan";
+
+        /// <summary>
+        /// Key: <c>Vision_StreamModes</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Режимы потока&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Oqim rejimlari&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Stream modes&quot;
+        /// </summary>
+        public const string Vision_StreamModes = "Vision_StreamModes";
+
+        /// <summary>
+        /// Key: <c>Vision_StreamNotStarted</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Поток не запущен. Настройте параметры и нажмите «Запустить».&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Oqim boshlanmadi. Sozlamalarni kiriting va Boshlash tugmasini tanlang.&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Stream not started. Configure the settings and select Start.&quot;
+        /// </summary>
+        public const string Vision_StreamNotStarted = "Vision_StreamNotStarted";
+
+        /// <summary>
+        /// Key: <c>Vision_StreamSourceFilePath</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Источник потока / путь к файлу&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Oqim manbasi / fayl yo‘li&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Stream source / file path&quot;
+        /// </summary>
+        public const string Vision_StreamSourceFilePath = "Vision_StreamSourceFilePath";
+
+        /// <summary>
+        /// Key: <c>Vision_StreamSourceHelp</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Укажите общедоступный адрес видеопотока или путь к локальному MP4.&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ommaviy video oqimi manzili yoki mahalliy MP4 fayl yo‘lini kiriting.&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Try public video stream URLs or local MP4 paths.&quot;
+        /// </summary>
+        public const string Vision_StreamSourceHelp = "Vision_StreamSourceHelp";
+
+        /// <summary>
+        /// Key: <c>Vision_StreamSourcePlaceholder</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;RTSP- или HTTP-адрес либо локальный путь к файлу&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;RTSP yoki HTTP manzili yoxud mahalliy fayl yo‘li&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;RTSP or HTTP URL, or local file path&quot;
+        /// </summary>
+        public const string Vision_StreamSourcePlaceholder = "Vision_StreamSourcePlaceholder";
+
+        /// <summary>
+        /// Key: <c>Vision_Support</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Поддержка&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yordam&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Support&quot;
+        /// </summary>
+        public const string Vision_Support = "Vision_Support";
+
+        /// <summary>
+        /// Key: <c>Vision_Title</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;AI-детектор&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;AI detektori&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;AI Detector&quot;
+        /// </summary>
+        public const string Vision_Title = "Vision_Title";
+
+        /// <summary>
+        /// Key: <c>Vision_VoiceCallActive</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Голосовой звонок активен&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ovozli qo‘ng‘iroq faol&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Voice call active&quot;
+        /// </summary>
+        public const string Vision_VoiceCallActive = "Vision_VoiceCallActive";
+
+        /// <summary>
+        /// Key: <c>Vision_Webcam</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Веб-камера&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Veb-kamera&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Webcam&quot;
+        /// </summary>
+        public const string Vision_Webcam = "Vision_Webcam";
+
+        /// <summary>
+        /// Key: <c>Vision_WebcamActive</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Веб-камера активна&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Veb-kamera faol&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Webcam active&quot;
+        /// </summary>
+        public const string Vision_WebcamActive = "Vision_WebcamActive";
+
+        /// <summary>
+        /// Key: <c>Vision_WebcamControls</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Управление веб-камерой&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Veb-kamera boshqaruvi&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Webcam controls&quot;
+        /// </summary>
+        public const string Vision_WebcamControls = "Vision_WebcamControls";
+
+        /// <summary>
+        /// Key: <c>Vision_WebRtcDiagnostics</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Диагностика WebRTC&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;WebRTC diagnostikasi&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;WebRTC diagnostics&quot;
+        /// </summary>
+        public const string Vision_WebRtcDiagnostics = "Vision_WebRtcDiagnostics";
+
+        /// <summary>
+        /// Key: <c>Vision_Width</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Ширина&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Eni&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Width&quot;
+        /// </summary>
+        public const string Vision_Width = "Vision_Width";
+
+        /// <summary>
+        /// Key: <c>Vision_ActiveAgents</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Активные агенты&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Faol agentlar&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Active agents&quot;
+        /// </summary>
+        public const string VisionActiveAgents = "Vision_ActiveAgents";
+
+        /// <summary>
+        /// Key: <c>Vision_ActiveSessionId</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;ID активной сессии&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Faol seans ID&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Active session ID&quot;
+        /// </summary>
+        public const string VisionActiveSessionId = "Vision_ActiveSessionId";
+
+        /// <summary>
+        /// Key: <c>Vision_AwaitingConnection</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Ожидание подключения...&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ulanish kutilmoqda...&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Awaiting connection...&quot;
+        /// </summary>
+        public const string VisionAwaitingConnection = "Vision_AwaitingConnection";
+
+        /// <summary>
+        /// Key: <c>Vision_AwaitingOperator</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Ожидание оператора...&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Operator kutilmoqda...&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Awaiting operator...&quot;
+        /// </summary>
+        public const string VisionAwaitingOperator = "Vision_AwaitingOperator";
+
+        /// <summary>
+        /// Key: <c>Vision_Breadcrumb</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Навигационная цепочка&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yo‘l ko‘rsatkichi&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Breadcrumb&quot;
+        /// </summary>
+        public const string VisionBreadcrumb = "Vision_Breadcrumb";
+
+        /// <summary>
+        /// Key: <c>Vision_Call</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Звонок&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Qo‘ng‘iroq&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Call&quot;
+        /// </summary>
+        public const string VisionCall = "Vision_Call";
+
+        /// <summary>
+        /// Key: <c>Vision_CallConfiguration</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Настройки звонка&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Qo‘ng‘iroq sozlamalari&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Call configuration&quot;
+        /// </summary>
+        public const string VisionCallConfiguration = "Vision_CallConfiguration";
+
+        /// <summary>
+        /// Key: <c>Vision_CallRoomId</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;ID комнаты звонка&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Qo‘ng‘iroq xonasi ID&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Call room ID&quot;
+        /// </summary>
+        public const string VisionCallRoomId = "Vision_CallRoomId";
+
+        /// <summary>
+        /// Key: <c>Vision_CameraDevice</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Устройство камеры&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Kamera qurilmasi&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Camera device&quot;
+        /// </summary>
+        public const string VisionCameraDevice = "Vision_CameraDevice";
+
+        /// <summary>
+        /// Key: <c>Vision_CameraRationale</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Доступ к камере используется только для обнаружения объектов ИИ и биометрии Face ID. Видео обрабатывается локально и безопасно.&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Kameraga kirish faqat AI obyektlarni aniqlashi va Face ID biometrikasi uchun ishlatiladi. Video mahalliy va xavfsiz qayta ishlanadi.&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Camera access is used only for AI object detection and Face ID biometrics. Video is processed locally and securely.&quot;
+        /// </summary>
+        public const string VisionCameraRationale = "Vision_CameraRationale";
+
+        /// <summary>
+        /// Key: <c>Vision_CaptureFrame</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Снять кадр&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Kadrni olish&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Capture frame&quot;
+        /// </summary>
+        public const string VisionCaptureFrame = "Vision_CaptureFrame";
+
+        /// <summary>
+        /// Key: <c>Vision_ChooseRole</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Выберите роль&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Rolni tanlang&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Choose a role&quot;
+        /// </summary>
+        public const string VisionChooseRole = "Vision_ChooseRole";
+
+        /// <summary>
+        /// Key: <c>Vision_ClearLogs</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Очистить журналы&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Jurnallarni tozalash&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Clear logs&quot;
+        /// </summary>
+        public const string VisionClearLogs = "Vision_ClearLogs";
+
+        /// <summary>
+        /// Key: <c>Vision_Client</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Клиент&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Mijoz&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Client&quot;
+        /// </summary>
+        public const string VisionClient = "Vision_Client";
+
+        /// <summary>
+        /// Key: <c>Vision_Connect</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Подключиться&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ulanish&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Connect&quot;
+        /// </summary>
+        public const string VisionConnect = "Vision_Connect";
+
+        /// <summary>
+        /// Key: <c>Vision_ConnectionStatus</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Состояние подключения&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ulanish holati&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Connection status&quot;
+        /// </summary>
+        public const string VisionConnectionStatus = "Vision_ConnectionStatus";
+
+        /// <summary>
+        /// Key: <c>Vision_ConnectSession</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Подключиться к сессии&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Seansga ulanish&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Connect session&quot;
+        /// </summary>
+        public const string VisionConnectSession = "Vision_ConnectSession";
+
+        /// <summary>
+        /// Key: <c>Vision_Controls</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Настройки детектора&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Aniqlash boshqaruvlari&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Detection controls&quot;
+        /// </summary>
+        public const string VisionControls = "Vision_Controls";
+
+        /// <summary>
+        /// Key: <c>Vision_DefaultCamera</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Камера по умолчанию&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Standart kamera&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Default camera&quot;
+        /// </summary>
+        public const string VisionDefaultCamera = "Vision_DefaultCamera";
+
+        /// <summary>
+        /// Key: <c>Vision_DetectionOverlay</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Обнаруженные объекты и ограничивающие рамки&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Aniqlangan obyektlar va ularning chegaralovchi ramkalari&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Detected objects and their bounding boxes&quot;
+        /// </summary>
+        public const string VisionDetectionOverlay = "Vision_DetectionOverlay";
+
+        /// <summary>
+        /// Key: <c>Vision_Disconnect</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Отключиться&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Uzish&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Disconnect&quot;
+        /// </summary>
+        public const string VisionDisconnect = "Vision_Disconnect";
+
+        /// <summary>
+        /// Key: <c>Vision_EmulatorMode</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Режим эмуляции (модели ONNX не найдены)&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Emulyator rejimi (ONNX modellari topilmadi)&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Emulator mode (no ONNX models found)&quot;
+        /// </summary>
+        public const string VisionEmulatorMode = "Vision_EmulatorMode";
+
+        /// <summary>
+        /// Key: <c>Vision_EnterUserName</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Введите имя пользователя для регистрации...&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ro‘yxatdan o‘tkazish uchun foydalanuvchi nomini kiriting...&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Enter the user's name to register...&quot;
+        /// </summary>
+        public const string VisionEnterUserName = "Vision_EnterUserName";
+
+        /// <summary>
+        /// Key: <c>Vision_EnterUserNameFirst</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Сначала введите имя пользователя.&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Avval foydalanuvchi nomini kiriting.&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Enter a user name first.&quot;
+        /// </summary>
+        public const string VisionEnterUserNameFirst = "Vision_EnterUserNameFirst";
+
+        /// <summary>
+        /// Key: <c>Vision_FaceId</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Распознавание лиц&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Face ID&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Face ID&quot;
+        /// </summary>
+        public const string VisionFaceId = "Vision_FaceId";
+
+        /// <summary>
+        /// Key: <c>Vision_FaceIdBiometrics</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Биометрия Face ID&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Face ID biometrikasi&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Face ID biometrics&quot;
+        /// </summary>
+        public const string VisionFaceIdBiometrics = "Vision_FaceIdBiometrics";
+
+        /// <summary>
+        /// Key: <c>Vision_FaceOutOfFrame</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Лицо частично за пределами кадра.&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yuzning bir qismi kadrdan tashqarida.&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Face is partially out of frame.&quot;
+        /// </summary>
+        public const string VisionFaceOutOfFrame = "Vision_FaceOutOfFrame";
+
+        /// <summary>
+        /// Key: <c>Vision_FaceScannerActive</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Сканер лица активен&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yuz skaneri faol&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Face scanner active&quot;
+        /// </summary>
+        public const string VisionFaceScannerActive = "Vision_FaceScannerActive";
+
+        /// <summary>
+        /// Key: <c>Vision_FaceTooFar</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Лицо слишком далеко от камеры.&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yuz kameradan juda uzoqda.&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Face is too far from the camera.&quot;
+        /// </summary>
+        public const string VisionFaceTooFar = "Vision_FaceTooFar";
+
+        /// <summary>
+        /// Key: <c>Vision_FfmpegAnalysisCancelled</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Анализ потока FFmpeg отменён пользователем.&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;FFmpeg oqim tahlili foydalanuvchi tomonidan bekor qilindi.&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;FFmpeg stream analysis cancelled by user.&quot;
+        /// </summary>
+        public const string VisionFfmpegAnalysisCancelled = "Vision_FfmpegAnalysisCancelled";
+
+        /// <summary>
+        /// Key: <c>Vision_FfmpegAnalysisStarting</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Запуск видеопроигрывателя и серверного анализа потока...&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Video pleyer va oqimni serverda tahlil qilish ishga tushirilmoqda...&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Starting native video player and server-side analysis stream...&quot;
+        /// </summary>
+        public const string VisionFfmpegAnalysisStarting = "Vision_FfmpegAnalysisStarting";
+
+        /// <summary>
+        /// Key: <c>Vision_FfmpegAnalysisStopped</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Анализ потока FFmpeg остановлен.&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;FFmpeg oqim tahlili to‘xtatildi.&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;FFmpeg stream analysis stopped.&quot;
+        /// </summary>
+        public const string VisionFfmpegAnalysisStopped = "Vision_FfmpegAnalysisStopped";
+
+        /// <summary>
+        /// Key: <c>Vision_FfmpegConfiguration</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Настройки FFmpeg&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;FFmpeg sozlamalari&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;FFmpeg configuration&quot;
+        /// </summary>
+        public const string VisionFfmpegConfiguration = "Vision_FfmpegConfiguration";
+
+        /// <summary>
+        /// Key: <c>Vision_FfmpegDiagnostics</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Диагностика FFmpeg&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;FFmpeg diagnostikasi&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;FFmpeg diagnostics&quot;
+        /// </summary>
+        public const string VisionFfmpegDiagnostics = "Vision_FfmpegDiagnostics";
+
+        /// <summary>
+        /// Key: <c>Vision_FfmpegPathOptional</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Путь к FFmpeg (необязательно)&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;FFmpeg yo‘li (ixtiyoriy)&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;FFmpeg path (optional)&quot;
+        /// </summary>
+        public const string VisionFfmpegPathOptional = "Vision_FfmpegPathOptional";
+
+        /// <summary>
+        /// Key: <c>Vision_FfmpegStandaloneDisabled</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Анализ потока FFmpeg отключён в автономном режиме без FFmpegProcessor.&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;FFmpegProcessor bo‘lmagan mustaqil rejimda FFmpeg oqim tahlili o‘chirilgan.&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;FFmpeg stream analysis is disabled in standalone mode without FFmpegProcessor.&quot;
+        /// </summary>
+        public const string VisionFfmpegStandaloneDisabled = "Vision_FfmpegStandaloneDisabled";
+
+        /// <summary>
+        /// Key: <c>Vision_FfmpegStreaming</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Поток FFmpeg&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;FFmpeg oqimi&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;FFmpeg streaming&quot;
+        /// </summary>
+        public const string VisionFfmpegStreaming = "Vision_FfmpegStreaming";
+
+        /// <summary>
+        /// Key: <c>Vision_FfprobePathOptional</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Путь к FFprobe (необязательно)&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;FFprobe yo‘li (ixtiyoriy)&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;FFprobe path (optional)&quot;
+        /// </summary>
+        public const string VisionFfprobePathOptional = "Vision_FfprobePathOptional";
+
+        /// <summary>
+        /// Key: <c>Vision_Format</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Формат&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Format&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Format&quot;
+        /// </summary>
+        public const string VisionFormat = "Vision_Format";
+
+        /// <summary>
+        /// Key: <c>Vision_Fps</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Кадров/с:&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;FPS:&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;FPS:&quot;
+        /// </summary>
+        public const string VisionFps = "Vision_Fps";
+
+        /// <summary>
+        /// Key: <c>Vision_Frames</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Кадры:&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Kadrlar:&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Frames:&quot;
+        /// </summary>
+        public const string VisionFrames = "Vision_Frames";
+
+        /// <summary>
+        /// Key: <c>Vision_HangUp</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Завершить звонок&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Qo‘ng‘iroqni tugatish&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Hang up&quot;
+        /// </summary>
+        public const string VisionHangUp = "Vision_HangUp";
+
+        /// <summary>
+        /// Key: <c>Vision_Height</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Высота&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Bo‘yi&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Height&quot;
+        /// </summary>
+        public const string VisionHeight = "Vision_Height";
+
+        /// <summary>
+        /// Key: <c>Vision_Inference</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Обработка:&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Tahlil:&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Inference:&quot;
+        /// </summary>
+        public const string VisionInference = "Vision_Inference";
+
+        /// <summary>
+        /// Key: <c>Vision_LiveDetectionPreview</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Предпросмотр распознавания в реальном времени&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Jonli aniqlash ko‘rinishi&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Live detection preview&quot;
+        /// </summary>
+        public const string VisionLiveDetectionPreview = "Vision_LiveDetectionPreview";
+
+        /// <summary>
+        /// Key: <c>Vision_LivenessNoFace</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Проверка подлинности: лицо не обнаружено&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Haqiqiylik: yuz aniqlanmadi&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Liveness: No face detected&quot;
+        /// </summary>
+        public const string VisionLivenessNoFace = "Vision_LivenessNoFace";
+
+        /// <summary>
+        /// Key: <c>Vision_LivenessSpoofingFormat</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Проверка подлинности: обнаружена подмена ({0})&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Haqiqiylik: qalbakilashtirish aniqlandi ({0})&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Liveness: Spoofing detected ({0})&quot;
+        /// </summary>
+        public const string VisionLivenessSpoofingFormat = "Vision_LivenessSpoofingFormat";
+
+        /// <summary>
+        /// Key: <c>Vision_LivenessStaticSpoof</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Проверка подлинности: обнаружена подмена (неподвижное или эмулированное лицо)&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Haqiqiylik: qalbakilashtirish aniqlandi (harakatsiz yoki emulyatsiya qilingan yuz)&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Liveness: Spoofing detected (static or emulated face)&quot;
+        /// </summary>
+        public const string VisionLivenessStaticSpoof = "Vision_LivenessStaticSpoof";
+
+        /// <summary>
+        /// Key: <c>Vision_LivenessUnverified</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Проверка подлинности: не подтверждена&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Haqiqiylik: tasdiqlanmagan&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Liveness: Unverified&quot;
+        /// </summary>
+        public const string VisionLivenessUnverified = "Vision_LivenessUnverified";
+
+        /// <summary>
+        /// Key: <c>Vision_LivenessUnverifiedRemote</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Проверка подлинности не подтверждена (удалённо)&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Haqiqiylik tasdiqlanmagan (masofaviy)&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Liveness: Unverified (remote)&quot;
+        /// </summary>
+        public const string VisionLivenessUnverifiedRemote = "Vision_LivenessUnverifiedRemote";
+
+        /// <summary>
+        /// Key: <c>Vision_LivenessVerified</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Проверка подлинности пройдена (обнаружены микродвижения)&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Haqiqiylik tasdiqlandi (mikroharakatlar aniqlandi)&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Liveness: Verified (micro-movements detected)&quot;
+        /// </summary>
+        public const string VisionLivenessVerified = "Vision_LivenessVerified";
+
+        /// <summary>
+        /// Key: <c>Vision_LivenessVerifying</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Проверка подлинности: выполняется (не двигайтесь...)&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Haqiqiylik tekshirilmoqda (qimirlamang...)&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Liveness: Verifying (keep still...)&quot;
+        /// </summary>
+        public const string VisionLivenessVerifying = "Vision_LivenessVerifying";
+
+        /// <summary>
+        /// Key: <c>Vision_LowFaceConfidence</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Низкая уверенность распознавания. Посмотрите прямо в камеру.&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yuzni aniqlash ishonchliligi past. Kameraga to‘g‘ri qarang.&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Low face detection confidence. Look directly at the camera.&quot;
+        /// </summary>
+        public const string VisionLowFaceConfidence = "Vision_LowFaceConfidence";
+
+        /// <summary>
+        /// Key: <c>Vision_MatchThresholdFormat</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Порог совпадения ({0:F2})&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Moslik chegarasi ({0:F2})&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Match threshold ({0:F2})&quot;
+        /// </summary>
+        public const string VisionMatchThresholdFormat = "Vision_MatchThresholdFormat";
+
+        /// <summary>
+        /// Key: <c>Vision_MaxFps</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Максимальная частота кадров&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Maksimal FPS&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Maximum FPS&quot;
+        /// </summary>
+        public const string VisionMaxFps = "Vision_MaxFps";
+
+        /// <summary>
+        /// Key: <c>Vision_NoActiveAgents</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Активные сессии настольных агентов не найдены.&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Faol ish stoli agent seanslari topilmadi.&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;No active desktop agent sessions detected.&quot;
+        /// </summary>
+        public const string VisionNoActiveAgents = "Vision_NoActiveAgents";
+
+        /// <summary>
+        /// Key: <c>Vision_NoActiveCalls</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Нет активных звонков. Выберите комнату и начните аудио- или видеозвонок.&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Faol qo‘ng‘iroqlar yo‘q. Xonani tanlab, audio yoki video qo‘ng‘iroqni boshlang.&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;No active calls. Select a room and start an audio or video call.&quot;
+        /// </summary>
+        public const string VisionNoActiveCalls = "Vision_NoActiveCalls";
+
+        /// <summary>
+        /// Key: <c>Vision_NoFaceDetected</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Лицо не обнаружено. Расположите лицо прямо перед камерой.&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yuz aniqlanmadi. Yuzingizni kamera qarshisiga aniq joylashtiring.&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;No face detected. Position your face clearly in front of the camera.&quot;
+        /// </summary>
+        public const string VisionNoFaceDetected = "Vision_NoFaceDetected";
+
+        /// <summary>
+        /// Key: <c>Vision_NoRecognizedFaces</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;В кадре не распознаны лица.&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Kadrda tanilgan yuzlar yo‘q.&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;No recognized faces in frame.&quot;
+        /// </summary>
+        public const string VisionNoRecognizedFaces = "Vision_NoRecognizedFaces";
+
+        /// <summary>
+        /// Key: <c>Vision_Online</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;В сети&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Tarmoqda&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Online&quot;
+        /// </summary>
+        public const string VisionOnline = "Vision_Online";
+
+        /// <summary>
+        /// Key: <c>Vision_OpenRoomOnOperatorPc</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Откройте эту комнату на ПК оператора, чтобы установить связь.&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Aloqani boshlash uchun ushbu xonani operator kompyuterida oching.&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Open this room on the operator's PC to start communication.&quot;
+        /// </summary>
+        public const string VisionOpenRoomOnOperatorPc = "Vision_OpenRoomOnOperatorPc";
+
+        /// <summary>
+        /// Key: <c>Vision_Operator</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Оператор&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Operator&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Operator&quot;
+        /// </summary>
+        public const string VisionOperator = "Vision_Operator";
+
+        /// <summary>
+        /// Key: <c>Vision_PageTitle</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;AI-детектор и обработчик видеопотока&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;AI detektori va video oqim protsessori&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;AI detector and stream processor&quot;
+        /// </summary>
+        public const string VisionPageTitle = "Vision_PageTitle";
+
+        /// <summary>
+        /// Key: <c>Vision_PartnerConnected</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Партнёр подключён&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Hamkor ulandi&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Partner is connected&quot;
+        /// </summary>
+        public const string VisionPartnerConnected = "Vision_PartnerConnected";
+
+        /// <summary>
+        /// Key: <c>Vision_ReadyToScan</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Готово к сканированию лица.&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yuzni skanerlashga tayyor.&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Ready to scan a face.&quot;
+        /// </summary>
+        public const string VisionReadyToScan = "Vision_ReadyToScan";
+
+        /// <summary>
+        /// Key: <c>Vision_RecognizedFormat</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Распознано: {0}&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Tanildi: {0}&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Recognized: {0}&quot;
+        /// </summary>
+        public const string VisionRecognizedFormat = "Vision_RecognizedFormat";
+
+        /// <summary>
+        /// Key: <c>Vision_Refresh</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Обновить&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yangilash&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Refresh&quot;
+        /// </summary>
+        public const string VisionRefresh = "Vision_Refresh";
+
+        /// <summary>
+        /// Key: <c>Vision_RegisterFaceVector</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Зарегистрировать вектор лица&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yuz vektorini ro‘yxatdan o‘tkazish&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Register face vector&quot;
+        /// </summary>
+        public const string VisionRegisterFaceVector = "Vision_RegisterFaceVector";
+
+        /// <summary>
+        /// Key: <c>Vision_RegistrationFailedFormat</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Не удалось зарегистрировать лицо: {0}&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ro‘yxatdan o‘tkazib bo‘lmadi: {0}&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Registration failed: {0}&quot;
+        /// </summary>
+        public const string VisionRegistrationFailedFormat = "Vision_RegistrationFailedFormat";
+
+        /// <summary>
+        /// Key: <c>Vision_RegistrationName</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Имя для регистрации&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ro‘yxatdan o‘tkazish nomi&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Registration name&quot;
+        /// </summary>
+        public const string VisionRegistrationName = "Vision_RegistrationName";
+
+        /// <summary>
+        /// Key: <c>Vision_RegistrationSucceededFormat</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Пользователь «{0}» успешно зарегистрирован!&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;“{0}” foydalanuvchisi muvaffaqiyatli ro‘yxatdan o‘tkazildi!&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Successfully registered user '{0}'!&quot;
+        /// </summary>
+        public const string VisionRegistrationSucceededFormat = "Vision_RegistrationSucceededFormat";
+
+        /// <summary>
+        /// Key: <c>Vision_RemoteDetectionActive</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Удалённое распознавание активно&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Masofaviy aniqlash faol&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Remote detection active&quot;
+        /// </summary>
+        public const string VisionRemoteDetectionActive = "Vision_RemoteDetectionActive";
+
+        /// <summary>
+        /// Key: <c>Vision_RemoteOperatorWaiting</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Ожидается удалённый оператор. Начните демонстрацию, чтобы передать экран.&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Masofaviy operator kutilmoqda. Ekranni uzatish uchun ulashishni boshlang.&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Your remote operator is waiting. Start sharing to send your screen.&quot;
+        /// </summary>
+        public const string VisionRemoteOperatorWaiting = "Vision_RemoteOperatorWaiting";
+
+        /// <summary>
+        /// Key: <c>Vision_RemoteSupportInactive</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Сессия удалённой поддержки неактивна. Нажмите «Подключиться», чтобы захватить поток.&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Masofaviy yordam seansi faol emas. Oqimni olish uchun Ulanish tugmasini tanlang.&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Remote support is inactive. Select Connect to capture the stream.&quot;
+        /// </summary>
+        public const string VisionRemoteSupportInactive = "Vision_RemoteSupportInactive";
+
+        /// <summary>
+        /// Key: <c>Vision_RoomFormat</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Комната: {0}&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Xona: {0}&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Room: {0}&quot;
+        /// </summary>
+        public const string VisionRoomFormat = "Vision_RoomFormat";
+
+        /// <summary>
+        /// Key: <c>Vision_SaveFaceFailed</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Не удалось сохранить лицо в векторной базе данных.&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yuzni vektor ma’lumotlar bazasiga saqlab bo‘lmadi.&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Failed to save face in the vector database.&quot;
+        /// </summary>
+        public const string VisionSaveFaceFailed = "Vision_SaveFaceFailed";
+
+        /// <summary>
+        /// Key: <c>Vision_ScannerDiagnostics</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Диагностика сканера&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Skaner diagnostikasi&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Scanner diagnostics&quot;
+        /// </summary>
+        public const string VisionScannerDiagnostics = "Vision_ScannerDiagnostics";
+
+        /// <summary>
+        /// Key: <c>Vision_ScannerStopped</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Сканер остановлен&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Skaner to‘xtatilgan&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Scanner stopped&quot;
+        /// </summary>
+        public const string VisionScannerStopped = "Vision_ScannerStopped";
+
+        /// <summary>
+        /// Key: <c>Vision_ScanToRegisterUserFormat</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Просканируйте лицо для регистрации пользователя «{0}»...&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;“{0}” foydalanuvchisini ro‘yxatdan o‘tkazish uchun yuzni skanerlang...&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Scan a face to register user '{0}'...&quot;
+        /// </summary>
+        public const string VisionScanToRegisterUserFormat = "Vision_ScanToRegisterUserFormat";
+
+        /// <summary>
+        /// Key: <c>Vision_SessionConfig</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Настройки сессии&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Seans sozlamalari&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Session configuration&quot;
+        /// </summary>
+        public const string VisionSessionConfig = "Vision_SessionConfig";
+
+        /// <summary>
+        /// Key: <c>Vision_SessionFormat</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Сессия: {0}&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Seans: {0}&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Session: {0}&quot;
+        /// </summary>
+        public const string VisionSessionFormat = "Vision_SessionFormat";
+
+        /// <summary>
+        /// Key: <c>Vision_StartAudioCall</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Начать аудиозвонок&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Audio qo‘ng‘iroqni boshlash&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Start audio call&quot;
+        /// </summary>
+        public const string VisionStartAudioCall = "Vision_StartAudioCall";
+
+        /// <summary>
+        /// Key: <c>Vision_StartScan</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Начать сканирование&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Skanerlashni boshlash&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Start scan&quot;
+        /// </summary>
+        public const string VisionStartScan = "Vision_StartScan";
+
+        /// <summary>
+        /// Key: <c>Vision_StartShare</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Начать демонстрацию&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ulashishni boshlash&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Start share&quot;
+        /// </summary>
+        public const string VisionStartShare = "Vision_StartShare";
+
+        /// <summary>
+        /// Key: <c>Vision_StartStream</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Запустить поток&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Oqimni boshlash&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Start stream&quot;
+        /// </summary>
+        public const string VisionStartStream = "Vision_StartStream";
+
+        /// <summary>
+        /// Key: <c>Vision_StartVideoCall</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Начать видеозвонок&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Video qo‘ng‘iroqni boshlash&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Start video call&quot;
+        /// </summary>
+        public const string VisionStartVideoCall = "Vision_StartVideoCall";
+
+        /// <summary>
+        /// Key: <c>Vision_StartWebcam</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Запустить веб-камеру&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Veb-kamerani ishga tushirish&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Start webcam&quot;
+        /// </summary>
+        public const string VisionStartWebcam = "Vision_StartWebcam";
+
+        /// <summary>
+        /// Key: <c>Vision_Stop</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Остановить&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;To‘xtatish&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Stop&quot;
+        /// </summary>
+        public const string VisionStop = "Vision_Stop";
+
+        /// <summary>
+        /// Key: <c>Vision_Stopped</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Остановлено&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;To‘xtatilgan&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Stopped&quot;
+        /// </summary>
+        public const string VisionStopped = "Vision_Stopped";
+
+        /// <summary>
+        /// Key: <c>Vision_StopScan</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Остановить сканирование&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Skanerlashni to‘xtatish&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Stop scan&quot;
+        /// </summary>
+        public const string VisionStopScan = "Vision_StopScan";
+
+        /// <summary>
+        /// Key: <c>Vision_StreamModes</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Режимы потока&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Oqim rejimlari&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Stream modes&quot;
+        /// </summary>
+        public const string VisionStreamModes = "Vision_StreamModes";
+
+        /// <summary>
+        /// Key: <c>Vision_StreamNotStarted</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Поток не запущен. Настройте параметры и нажмите «Запустить».&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Oqim boshlanmadi. Sozlamalarni kiriting va Boshlash tugmasini tanlang.&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Stream not started. Configure the settings and select Start.&quot;
+        /// </summary>
+        public const string VisionStreamNotStarted = "Vision_StreamNotStarted";
+
+        /// <summary>
+        /// Key: <c>Vision_StreamSourceFilePath</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Источник потока / путь к файлу&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Oqim manbasi / fayl yo‘li&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Stream source / file path&quot;
+        /// </summary>
+        public const string VisionStreamSourceFilePath = "Vision_StreamSourceFilePath";
+
+        /// <summary>
+        /// Key: <c>Vision_StreamSourceHelp</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Укажите общедоступный адрес видеопотока или путь к локальному MP4.&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ommaviy video oqimi manzili yoki mahalliy MP4 fayl yo‘lini kiriting.&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Try public video stream URLs or local MP4 paths.&quot;
+        /// </summary>
+        public const string VisionStreamSourceHelp = "Vision_StreamSourceHelp";
+
+        /// <summary>
+        /// Key: <c>Vision_StreamSourcePlaceholder</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;RTSP- или HTTP-адрес либо локальный путь к файлу&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;RTSP yoki HTTP manzili yoxud mahalliy fayl yo‘li&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;RTSP or HTTP URL, or local file path&quot;
+        /// </summary>
+        public const string VisionStreamSourcePlaceholder = "Vision_StreamSourcePlaceholder";
+
+        /// <summary>
+        /// Key: <c>Vision_Support</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Поддержка&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yordam&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Support&quot;
+        /// </summary>
+        public const string VisionSupport = "Vision_Support";
+
+        /// <summary>
+        /// Key: <c>Vision_Title</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;AI-детектор&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;AI detektori&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;AI Detector&quot;
+        /// </summary>
+        public const string VisionTitle = "Vision_Title";
+
+        /// <summary>
+        /// Key: <c>Vision_VoiceCallActive</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Голосовой звонок активен&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ovozli qo‘ng‘iroq faol&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Voice call active&quot;
+        /// </summary>
+        public const string VisionVoiceCallActive = "Vision_VoiceCallActive";
+
+        /// <summary>
+        /// Key: <c>Vision_Webcam</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Веб-камера&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Veb-kamera&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Webcam&quot;
+        /// </summary>
+        public const string VisionWebcam = "Vision_Webcam";
+
+        /// <summary>
+        /// Key: <c>Vision_WebcamActive</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Веб-камера активна&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Veb-kamera faol&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Webcam active&quot;
+        /// </summary>
+        public const string VisionWebcamActive = "Vision_WebcamActive";
+
+        /// <summary>
+        /// Key: <c>Vision_WebcamControls</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Управление веб-камерой&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Veb-kamera boshqaruvi&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Webcam controls&quot;
+        /// </summary>
+        public const string VisionWebcamControls = "Vision_WebcamControls";
+
+        /// <summary>
+        /// Key: <c>Vision_WebRtcDiagnostics</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Диагностика WebRTC&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;WebRTC diagnostikasi&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;WebRTC diagnostics&quot;
+        /// </summary>
+        public const string VisionWebRtcDiagnostics = "Vision_WebRtcDiagnostics";
+
+        /// <summary>
+        /// Key: <c>Vision_Width</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Ширина&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Eni&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Width&quot;
+        /// </summary>
+        public const string VisionWidth = "Vision_Width";
 
         /// <summary>
         /// Key: <c>Wish list</c><br/>

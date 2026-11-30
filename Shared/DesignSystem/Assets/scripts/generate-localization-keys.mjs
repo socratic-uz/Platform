@@ -239,6 +239,7 @@ const DOMAIN_DEFINITIONS = {
   Digital: ['Digital_'],
   Gift: ['Gift_'],
   Seats: ['Seats_'],
+  Vision: ['Vision_'],
   Landing: ['Landing_', 'About_', 'Help_', 'Docs_', 'QR_', 'Analytics_', 'Landing', 'About', 'Help', 'Docs', 'Qr', 'Analytics']
 };
 
