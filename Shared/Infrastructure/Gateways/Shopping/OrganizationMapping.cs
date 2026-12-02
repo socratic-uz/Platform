@@ -29,13 +29,6 @@ public partial class OrganizationDto
         {
             proto.Zones.Clear();
             proto.Zones.AddRange(entity.Zones.Select(z => (SharedKernel.Protos.ZoneDto)z));
-            proto.Zone = (SharedKernel.Protos.ZoneDto)entity.Zones[0];
-        }
-        else if (entity.Zone != null)
-        {
-            proto.Zone = entity.Zone;
-            proto.Zones.Clear();
-            proto.Zones.Add(entity.Zone);
         }
         if (entity.DefaultSchedule != null)
         {
@@ -99,7 +92,6 @@ public partial class OrganizationDto
             Name = proto.Name,
             Description = desc,
             Address = proto.Address,
-            Zone = proto.Zone,
             DefaultSchedule = schedule,
             Subscription = subscription ?? SharedKernel.ValueObjects.OrganizationSubscription.CreateDefaultTrial(),
             ActiveUntil = proto.ActiveUntil?.ToDateTime(),
@@ -108,12 +100,6 @@ public partial class OrganizationDto
         if (proto.Zones != null && proto.Zones.Count > 0)
         {
             entity.Zones = proto.Zones.Select(z => (SharedKernel.ValueObjects.Zone)z).ToList();
-            entity.Zone = proto.Zones[0];
-        }
-        else if (proto.Zone != null)
-        {
-            entity.Zone = proto.Zone;
-            entity.Zones = new List<SharedKernel.ValueObjects.Zone> { proto.Zone };
         }
         return entity;
     }

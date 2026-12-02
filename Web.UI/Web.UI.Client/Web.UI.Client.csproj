@@ -18,6 +18,7 @@
 		<WasmNativeDebugSymbols Condition="'$(Configuration)' != 'Debug'">false</WasmNativeDebugSymbols>
 		<WasmNativeStrip Condition="'$(Configuration)' != 'Debug'">true</WasmNativeStrip>
 		<Configurations>Debug;Release</Configurations>
+		<CompressionEnabled Condition="'$(Configuration)' == 'Debug'">false</CompressionEnabled>
 		
 		<!-- Hybrid Globalization: использует нативный браузерный Intl API вместо 2.6 МБ ICU .dat таблиц -->
 		<HybridGlobalization>true</HybridGlobalization>

@@ -49,9 +49,5 @@ namespace Domain.Entities
 
         [ScaffoldColumn(false)]
         public SharedKernel.Protos.Options? Options { get; set; }
-
-        [ScaffoldColumn(false)]
-        [Display(Name = "Зона доставки")]
-        public SharedKernel.Protos.ZoneDto? Zone { get; set; }
     }
 }

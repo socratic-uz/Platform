@@ -2865,7 +2865,10 @@
     <value>Not Verified</value>
   </data>
   <data name="Payment_PassKyc" xml:space="preserve">
-    <value>Pass KYC Verification</value>
+    <value>Register Face ID</value>
+  </data>
+  <data name="Payment_FaceIdEnrollmentNotice" xml:space="preserve">
+    <value>Face ID enrollment only saves a biometric template. It does not verify your legal identity or change your KYC status or limit.</value>
   </data>
   <data name="Payment_AvailableLimit" xml:space="preserve">
     <value>Available Installment Limit</value>
@@ -2970,7 +2973,7 @@
     <value>Status</value>
   </data>
   <data name="Payment_FaceIdKycTitle" xml:space="preserve">
-    <value>FaceID KYC Verification</value>
+    <value>Face ID Enrollment</value>
   </data>
   <data name="Payment_CameraDisconnected" xml:space="preserve">
     <value>Camera module is not connected</value>

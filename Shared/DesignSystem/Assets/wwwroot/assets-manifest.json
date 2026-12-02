@@ -18,8 +18,8 @@
     },
     {
       "url": "_content/Assets/css/components/card.css",
-      "size": 4641,
-      "hash": "sha256-30a94cf323cf"
+      "size": 4634,
+      "hash": "sha256-61f1e8720233"
     },
     {
       "url": "_content/Assets/css/components/color-picker.css",
@@ -123,8 +123,8 @@
     },
     {
       "url": "_content/Assets/css/foundations/drawer.css",
-      "size": 22363,
-      "hash": "sha256-109bf7ab4e04"
+      "size": 22906,
+      "hash": "sha256-3d0e3ec231de"
     },
     {
       "url": "_content/Assets/css/foundations/footer.css",
@@ -263,8 +263,8 @@
     },
     {
       "url": "_content/Assets/css/pages/map.css",
-      "size": 8852,
-      "hash": "sha256-efd7d20ac0fd"
+      "size": 8973,
+      "hash": "sha256-cfd170593a59"
     },
     {
       "url": "_content/Assets/css/pages/model-viewer.css",
@@ -318,8 +318,8 @@
     },
     {
       "url": "_content/Assets/css/styles.css",
-      "size": 5531,
-      "hash": "sha256-e441075c657a"
+      "size": 5582,
+      "hash": "sha256-2748704f9686"
     },
     {
       "url": "_content/Assets/css/tokens/border.css",
@@ -648,8 +648,8 @@
     },
     {
       "url": "_content/Assets/css/widgets/ai-blob.css",
-      "size": 2625,
-      "hash": "sha256-fce27cad45a4"
+      "size": 2582,
+      "hash": "sha256-200b8eae99b6"
     },
     {
       "url": "_content/Assets/css/widgets/booking.css",
@@ -747,6 +747,11 @@
       "hash": "sha256-9ba5953a25dc"
     },
     {
+      "url": "_content/Assets/css/widgets/seat-booking.css",
+      "size": 3402,
+      "hash": "sha256-4fcf2b8166b1"
+    },
+    {
       "url": "_content/Assets/css/widgets/seat-designer.css",
       "size": 566,
       "hash": "sha256-50a750147ee6"
@@ -763,8 +768,8 @@
     },
     {
       "url": "_content/Assets/css/widgets/terminal.css",
-      "size": 14551,
-      "hash": "sha256-374642966d15"
+      "size": 14563,
+      "hash": "sha256-e2cdfef2209e"
     },
     {
       "url": "_content/Assets/fonts/MaterialSymbolsOutlined/Material-Symbols-Outlined.woff2",
@@ -1003,8 +1008,8 @@
     },
     {
       "url": "_content/Assets/js/widgets/seat-designer.js",
-      "size": 11789,
-      "hash": "sha256-c28101b62ca6"
+      "size": 12075,
+      "hash": "sha256-afe396819003"
     },
     {
       "url": "_content/Assets/manifest.webmanifest",
@@ -1018,8 +1023,8 @@
     },
     {
       "url": "_content/Assets/maps/light.json",
-      "size": 189055,
-      "hash": "sha256-cb89a7a198a2"
+      "size": 188922,
+      "hash": "sha256-bc0d1ba4fd20"
     }
   ]
 }

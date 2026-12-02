@@ -11,7 +11,7 @@ namespace Assets.Constants
 {
     /// <summary>
     /// Strongly-typed string keys for <see cref="Microsoft.Extensions.Localization.IStringLocalizer"/>.
-    /// Total unique keys: 1830.
+    /// Total unique keys: 1831.
     /// </summary>
     public static class Loc
     {
@@ -8797,7 +8797,7 @@ namespace Assets.Constants
         }
 
         /// <summary>
-        /// Domain group: Checkout (326 keys). Use with <c>@using static Assets.Constants.Loc.Checkout;</c>.
+        /// Domain group: Checkout (329 keys). Use with <c>@using static Assets.Constants.Loc.Checkout;</c>.
         /// </summary>
         public static class Checkout
         {
@@ -9986,10 +9986,18 @@ namespace Assets.Constants
             public const string FaceIdBiometrics = "Payment_FaceIdBiometrics";
 
             /// <summary>
+            /// Key: <c>Payment_FaceIdEnrollmentNotice</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Регистрация Face ID сохраняет биометрический шаблон, но не подтверждает личность и не меняет статус KYC или лимит.&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Face ID ro'yxatdan o'tkazilishi faqat biometrik shablonni saqlaydi. U shaxsingizni tasdiqlamaydi va KYC holati yoki limitni o'zgartirmaydi.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Face ID enrollment only saves a biometric template. It does not verify your legal identity or change your KYC status or limit.&quot;
+            /// </summary>
+            public const string FaceIdEnrollmentNotice = "Payment_FaceIdEnrollmentNotice";
+
+            /// <summary>
             /// Key: <c>Payment_FaceIdKycTitle</c><br/>
-            /// &#x1F1F7;&#x1F1FA; RU: &quot;FaceID KYC Верификация&quot;<br/>
-            /// &#x1F1FA;&#x1F1FF; UZ: &quot;FaceID KYC Verifikatsiyasi&quot;<br/>
-            /// &#x1F1EC;&#x1F1E7; EN: &quot;FaceID KYC Verification&quot;
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Регистрация Face ID&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Face ID ni ro'yxatdan o'tkazish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Face ID Enrollment&quot;
             /// </summary>
             public const string FaceIdKycTitle = "Payment_FaceIdKycTitle";
 
@@ -10187,9 +10195,9 @@ namespace Assets.Constants
 
             /// <summary>
             /// Key: <c>Payment_PassKyc</c><br/>
-            /// &#x1F1F7;&#x1F1FA; RU: &quot;Пройти KYC верификацию&quot;<br/>
-            /// &#x1F1FA;&#x1F1FF; UZ: &quot;KYC verifikatsiyasidan o'tish&quot;<br/>
-            /// &#x1F1EC;&#x1F1E7; EN: &quot;Pass KYC Verification&quot;
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Зарегистрировать Face ID&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Face ID ni ro'yxatdan o'tkazish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Register Face ID&quot;
             /// </summary>
             public const string PassKyc = "Payment_PassKyc";
 
@@ -10378,10 +10386,18 @@ namespace Assets.Constants
             public const string Payment_FaceIdBiometrics = "Payment_FaceIdBiometrics";
 
             /// <summary>
+            /// Key: <c>Payment_FaceIdEnrollmentNotice</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Регистрация Face ID сохраняет биометрический шаблон, но не подтверждает личность и не меняет статус KYC или лимит.&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Face ID ro'yxatdan o'tkazilishi faqat biometrik shablonni saqlaydi. U shaxsingizni tasdiqlamaydi va KYC holati yoki limitni o'zgartirmaydi.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Face ID enrollment only saves a biometric template. It does not verify your legal identity or change your KYC status or limit.&quot;
+            /// </summary>
+            public const string Payment_FaceIdEnrollmentNotice = "Payment_FaceIdEnrollmentNotice";
+
+            /// <summary>
             /// Key: <c>Payment_FaceIdKycTitle</c><br/>
-            /// &#x1F1F7;&#x1F1FA; RU: &quot;FaceID KYC Верификация&quot;<br/>
-            /// &#x1F1FA;&#x1F1FF; UZ: &quot;FaceID KYC Verifikatsiyasi&quot;<br/>
-            /// &#x1F1EC;&#x1F1E7; EN: &quot;FaceID KYC Verification&quot;
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Регистрация Face ID&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Face ID ni ro'yxatdan o'tkazish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Face ID Enrollment&quot;
             /// </summary>
             public const string Payment_FaceIdKycTitle = "Payment_FaceIdKycTitle";
 
@@ -10491,9 +10507,9 @@ namespace Assets.Constants
 
             /// <summary>
             /// Key: <c>Payment_PassKyc</c><br/>
-            /// &#x1F1F7;&#x1F1FA; RU: &quot;Пройти KYC верификацию&quot;<br/>
-            /// &#x1F1FA;&#x1F1FF; UZ: &quot;KYC verifikatsiyasidan o'tish&quot;<br/>
-            /// &#x1F1EC;&#x1F1E7; EN: &quot;Pass KYC Verification&quot;
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Зарегистрировать Face ID&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Face ID ni ro'yxatdan o'tkazish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Register Face ID&quot;
             /// </summary>
             public const string Payment_PassKyc = "Payment_PassKyc";
 
@@ -10810,10 +10826,18 @@ namespace Assets.Constants
             public const string PaymentFaceIdBiometrics = "Payment_FaceIdBiometrics";
 
             /// <summary>
+            /// Key: <c>Payment_FaceIdEnrollmentNotice</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Регистрация Face ID сохраняет биометрический шаблон, но не подтверждает личность и не меняет статус KYC или лимит.&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Face ID ro'yxatdan o'tkazilishi faqat biometrik shablonni saqlaydi. U shaxsingizni tasdiqlamaydi va KYC holati yoki limitni o'zgartirmaydi.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Face ID enrollment only saves a biometric template. It does not verify your legal identity or change your KYC status or limit.&quot;
+            /// </summary>
+            public const string PaymentFaceIdEnrollmentNotice = "Payment_FaceIdEnrollmentNotice";
+
+            /// <summary>
             /// Key: <c>Payment_FaceIdKycTitle</c><br/>
-            /// &#x1F1F7;&#x1F1FA; RU: &quot;FaceID KYC Верификация&quot;<br/>
-            /// &#x1F1FA;&#x1F1FF; UZ: &quot;FaceID KYC Verifikatsiyasi&quot;<br/>
-            /// &#x1F1EC;&#x1F1E7; EN: &quot;FaceID KYC Verification&quot;
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Регистрация Face ID&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Face ID ni ro'yxatdan o'tkazish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Face ID Enrollment&quot;
             /// </summary>
             public const string PaymentFaceIdKycTitle = "Payment_FaceIdKycTitle";
 
@@ -10923,9 +10947,9 @@ namespace Assets.Constants
 
             /// <summary>
             /// Key: <c>Payment_PassKyc</c><br/>
-            /// &#x1F1F7;&#x1F1FA; RU: &quot;Пройти KYC верификацию&quot;<br/>
-            /// &#x1F1FA;&#x1F1FF; UZ: &quot;KYC verifikatsiyasidan o'tish&quot;<br/>
-            /// &#x1F1EC;&#x1F1E7; EN: &quot;Pass KYC Verification&quot;
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Зарегистрировать Face ID&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Face ID ni ro'yxatdan o'tkazish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Register Face ID&quot;
             /// </summary>
             public const string PaymentPassKyc = "Payment_PassKyc";
 
@@ -52368,10 +52392,18 @@ namespace Assets.Constants
         public const string Payment_FaceIdBiometrics = "Payment_FaceIdBiometrics";
 
         /// <summary>
+        /// Key: <c>Payment_FaceIdEnrollmentNotice</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Регистрация Face ID сохраняет биометрический шаблон, но не подтверждает личность и не меняет статус KYC или лимит.&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Face ID ro'yxatdan o'tkazilishi faqat biometrik shablonni saqlaydi. U shaxsingizni tasdiqlamaydi va KYC holati yoki limitni o'zgartirmaydi.&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Face ID enrollment only saves a biometric template. It does not verify your legal identity or change your KYC status or limit.&quot;
+        /// </summary>
+        public const string Payment_FaceIdEnrollmentNotice = "Payment_FaceIdEnrollmentNotice";
+
+        /// <summary>
         /// Key: <c>Payment_FaceIdKycTitle</c><br/>
-        /// &#x1F1F7;&#x1F1FA; RU: &quot;FaceID KYC Верификация&quot;<br/>
-        /// &#x1F1FA;&#x1F1FF; UZ: &quot;FaceID KYC Verifikatsiyasi&quot;<br/>
-        /// &#x1F1EC;&#x1F1E7; EN: &quot;FaceID KYC Verification&quot;
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Регистрация Face ID&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Face ID ni ro'yxatdan o'tkazish&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Face ID Enrollment&quot;
         /// </summary>
         public const string Payment_FaceIdKycTitle = "Payment_FaceIdKycTitle";
 
@@ -52481,9 +52513,9 @@ namespace Assets.Constants
 
         /// <summary>
         /// Key: <c>Payment_PassKyc</c><br/>
-        /// &#x1F1F7;&#x1F1FA; RU: &quot;Пройти KYC верификацию&quot;<br/>
-        /// &#x1F1FA;&#x1F1FF; UZ: &quot;KYC verifikatsiyasidan o'tish&quot;<br/>
-        /// &#x1F1EC;&#x1F1E7; EN: &quot;Pass KYC Verification&quot;
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Зарегистрировать Face ID&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Face ID ni ro'yxatdan o'tkazish&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Register Face ID&quot;
         /// </summary>
         public const string Payment_PassKyc = "Payment_PassKyc";
 
@@ -52800,10 +52832,18 @@ namespace Assets.Constants
         public const string PaymentFaceIdBiometrics = "Payment_FaceIdBiometrics";
 
         /// <summary>
+        /// Key: <c>Payment_FaceIdEnrollmentNotice</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Регистрация Face ID сохраняет биометрический шаблон, но не подтверждает личность и не меняет статус KYC или лимит.&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Face ID ro'yxatdan o'tkazilishi faqat biometrik shablonni saqlaydi. U shaxsingizni tasdiqlamaydi va KYC holati yoki limitni o'zgartirmaydi.&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Face ID enrollment only saves a biometric template. It does not verify your legal identity or change your KYC status or limit.&quot;
+        /// </summary>
+        public const string PaymentFaceIdEnrollmentNotice = "Payment_FaceIdEnrollmentNotice";
+
+        /// <summary>
         /// Key: <c>Payment_FaceIdKycTitle</c><br/>
-        /// &#x1F1F7;&#x1F1FA; RU: &quot;FaceID KYC Верификация&quot;<br/>
-        /// &#x1F1FA;&#x1F1FF; UZ: &quot;FaceID KYC Verifikatsiyasi&quot;<br/>
-        /// &#x1F1EC;&#x1F1E7; EN: &quot;FaceID KYC Verification&quot;
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Регистрация Face ID&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Face ID ni ro'yxatdan o'tkazish&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Face ID Enrollment&quot;
         /// </summary>
         public const string PaymentFaceIdKycTitle = "Payment_FaceIdKycTitle";
 
@@ -52913,9 +52953,9 @@ namespace Assets.Constants
 
         /// <summary>
         /// Key: <c>Payment_PassKyc</c><br/>
-        /// &#x1F1F7;&#x1F1FA; RU: &quot;Пройти KYC верификацию&quot;<br/>
-        /// &#x1F1FA;&#x1F1FF; UZ: &quot;KYC verifikatsiyasidan o'tish&quot;<br/>
-        /// &#x1F1EC;&#x1F1E7; EN: &quot;Pass KYC Verification&quot;
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Зарегистрировать Face ID&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Face ID ni ro'yxatdan o'tkazish&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Register Face ID&quot;
         /// </summary>
         public const string PaymentPassKyc = "Payment_PassKyc";
 

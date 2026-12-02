@@ -87,6 +87,7 @@
 @import "widgets/promotion.css" layer(widgets);
 @import "widgets/qr-customizer.css" layer(widgets);
 @import "widgets/schedule-picker.css" layer(widgets);
+@import "widgets/seat-booking.css" layer(widgets);
 @import "widgets/seat-designer.css" layer(widgets);
 @import "widgets/settings.css" layer(widgets);
 @import "widgets/shift.css" layer(widgets);

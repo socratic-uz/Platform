@@ -12,6 +12,7 @@
 		<LangVersion>preview</LangVersion>
 		<Configurations>Debug;Release</Configurations>
 		<BundleAssets Condition="'$(BundleAssets)' == '' And '$(Configuration)' == 'Release'">true</BundleAssets>
+		<CompressionEnabled Condition="'$(Configuration)' == 'Debug'">false</CompressionEnabled>
 		<AttachWeakETagToCompressedAssetsDuringDevelopment>true</AttachWeakETagToCompressedAssetsDuringDevelopment>
 
 		<!-- Отключаем инвариантную глобализацию для правильной работы локализации -->

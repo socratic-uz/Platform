@@ -7,6 +7,8 @@ public class SeatSelectionInfo
 {
     public string SeatId { get; set; } = string.Empty;
     public string ProductId { get; set; } = string.Empty;
+    public string Label { get; set; } = string.Empty;
+    public double Price { get; set; }
 }
 
 /// <summary>

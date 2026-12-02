@@ -367,8 +367,13 @@ body>main~aside>md-dialog:not([docked]) {
         --md-dialog-container-max-block-size: 85dvh;
     }
 
-    body>aside:has(~ main)>md-dialog:is([left], [right], [bottom], [docked], [profile], [map-controls], [landing], [chat], [docs], [order], [detector], [qr], [qr-designer], [toolbar])[data-closing]:not([docked]) {
+    body>aside:has(~ main)>md-dialog:is([left], [map-controls], [landing], [chat], [docs])[data-closing]:not([docked]),
+    body:has(> aside:not(main ~ aside) > nav)>aside:has(~ main)>md-dialog[profile][data-closing]:not([docked]) {
         animation: slide-out-left 220ms cubic-bezier(0.3, 0, 0.8, 0.15) forwards;
+    }
+
+    body>aside:has(~ main)>md-dialog[bottom][data-closing]:not([docked]) {
+        animation: slide-out-bottom 220ms cubic-bezier(0.3, 0, 0.8, 0.15) forwards;
     }
 
     /* Встроенная панель ([docked]) в первом aside */
@@ -412,8 +417,13 @@ body>main~aside>md-dialog:not([docked]) {
         --md-dialog-container-max-block-size: calc(100dvh - 32px);
     }
 
-    body>aside:has(~ main)>md-dialog:is([left], [right], [bottom], [docked], [profile], [map-controls], [landing], [chat], [docs], [order], [detector], [qr], [qr-designer], [toolbar])[open]:not([docked]) {
+    body>aside:has(~ main)>md-dialog:is([left], [map-controls], [landing], [chat], [docs])[open]:not([docked]),
+    body:has(> aside:not(main ~ aside) > nav)>aside:has(~ main)>md-dialog[profile][open]:not([docked]) {
         animation: slide-in-left 320ms cubic-bezier(0.05, 0.7, 0.1, 1) forwards;
+    }
+
+    body>aside:has(~ main)>md-dialog[bottom][open]:not([docked]) {
+        animation: slide-in-bottom 320ms cubic-bezier(0.05, 0.7, 0.1, 1) forwards;
     }
 
     /* Всплывающая шторка профиля ([profile]) поверх основной разметки */
@@ -421,25 +431,22 @@ body>main~aside>md-dialog:not([docked]) {
         z-index: 1001;
     }
 
-    /* Правые [right], [order] и [profile] в первом aside без rail выезжают справа */
-    body>aside:has(~ main)>md-dialog[right],
-    body>aside:has(~ main)>md-dialog[order],
-    body:not(:has(> aside:not(main ~ aside) > nav))>aside:has(~ main)>md-dialog[profile] {
+    /* Правые [right], [order], инструменты и [profile] без rail выезжают справа */
+    body>aside:has(~ main)>md-dialog:is([right], [order], [detector], [qr], [payment], [order-items], [qr-designer], [toolbar]):not([docked]),
+    body:not(:has(> aside:not(main ~ aside) > nav))>aside:has(~ main)>md-dialog[profile]:not([docked]) {
         left: auto;
         right: 0;
         z-index: 1001;
         border-radius: var(--md-sys-shape-corner-large, 16px) 0 0 var(--md-sys-shape-corner-large, 16px);
     }
 
-    body>aside:has(~ main)>md-dialog[right][data-closing],
-    body>aside:has(~ main)>md-dialog[order][data-closing],
-    body:not(:has(> aside:not(main ~ aside) > nav))>aside:has(~ main)>md-dialog[profile][data-closing] {
+    body>aside:has(~ main)>md-dialog:is([right], [order], [detector], [qr], [payment], [order-items], [qr-designer], [toolbar])[data-closing]:not([docked]),
+    body:not(:has(> aside:not(main ~ aside) > nav))>aside:has(~ main)>md-dialog[profile][data-closing]:not([docked]) {
         animation: slide-out-right 220ms cubic-bezier(0.3, 0, 0.8, 0.15) forwards;
     }
 
-    body>aside:has(~ main)>md-dialog[right][open],
-    body>aside:has(~ main)>md-dialog[order][open],
-    body:not(:has(> aside:not(main ~ aside) > nav))>aside:has(~ main)>md-dialog[profile][open] {
+    body>aside:has(~ main)>md-dialog:is([right], [order], [detector], [qr], [payment], [order-items], [qr-designer], [toolbar])[open]:not([docked]),
+    body:not(:has(> aside:not(main ~ aside) > nav))>aside:has(~ main)>md-dialog[profile][open]:not([docked]) {
         animation: slide-in-right 320ms cubic-bezier(0.05, 0.7, 0.1, 1) forwards;
     }
 

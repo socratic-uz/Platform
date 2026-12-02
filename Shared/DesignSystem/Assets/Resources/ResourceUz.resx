@@ -2865,7 +2865,10 @@
     <value>Tasdiqlanmagan</value>
   </data>
   <data name="Payment_PassKyc" xml:space="preserve">
-    <value>KYC verifikatsiyasidan o'tish</value>
+    <value>Face ID ni ro'yxatdan o'tkazish</value>
+  </data>
+  <data name="Payment_FaceIdEnrollmentNotice" xml:space="preserve">
+    <value>Face ID ro'yxatdan o'tkazilishi faqat biometrik shablonni saqlaydi. U shaxsingizni tasdiqlamaydi va KYC holati yoki limitni o'zgartirmaydi.</value>
   </data>
   <data name="Payment_AvailableLimit" xml:space="preserve">
     <value>Mavjud muddatli to'lov limiti</value>
@@ -2970,7 +2973,7 @@
     <value>Holat</value>
   </data>
   <data name="Payment_FaceIdKycTitle" xml:space="preserve">
-    <value>FaceID KYC Verifikatsiyasi</value>
+    <value>Face ID ni ro'yxatdan o'tkazish</value>
   </data>
   <data name="Payment_CameraDisconnected" xml:space="preserve">
     <value>Kamera moduli ulanmagan</value>

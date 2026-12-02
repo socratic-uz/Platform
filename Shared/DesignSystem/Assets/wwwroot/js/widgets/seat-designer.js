@@ -16,9 +16,14 @@ export async function loadKonva() {
 export async function initDesigner(containerId, dotNetHelper, isReadOnly, layoutJson) {
     if (stages.has(containerId)) {
         const existing = stages.get(containerId);
-        if (dotNetHelper) existing.dotNetHelper = dotNetHelper;
-        if (isReadOnly !== undefined) existing.isReadOnly = isReadOnly;
-        return;
+        if (layoutJson) {
+            existing.stage.destroy();
+            stages.delete(containerId);
+        } else {
+            if (dotNetHelper) existing.dotNetHelper = dotNetHelper;
+            if (isReadOnly !== undefined) existing.isReadOnly = isReadOnly;
+            return;
+        }
     }
     await loadKonva();
 
@@ -94,8 +99,8 @@ export async function initDesigner(containerId, dotNetHelper, isReadOnly, layout
             const isBookable = attrs.isSeat || (attrs.id && (attrs.id.startsWith('seat_') || attrs.id.startsWith('table_')));
             console.log("Checking if node is an available seat/table:", isBookable, "isReserved:", attrs.isReserved);
             if (isBookable && !attrs.isReserved) {
-                console.log("Selecting seat/table via Blazor helper:", attrs.seatId || node.id(), "product:", attrs.productId);
-                dotNetHelper.invokeMethodAsync('SelectSeat', attrs.seatId || node.id(), attrs.productId || '');
+                console.log("Selecting seat/table via Blazor helper:", attrs.seatId || node.id(), "product:", attrs.productId, "label:", attrs.label, "price:", attrs.price);
+                dotNetHelper.invokeMethodAsync('SelectSeat', attrs.seatId || node.id(), attrs.productId || '', attrs.label || '', Number(attrs.price || 0));
                 highlightSeat(containerId, node);
             }
         } else {
@@ -364,7 +369,7 @@ export function autoMountSeatDesigner() {
         if (!container.id) return;
         if (!container._seatMounted && !stages.has(container.id)) {
             container._seatMounted = true;
-            initDesigner(container.id, null, false, null).catch(err => console.error('[SeatDesigner auto-mount failed]:', err));
+            initDesigner(container.id, null, false, container.dataset.layout || null).catch(err => console.error('[SeatDesigner auto-mount failed]:', err));
         }
     });
 }

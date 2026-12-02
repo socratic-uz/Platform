@@ -2865,7 +2865,10 @@
     <value>Не верифицирован</value>
   </data>
   <data name="Payment_PassKyc" xml:space="preserve">
-    <value>Пройти KYC верификацию</value>
+    <value>Зарегистрировать Face ID</value>
+  </data>
+  <data name="Payment_FaceIdEnrollmentNotice" xml:space="preserve">
+    <value>Регистрация Face ID сохраняет биометрический шаблон, но не подтверждает личность и не меняет статус KYC или лимит.</value>
   </data>
   <data name="Payment_AvailableLimit" xml:space="preserve">
     <value>Доступный лимит рассрочки</value>
@@ -2970,7 +2973,7 @@
     <value>Статус</value>
   </data>
   <data name="Payment_FaceIdKycTitle" xml:space="preserve">
-    <value>FaceID KYC Верификация</value>
+    <value>Регистрация Face ID</value>
   </data>
   <data name="Payment_CameraDisconnected" xml:space="preserve">
     <value>Модуль камеры не подключен</value>
