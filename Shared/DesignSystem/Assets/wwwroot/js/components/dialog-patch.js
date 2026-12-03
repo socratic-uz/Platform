@@ -15,13 +15,22 @@ export function patchDialog() {
         return window.innerWidth < 840;
     }
 
+    const SHEET_ATTRS = [
+        'left', 'right', 'bottom', 'docked', 'profile', 'map-controls',
+        'landing', 'chat', 'docs', 'order', 'detector', 'qr',
+        'order-items', 'qr-designer', 'toolbar', 'terminal'
+    ];
+
     function isBodyAsideDialog(instance) {
-        return Boolean(
-            instance &&
-            instance.parentElement &&
-            instance.parentElement.tagName === 'ASIDE' &&
-            instance.parentElement.parentElement === document.body
-        );
+        if (!instance || !instance.parentElement ||
+            instance.parentElement.tagName !== 'ASIDE' ||
+            instance.parentElement.parentElement !== document.body) {
+            return false;
+        }
+        const aside = instance.parentElement;
+        const isSecondAside = Boolean(aside.parentElement && aside.parentElement.querySelector(':scope > main ~ aside') === aside);
+        if (isSecondAside) return true;
+        return SHEET_ATTRS.some(attr => instance.hasAttribute(attr));
     }
 
     function getAsideNavHeight() {

@@ -123,8 +123,8 @@
     },
     {
       "url": "_content/Assets/css/foundations/drawer.css",
-      "size": 22906,
-      "hash": "sha256-3d0e3ec231de"
+      "size": 23616,
+      "hash": "sha256-a47e9ab500ce"
     },
     {
       "url": "_content/Assets/css/foundations/footer.css",
@@ -853,8 +853,8 @@
     },
     {
       "url": "_content/Assets/js/components/dialog-patch.js",
-      "size": 29296,
-      "hash": "sha256-bf4ac23185a2"
+      "size": 29806,
+      "hash": "sha256-3bc12deca82e"
     },
     {
       "url": "_content/Assets/js/components/material-color-utilities.bundle.js",

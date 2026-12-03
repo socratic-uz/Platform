@@ -25,8 +25,8 @@ body>main~aside>md-dialog {
     --md-dialog-container-min-block-size: 0px;
 }
 
-body>aside:has(~ main)>md-dialog>section[slot="content"],
-body>aside:has(~ main)>md-dialog>[slot="content"],
+body>aside:has(~ main)>md-dialog:is([left], [right], [bottom], [docked], [profile], [map-controls], [landing], [chat], [docs], [order], [detector], [qr], [qr-designer], [toolbar])>section[slot="content"],
+body>aside:has(~ main)>md-dialog:is([left], [right], [bottom], [docked], [profile], [map-controls], [landing], [chat], [docs], [order], [detector], [qr], [qr-designer], [toolbar])>[slot="content"],
 body>main~aside>md-dialog>section[slot="content"],
 body>main~aside>md-dialog>[slot="content"] {
     grid-auto-rows: max-content;
@@ -60,18 +60,18 @@ body>main~aside>md-dialog details a:hover {
     color: var(--md-sys-color-on-surface);
 }
 
-body>aside:has(~ main)>md-dialog[open],
+body>aside:has(~ main)>md-dialog:is([left], [right], [bottom], [docked], [profile], [map-controls], [landing], [chat], [docs], [order], [detector], [qr], [qr-designer], [toolbar])[open],
 body>main~aside>md-dialog[open] {
     display: grid;
     grid-template-rows: minmax(0, 1fr);
 }
 
-body>aside:has(~ main)>md-dialog[open]:has(> header):has(> footer),
+body>aside:has(~ main)>md-dialog:is([left], [right], [bottom], [docked], [profile], [map-controls], [landing], [chat], [docs], [order], [detector], [qr], [qr-designer], [toolbar])[open]:has(> header):has(> footer),
 body>main~aside>md-dialog[open]:has(> header):has(> footer) {
     grid-template-rows: auto minmax(0, 1fr) auto;
 }
 
-body>aside:has(~ main)>md-dialog[open]:has(> header):not(:has(> footer)),
+body>aside:has(~ main)>md-dialog:is([left], [right], [bottom], [docked], [profile], [map-controls], [landing], [chat], [docs], [order], [detector], [qr], [qr-designer], [toolbar])[open]:has(> header):not(:has(> footer)),
 body>main~aside>md-dialog[open]:has(> header):not(:has(> footer)) {
     grid-template-rows: auto minmax(0, 1fr);
 }
@@ -231,7 +231,7 @@ body>main~aside>md-dialog:not([docked]) {
     /* Правая всплывающая шторка ([right], корзина [order], чек [terminal]) — высота 100dvh */
     body>aside:has(~ main)>md-dialog[right],
     body>aside:has(~ main)>md-dialog[order],
-    body>aside:has(~ main)>md-dialog:is([detector], [qr], [payment], [order-items], [qr-designer], [toolbar]),
+    body>aside:has(~ main)>md-dialog:is([detector], [qr], [payment][docked], [order-items], [qr-designer], [toolbar]),
     body>main~aside>md-dialog:is([terminal], [right]) {
         position: fixed;
         top: 0;
@@ -432,7 +432,7 @@ body>main~aside>md-dialog:not([docked]) {
     }
 
     /* Правые [right], [order], инструменты и [profile] без rail выезжают справа */
-    body>aside:has(~ main)>md-dialog:is([right], [order], [detector], [qr], [payment], [order-items], [qr-designer], [toolbar]):not([docked]),
+    body>aside:has(~ main)>md-dialog:is([right], [order], [detector], [qr], [order-items], [qr-designer], [toolbar]):not([docked]),
     body:not(:has(> aside:not(main ~ aside) > nav))>aside:has(~ main)>md-dialog[profile]:not([docked]) {
         left: auto;
         right: 0;
@@ -440,12 +440,12 @@ body>main~aside>md-dialog:not([docked]) {
         border-radius: var(--md-sys-shape-corner-large, 16px) 0 0 var(--md-sys-shape-corner-large, 16px);
     }
 
-    body>aside:has(~ main)>md-dialog:is([right], [order], [detector], [qr], [payment], [order-items], [qr-designer], [toolbar])[data-closing]:not([docked]),
+    body>aside:has(~ main)>md-dialog:is([right], [order], [detector], [qr], [order-items], [qr-designer], [toolbar])[data-closing]:not([docked]),
     body:not(:has(> aside:not(main ~ aside) > nav))>aside:has(~ main)>md-dialog[profile][data-closing]:not([docked]) {
         animation: slide-out-right 220ms cubic-bezier(0.3, 0, 0.8, 0.15) forwards;
     }
 
-    body>aside:has(~ main)>md-dialog:is([right], [order], [detector], [qr], [payment], [order-items], [qr-designer], [toolbar])[open]:not([docked]),
+    body>aside:has(~ main)>md-dialog:is([right], [order], [detector], [qr], [order-items], [qr-designer], [toolbar])[open]:not([docked]),
     body:not(:has(> aside:not(main ~ aside) > nav))>aside:has(~ main)>md-dialog[profile][open]:not([docked]) {
         animation: slide-in-right 320ms cubic-bezier(0.05, 0.7, 0.1, 1) forwards;
     }

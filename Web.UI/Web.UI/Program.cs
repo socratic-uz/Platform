@@ -1,4 +1,4 @@
-﻿global using static SharedKernel.ValueObjects.EnvironmentVariables;
+global using static SharedKernel.ValueObjects.EnvironmentVariables;
 global using System.Linq;
 global using System.Linq.Expressions;
 
@@ -116,7 +116,7 @@ foreach (var module in new Domain.Interfaces.IFeatureModule[] {
 #if FEATURE_QRDESIGNER
     new Socratic.QrDesigner.QrDesignerFeatureModule(),
 #endif
-#if FEATURE_FloorDesigner
+#if FEATURE_FLOORDESIGNER
     new Socratic.FloorDesigner.FloorDesignerFeatureModule(),
 #endif
 })

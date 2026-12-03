@@ -112,7 +112,7 @@
     <HasFeatureIdentity Condition="('$(Identity)' != '' and Exists('$(Identity)')) or Exists('$(MSBuildThisFileDirectory)../Identity.csproj') or Exists('$(MSBuildThisFileDirectory)../Portal/Identity/Identity.csproj')">true</HasFeatureIdentity>
     <HasFeatureMap Condition="('$(Map)' != '' and Exists('$(Map)')) or Exists('$(MSBuildThisFileDirectory)../Map/Map.csproj') or Exists('$(MSBuildThisFileDirectory)../Studio/Map/Map.csproj')">true</HasFeatureMap>
     <HasFeatureQrDesigner Condition="('$(QrDesigner)' != '' and Exists('$(QrDesigner)')) or Exists('$(MSBuildThisFileDirectory)../QrDesigner/QrDesigner.csproj') or Exists('$(MSBuildThisFileDirectory)../Studio/QrDesigner/QrDesigner.csproj')">true</HasFeatureQrDesigner>
-    <HasFeatureSeatDesigner Condition="('$(SeatDesigner)' != '' and Exists('$(SeatDesigner)')) or Exists('$(MSBuildThisFileDirectory)../SeatDesigner/SeatDesigner.csproj') or Exists('$(MSBuildThisFileDirectory)../Studio/SeatDesigner/SeatDesigner.csproj')">true</HasFeatureSeatDesigner>
+    <HasFeatureFloorDesigner Condition="('$(FloorDesigner)' != '' and Exists('$(FloorDesigner)')) or Exists('$(MSBuildThisFileDirectory)../FloorDesigner/FloorDesigner.csproj') or Exists('$(MSBuildThisFileDirectory)../Studio/FloorDesigner/FloorDesigner.csproj') or ('$(SeatDesigner)' != '' and Exists('$(SeatDesigner)')) or Exists('$(MSBuildThisFileDirectory)../SeatDesigner/SeatDesigner.csproj') or Exists('$(MSBuildThisFileDirectory)../Studio/SeatDesigner/SeatDesigner.csproj')">true</HasFeatureFloorDesigner>
 
     <HasMarkdown Condition="Exists('$(Markdown)') or Exists('$(PlatformSharedDir)DesignSystem/Markdown/Markdown.csproj')">true</HasMarkdown>
     <HasFFmpeg Condition="Exists('$(FFmpegProcessor)') or Exists('$(MSBuildThisFileDirectory)../Hardware/FFmpegProcessor/FFmpegProcessor.csproj') or Exists('$(MSBuildThisFileDirectory)../../../Hardware/FFmpegProcessor/FFmpegProcessor.csproj')">true</HasFFmpeg>
@@ -131,7 +131,7 @@
     <DefineConstants Condition="'$(HasFeatureIdentity)' == 'true'">$(DefineConstants);FEATURE_IDENTITY</DefineConstants>
     <DefineConstants Condition="'$(HasFeatureMap)' == 'true'">$(DefineConstants);FEATURE_MAP</DefineConstants>
     <DefineConstants Condition="'$(HasFeatureQrDesigner)' == 'true'">$(DefineConstants);FEATURE_QRDESIGNER</DefineConstants>
-    <DefineConstants Condition="'$(HasFeatureSeatDesigner)' == 'true'">$(DefineConstants);FEATURE_SEATDESIGNER</DefineConstants>
+    <DefineConstants Condition="'$(HasFeatureFloorDesigner)' == 'true'">$(DefineConstants);FEATURE_FLOORDESIGNER</DefineConstants>
     <DefineConstants Condition="'$(HasMarkdown)' == 'true'">$(DefineConstants);FEATURE_MARKDOWN</DefineConstants>
     <DefineConstants Condition="'$(HasFFmpeg)' == 'true'">$(DefineConstants);FEATURE_FFMPEG</DefineConstants>
     <DefineConstants Condition="'$(HasBiometrics)' == 'true'">$(DefineConstants);FEATURE_BIOMETRICS</DefineConstants>

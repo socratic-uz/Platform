@@ -1,4 +1,4 @@
-﻿using Microsoft.Extensions.Configuration;
+using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.DependencyInjection.Extensions;
 using Microsoft.Extensions.Hosting;
@@ -76,7 +76,7 @@ namespace Socratic.Platform.Composition.Extensions
 #if FEATURE_QRDESIGNER
                 FeatureRegistry.Register(new Socratic.QrDesigner.QrDesignerFeatureModule());
 #endif
-#if FEATURE_FloorDesigner
+#if FEATURE_FLOORDESIGNER
                 FeatureRegistry.Register(new Socratic.FloorDesigner.FloorDesignerFeatureModule());
 #endif
 
