@@ -1,4 +1,5 @@
 using System;
+using System.Linq;
 using Google.Protobuf.WellKnownTypes;
 using SharedKernel.ValueObjects;
 using Ordering.Application.Protos;
@@ -11,12 +12,13 @@ public partial class OrderDto
     public static implicit operator OrderDto(Order entity)
     {
         if (entity == null) return null!;
-        return new OrderDto
+        var dto = new OrderDto
         {
             Id = entity.Id?.ToString() ?? "",
             OrganizationId = entity.OrganizationId?.ToString() ?? "",
             RoleId = entity.RoleId?.ToString() ?? "",
             PlaceId = entity.PlaceId?.ToString() ?? "",
+            CourierRoleId = entity.CourierRoleId?.ToString() ?? "",
             Status = (int)entity.Status,
             PaymentType = (int)entity.PaymentType,
             TotalAmount = (double)entity.TotalAmount,
@@ -26,6 +28,11 @@ public partial class OrderDto
             CreatedAt = entity.CreatedAt != DateTime.MinValue ? Timestamp.FromDateTime(entity.CreatedAt.ToUniversalTime()) : null,
             Watch = entity.Watch
         };
+        if (entity.Assignments is { Count: > 0 })
+        {
+            dto.Assignments.AddRange(entity.Assignments.Select(a => new OrderAssignmentDto { RoleId = a.RoleId.ToString(), Stage = (int)a.Stage }));
+        }
+        return dto;
     }
 
     public static implicit operator Order(OrderDto proto)
@@ -37,6 +44,11 @@ public partial class OrderDto
             OrganizationId = Guid.TryParse(proto.OrganizationId, out var orgId) ? orgId : (Guid?)null,
             RoleId = Guid.TryParse(proto.RoleId, out var roleId) ? roleId : (Guid?)null,
             PlaceId = Guid.TryParse(proto.PlaceId, out var placeId) ? placeId : (Guid?)null,
+            CourierRoleId = Guid.TryParse(proto.CourierRoleId, out var courierId) ? courierId : (Guid?)null,
+            Assignments = proto.Assignments
+                .Where(a => Guid.TryParse(a.RoleId, out _))
+                .Select(a => (Guid.Parse(a.RoleId), (FulfillmentStage)a.Stage))
+                .ToList(),
             Status = (OrderStatus)proto.Status,
             PaymentType = (PaymentMethod)proto.PaymentType,
             TotalAmount = (decimal)proto.TotalAmount,

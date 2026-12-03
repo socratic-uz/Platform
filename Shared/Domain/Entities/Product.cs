@@ -61,5 +61,8 @@ namespace Domain.Entities
 
         [Display(Name = "UX-Режим взаимодействия")]
         public int ProductUxModeValue { get; set; } = 1;
+
+        [Display(Name = "Режим назначения исполнителей")]
+        public AssignmentMode? AssignmentMode { get; set; }
     }
 }

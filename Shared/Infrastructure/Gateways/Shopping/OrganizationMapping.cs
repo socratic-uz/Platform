@@ -19,7 +19,8 @@ public partial class OrganizationDto
             ParentId = entity.ParentId?.ToString() ?? "",
             Name = entity.Name ?? "",
             Description = entity.Description ?? "",
-            ActiveUntil = entity.ActiveUntil.HasValue ? Timestamp.FromDateTime(entity.ActiveUntil.Value.ToUniversalTime()) : null
+            ActiveUntil = entity.ActiveUntil.HasValue ? Timestamp.FromDateTime(entity.ActiveUntil.Value.ToUniversalTime()) : null,
+            AssignmentMode = (int)entity.AssignmentMode
         };
         if (entity.Address != null)
         {
@@ -95,6 +96,7 @@ public partial class OrganizationDto
             DefaultSchedule = schedule,
             Subscription = subscription ?? SharedKernel.ValueObjects.OrganizationSubscription.CreateDefaultTrial(),
             ActiveUntil = proto.ActiveUntil?.ToDateTime(),
+            AssignmentMode = proto.HasAssignmentMode ? (SharedKernel.ValueObjects.AssignmentMode)proto.AssignmentMode : SharedKernel.ValueObjects.AssignmentMode.StaffClaims,
             Images = proto.Images.Select(f => (File)f).ToList()
         };
         if (proto.Zones != null && proto.Zones.Count > 0)

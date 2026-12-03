@@ -25,6 +25,8 @@ namespace Domain.Entities
         [Display(Name = "Производитель")]
         public Guid? MakerId { get; set; }
 
+        public System.Collections.Generic.List<(Guid RoleId, FulfillmentStage Stage)> Assignments { get; set; } = new();
+
         [Display(Name = "Статус")]
         public OrderStatus Status { get; set; }
 

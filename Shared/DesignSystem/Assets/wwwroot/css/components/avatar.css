@@ -20,6 +20,7 @@ md-outlined-button[avatar],
 md-filled-button[avatar],
 md-text-button[avatar] {
     display: inline-grid;
+    align-self: center;
     place-items: center;
     width: var(--md-sys-touch-target-min, 48px);
     height: var(--md-sys-touch-target-min, 48px);

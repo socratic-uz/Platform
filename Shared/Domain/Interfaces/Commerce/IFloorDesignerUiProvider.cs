@@ -1,13 +1,13 @@
-using System;
+﻿using System;
 using System.Diagnostics.CodeAnalysis;
 
 namespace Domain.Interfaces.Commerce;
 
 /// <summary>
-/// Порт для динамического предоставления компонентов интерактивной схемы рассадки (SeatDesigner).
-/// Устраняет прямую зависимость модуля Commerce от реализации SeatDesigner.
+/// Порт для динамического предоставления компонентов интерактивной схемы рассадки (FloorDesigner).
+/// Устраняет прямую зависимость модуля Commerce от реализации FloorDesigner.
 /// </summary>
-public interface ISeatDesignerUiProvider
+public interface IFloorDesignerUiProvider
 {
     /// <summary>
     /// Возвращает тип Razor-компонента интерактивного холста рассадки.

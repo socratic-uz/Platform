@@ -1,4 +1,4 @@
-<Project Sdk="Microsoft.NET.Sdk.Razor">
+﻿<Project Sdk="Microsoft.NET.Sdk.Razor">
 
   <PropertyGroup>
     <TargetFramework>net11.0</TargetFramework>
@@ -83,15 +83,15 @@
     <ProjectReference Include="$(Chat)" Condition="'$(Chat)' != '' and Exists('$(Chat)')" />
     <ProjectReference Include="$(MSBuildThisFileDirectory)..\..\..\Intelligence\Chat\Chat.csproj" Condition="('$(Chat)' == '' or !Exists('$(Chat)')) and Exists('$(MSBuildThisFileDirectory)..\..\..\Intelligence\Chat\Chat.csproj')" />
 
-    <!-- Studio: Map, QrDesigner, SeatDesigner -->
+    <!-- Studio: Map, QrDesigner, FloorDesigner -->
     <ProjectReference Include="$(Map)" Condition="'$(Map)' != '' and Exists('$(Map)')" />
     <ProjectReference Include="$(MSBuildThisFileDirectory)..\..\..\Studio\Map\Map.csproj" Condition="('$(Map)' == '' or !Exists('$(Map)')) and Exists('$(MSBuildThisFileDirectory)..\..\..\Studio\Map\Map.csproj')" />
 
     <ProjectReference Include="$(QrDesigner)" Condition="'$(QrDesigner)' != '' and Exists('$(QrDesigner)')" />
     <ProjectReference Include="$(MSBuildThisFileDirectory)..\..\..\Studio\QrDesigner\QrDesigner.csproj" Condition="('$(QrDesigner)' == '' or !Exists('$(QrDesigner)')) and Exists('$(MSBuildThisFileDirectory)..\..\..\Studio\QrDesigner\QrDesigner.csproj')" />
 
-    <ProjectReference Include="$(SeatDesigner)" Condition="'$(SeatDesigner)' != '' and Exists('$(SeatDesigner)')" />
-    <ProjectReference Include="$(MSBuildThisFileDirectory)..\..\..\Studio\SeatDesigner\SeatDesigner.csproj" Condition="('$(SeatDesigner)' == '' or !Exists('$(SeatDesigner)')) and Exists('$(MSBuildThisFileDirectory)..\..\..\Studio\SeatDesigner\SeatDesigner.csproj')" />
+    <ProjectReference Include="$(FloorDesigner)" Condition="'$(FloorDesigner)' != '' and Exists('$(FloorDesigner)')" />
+    <ProjectReference Include="$(MSBuildThisFileDirectory)..\..\..\Studio\FloorDesigner\FloorDesigner.csproj" Condition="('$(FloorDesigner)' == '' or !Exists('$(FloorDesigner)')) and Exists('$(MSBuildThisFileDirectory)..\..\..\Studio\FloorDesigner\FloorDesigner.csproj')" />
 
     <!-- Portal: Identity, Organization, Landing -->
     <ProjectReference Include="$(Identity)" Condition="'$(Identity)' != '' and Exists('$(Identity)')" />

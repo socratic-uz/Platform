@@ -27,6 +27,10 @@ public partial class ProductDto
             IsAgeRestricted = entity.IsAgeRestricted,
             ProductUxModeValue = entity.ProductUxModeValue
         };
+        if (entity.AssignmentMode.HasValue)
+        {
+            proto.AssignmentMode = (int)entity.AssignmentMode.Value;
+        }
         if (entity.Images != null && entity.Images.Count > 0)
         {
             proto.Images.AddRange(entity.Images.Select(f => (SharedKernel.Protos.File)f));
@@ -63,7 +67,12 @@ public partial class ProductDto
             Volume = proto.Volume,
             IsAgeRestricted = proto.IsAgeRestricted,
             AllowedZoneIds = proto.AllowedZoneIds.ToList(),
-            ProductUxModeValue = uxMode
+            ProductUxModeValue = uxMode,
+            AssignmentMode = proto.HasAssignmentMode
+                ? (SharedKernel.ValueObjects.AssignmentMode)proto.AssignmentMode
+                : (proto.CustomAttributes != null && proto.CustomAttributes.TryGetValue("AssignmentMode", out var am) && int.TryParse(am, out var amv)
+                    ? (SharedKernel.ValueObjects.AssignmentMode?)amv
+                    : null)
         };
     }
 

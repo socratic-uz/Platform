@@ -1,4 +1,5 @@
 using System;
+using System.Linq;
 using Google.Protobuf.WellKnownTypes;
 using Ordering.Application.Protos;
 using Domain.Entities;
@@ -10,7 +11,7 @@ public partial class OrderItemDto
     public static implicit operator OrderItemDto(OrderItem entity)
     {
         if (entity == null) return null!;
-        return new OrderItemDto
+        var dto = new OrderItemDto
         {
             Id = entity.Id?.ToString() ?? "",
             OrderId = entity.OrderId?.ToString() ?? "",
@@ -22,6 +23,11 @@ public partial class OrderItemDto
             ChangedAt = entity.ChangedAt != DateTime.MinValue ? Timestamp.FromDateTime(entity.ChangedAt.ToUniversalTime()) : null,
             Watch = entity.Watch
         };
+        if (entity.Assignments is { Count: > 0 })
+        {
+            dto.Assignments.AddRange(entity.Assignments.Select(a => new OrderItemAssignmentDto { RoleId = a.RoleId.ToString(), Stage = (int)a.Stage }));
+        }
+        return dto;
     }
 
     public static implicit operator OrderItem(OrderItemDto proto)
@@ -35,6 +41,10 @@ public partial class OrderItemDto
             Quantity = (int)proto.Quantity,
             Name = proto.Name,
             MakerId = Guid.TryParse(proto.MakerId, out var makerId) ? makerId : (Guid?)null,
+            Assignments = proto.Assignments
+                .Where(a => Guid.TryParse(a.RoleId, out _))
+                .Select(a => (Guid.Parse(a.RoleId), (SharedKernel.ValueObjects.FulfillmentStage)a.Stage))
+                .ToList(),
             Status = (SharedKernel.ValueObjects.OrderStatus)proto.Status,
             ChangedAt = proto.ChangedAt?.ToDateTime() ?? DateTime.MinValue,
             Watch = proto.Watch

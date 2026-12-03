@@ -8,8 +8,8 @@
     },
     {
       "url": "_content/Assets/css/components/avatar.css",
-      "size": 9839,
-      "hash": "sha256-effe5b291a0e"
+      "size": 9863,
+      "hash": "sha256-aab7b5c576b1"
     },
     {
       "url": "_content/Assets/css/components/camera-streamer.css",
@@ -218,8 +218,8 @@
     },
     {
       "url": "_content/Assets/css/pages/analytics.css",
-      "size": 17392,
-      "hash": "sha256-f20ac91296f5"
+      "size": 17436,
+      "hash": "sha256-5d5ac07c3891"
     },
     {
       "url": "_content/Assets/css/pages/auth.css",

@@ -18,6 +18,11 @@ namespace Domain.Entities
         [Display(Name = "Место")]
         public Guid? PlaceId { get; set; }
 
+        [Display(Name = "Курьер / Выдача")]
+        public Guid? CourierRoleId { get; set; }
+
+        public System.Collections.Generic.List<(Guid RoleId, FulfillmentStage Stage)> Assignments { get; set; } = new();
+
         [Display(Name = "Статус")]
         public OrderStatus Status { get; set; }
 

@@ -48,6 +48,7 @@ main[analytics] > header > md-chip-set {
     align-items: center;
     padding: 0 0 2px;
     overflow-x: auto;
+    overflow-y: clip;
     -webkit-overflow-scrolling: touch;
 }
 
@@ -339,6 +340,7 @@ main[analytics] > section:has([smart-grid], table) > md-chip-set {
     grid-auto-columns: max-content;
     gap: var(--md-sys-spacing-2);
     overflow-x: auto;
+    overflow-y: clip;
     scrollbar-width: none;
 }
 

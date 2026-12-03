@@ -44,6 +44,9 @@ namespace Domain.Entities
         [Display(Name = "Настройки оплаты")]
         public OrganizationPaymentConfig PaymentConfig { get; set; } = new();
 
+        [Display(Name = "Режим назначения исполнителей")]
+        public AssignmentMode AssignmentMode { get; set; } = AssignmentMode.StaffClaims;
+
         [Display(Name = "Подписка")]
         public OrganizationSubscription Subscription { get; set; } = new();
 

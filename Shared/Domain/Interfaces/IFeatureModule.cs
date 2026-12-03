@@ -1,4 +1,4 @@
-using System.Reflection;
+﻿using System.Reflection;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 
@@ -11,7 +11,7 @@ namespace Domain.Interfaces;
 public interface IFeatureModule
 {
     /// <summary>
-    /// Уникальный системный идентификатор фичи (e.g., "Chat", "Map", "SeatDesigner").
+    /// Уникальный системный идентификатор фичи (e.g., "Chat", "Map", "FloorDesigner").
     /// </summary>
     string Name { get; }
 
