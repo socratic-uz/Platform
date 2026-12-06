@@ -5002,6 +5002,15 @@
   <data name="Map_View3D" xml:space="preserve">
     <value>3D View</value>
   </data>
+  <data name="Map_SatelliteView" xml:space="preserve">
+    <value>Satellite Layer</value>
+  </data>
+  <data name="Map_Ruler" xml:space="preserve">
+    <value>Measure Distance</value>
+  </data>
+  <data name="Map_CopyAddress" xml:space="preserve">
+    <value>Copy Address</value>
+  </data>
   <data name="Map_FloorShort" xml:space="preserve">
     <value>Fl.</value>
   </data>
@@ -5399,4 +5408,23 @@
   <data name="Vision_FfmpegAnalysisCancelled" xml:space="preserve"><value>FFmpeg stream analysis cancelled by user.</value></data>
   <data name="Vision_FfmpegAnalysisStopped" xml:space="preserve"><value>FFmpeg stream analysis stopped.</value></data>
   <data name="Vision_FfmpegStandaloneDisabled" xml:space="preserve"><value>FFmpeg stream analysis is disabled in standalone mode without FFmpegProcessor.</value></data>
+  <data name="Map_ZoneToolsAria" xml:space="preserve"><value>Zone tools</value></data>
+  <data name="Map_AddCircle" xml:space="preserve"><value>Add circle</value></data>
+  <data name="Map_AddRing" xml:space="preserve"><value>Add ring</value></data>
+  <data name="Map_DrawPolygon" xml:space="preserve"><value>Draw polygon</value></data>
+  <data name="Map_ToggleGrid" xml:space="preserve"><value>Map grid</value></data>
+  <data name="Map_ToggleSnap" xml:space="preserve"><value>Snap (magnet)</value></data>
+  <data name="Map_UndoZone" xml:space="preserve"><value>Undo</value></data>
+  <data name="Map_CenterOnObject" xml:space="preserve"><value>Center on object</value></data>
+  <data name="Map_DeleteSelectedZone" xml:space="preserve"><value>Delete selected zone</value></data>
+  <data name="Map_ClearAllZones" xml:space="preserve"><value>Clear all zones</value></data>
+  <data name="Map_ZoneColor" xml:space="preserve"><value>Zone color</value></data>
+  <data name="Map_ColorPalette" xml:space="preserve"><value>Color palette</value></data>
+  <data name="Map_CustomColor" xml:space="preserve"><value>Custom color</value></data>
+  <data name="Map_KmUnit" xml:space="preserve"><value>km</value></data>
+  <data name="Map_ZoneUndefined" xml:space="preserve"><value>Zone not set</value></data>
+  <data name="Map_CircleSummary" xml:space="preserve"><value>Circle ({0} points)</value></data>
+  <data name="Map_PolygonSummary" xml:space="preserve"><value>Polygon: {0} points</value></data>
+  <data name="Map_MultipleZonesSummary" xml:space="preserve"><value>Zones: {0} ({1} points)</value></data>
+  <data name="Map_PolygonDrawHint" xml:space="preserve"><value>Click — vertex • Double-click — finish • Esc — cancel</value></data>
 </root>

@@ -8,8 +8,8 @@
     },
     {
       "url": "_content/Assets/css/components/avatar.css",
-      "size": 9863,
-      "hash": "sha256-aab7b5c576b1"
+      "size": 9598,
+      "hash": "sha256-caaaf2b2f2ec"
     },
     {
       "url": "_content/Assets/css/components/camera-streamer.css",
@@ -23,8 +23,8 @@
     },
     {
       "url": "_content/Assets/css/components/color-picker.css",
-      "size": 1705,
-      "hash": "sha256-c4b840e92a68"
+      "size": 3177,
+      "hash": "sha256-8dfa1dfc60f1"
     },
     {
       "url": "_content/Assets/css/components/counter.css",
@@ -118,8 +118,8 @@
     },
     {
       "url": "_content/Assets/css/foundations/dialogs.css",
-      "size": 10779,
-      "hash": "sha256-17ecaadcd76a"
+      "size": 11452,
+      "hash": "sha256-dbf9126ddb41"
     },
     {
       "url": "_content/Assets/css/foundations/drawer.css",
@@ -263,8 +263,8 @@
     },
     {
       "url": "_content/Assets/css/pages/map.css",
-      "size": 8973,
-      "hash": "sha256-cfd170593a59"
+      "size": 10063,
+      "hash": "sha256-ba6acb20858b"
     },
     {
       "url": "_content/Assets/css/pages/model-viewer.css",
@@ -718,8 +718,8 @@
     },
     {
       "url": "_content/Assets/css/widgets/map.css",
-      "size": 1817,
-      "hash": "sha256-aa7c1de4bd97"
+      "size": 5283,
+      "hash": "sha256-018fa8d329e6"
     },
     {
       "url": "_content/Assets/css/widgets/merchant-settings.css",
@@ -748,8 +748,8 @@
     },
     {
       "url": "_content/Assets/css/widgets/seat-booking.css",
-      "size": 3402,
-      "hash": "sha256-4fcf2b8166b1"
+      "size": 3619,
+      "hash": "sha256-b15c6ddcea29"
     },
     {
       "url": "_content/Assets/css/widgets/seat-designer.css",
@@ -908,13 +908,13 @@
     },
     {
       "url": "_content/Assets/js/features/map/map-libre-core.js",
-      "size": 21827,
-      "hash": "sha256-094f0bf83c9d"
+      "size": 68565,
+      "hash": "sha256-2289afc1327b"
     },
     {
       "url": "_content/Assets/js/features/map/map-libre-layers.js",
-      "size": 38367,
-      "hash": "sha256-8e5828c849e1"
+      "size": 39657,
+      "hash": "sha256-24aab7ebc5f7"
     },
     {
       "url": "_content/Assets/js/features/map/map-libre-services.js",
@@ -928,8 +928,8 @@
     },
     {
       "url": "_content/Assets/js/features/map/map.js",
-      "size": 730,
-      "hash": "sha256-c51c86e0e7a9"
+      "size": 1078,
+      "hash": "sha256-2a4b0be14bf4"
     },
     {
       "url": "_content/Assets/js/file-shim.js",

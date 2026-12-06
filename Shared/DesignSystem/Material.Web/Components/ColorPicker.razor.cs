@@ -73,6 +73,23 @@ public partial class ColorPicker : ComponentBase
 
     protected string RawHexValue => NormalizedValue.TrimStart('#');
 
+    protected string ContrastIconColor => GetContrastColor(HexValue);
+
+    protected string GetContrastColor(string? hex)
+    {
+        if (string.IsNullOrWhiteSpace(hex)) return "#ffffff";
+        var clean = hex.TrimStart('#');
+        if (clean.Length == 6 &&
+            int.TryParse(clean[..2], System.Globalization.NumberStyles.HexNumber, null, out var r) &&
+            int.TryParse(clean[2..4], System.Globalization.NumberStyles.HexNumber, null, out var g) &&
+            int.TryParse(clean[4..6], System.Globalization.NumberStyles.HexNumber, null, out var b))
+        {
+            var luminance = (0.299 * r + 0.587 * g + 0.114 * b) / 255.0;
+            return luminance > 0.62 ? "#111827" : "#ffffff";
+        }
+        return "#ffffff";
+    }
+
     protected async Task OnNativeColorChanged(ChangeEventArgs e)
     {
         var val = e.Value?.ToString() ?? "#000000";

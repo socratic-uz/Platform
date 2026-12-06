@@ -7,16 +7,19 @@
 @if (Compact)
 {
     <section color-picker-compact disabled=@Disabled>
-        <!-- Color Swatch & Native Color Trigger -->
-        <input type="color"
-               title=@L[ColorPickerClickToSelect]
-               value=@HexValue
-               disabled=@Disabled
-               @onchange=@OnNativeColorChanged
-               @oninput=@OnNativeColorInput />
+        <!-- Tinted M3 Circular Trigger -->
+        <IconButton Variant=@IconButtonVariant.Filled
+                    Icon=@Palette
+                    Disabled=@Disabled
+                    Title=@L[ColorPickerPalettePresets]
+                    AriaLabel=@L[ColorPickerPalettePresets]
+                    style=@($"--md-filled-icon-button-container-color: {HexValue}; --md-filled-icon-button-icon-color: {ContrastIconColor}; color: {ContrastIconColor};")
+                    OnClick=@TogglePalette />
 
-        <!-- Text Input for HEX -->
+        <!-- Compact Text Input for HEX -->
         <TextField TValue=string
+                   Variant=@(TextField<string>.TextFieldVariant.Outlined)
+                   Label=@Label
                    Placeholder="RRGGBB"
                    PrefixText="#"
                    Value=@RawHexValue
@@ -29,109 +32,101 @@
                     AriaLabel=@(isCopied ? L[ColorPickerCopied] : L[ColorPickerCopyHex])
                     OnClick=@CopyColorAsync />
 
-        @if (ShowPresets)
+        @if (ShowPresets && isPaletteOpen)
         {
-            <IconButton Icon=@Palette
-                        Disabled=@Disabled
-                        Selected=@isPaletteOpen
-                        Toggle=@true
-                        AriaLabel=@L[ColorPickerPalettePresets]
-                        OnClick=@TogglePalette />
-        }
-
-        @if (HasValue)
-        {
-            <IconButton Icon=@Close
-                        Disabled=@Disabled
-                        AriaLabel=@L[ColorPickerResetColor]
-                        OnClick=@Clear />
+            <aside color-popover role="dialog" aria-label=@L[ColorPickerRecommendedColors]>
+                @foreach (var color in EffectivePresets)
+                {
+                    var isSelected = string.Equals(NormalizedValue, color, StringComparison.OrdinalIgnoreCase);
+                    <button type="button"
+                            swatch
+                            aria-label=@color
+                            aria-pressed=@isSelected
+                            style=@($"background-color: {color}; color: {GetContrastColor(color)};")
+                            @onclick=@(() => SelectPreset(color))>
+                        @if (isSelected)
+                        {
+                            <Icon Name=@Check />
+                        }
+                    </button>
+                }
+                <label custom-color title=@L[ColorPickerClickToSelect] aria-label=@L[ColorPickerClickToSelect]>
+                    <Icon Name=@Colorize />
+                    <input type="color"
+                           value=@HexValue
+                           disabled=@Disabled
+                           @onchange=@OnNativeColorChanged
+                           @oninput=@OnNativeColorInput />
+                </label>
+            </aside>
         }
     </section>
 }
 else
 {
-    <!-- Unified Base Picker Trigger Card -->
-    <PickerTriggerCard Label=@EffectiveLabel
-                       HasValue=@HasValue
-                       BadgeText=@NormalizedValue
-                       BadgeIcon=@Colorize
-                       PreviewText=@GetPreviewText()
-                       ActionLabel=@(isPaletteOpen ? L[ColorPickerClosePalette] : L[ColorPickerPalette])
-                       ActionIcon=@Palette
-                       OnAction=@TogglePalette
-                       ResetAriaLabel=@L[ColorPickerResetColor]
-                       OnReset=@Clear
-                       Disabled=@Disabled>
-        <CustomIconBadge>
-            <span @attributes=@GetSwatchAttributes(NormalizedValue)>
-                <input type="color"
-                       value=@HexValue
-                       disabled=@Disabled
-                       @onchange=@OnNativeColorChanged
-                       @oninput=@OnNativeColorInput />
-            </span>
-        </CustomIconBadge>
+    <section color-picker disabled=@Disabled>
+        <!-- Unified Base Picker Trigger Card -->
+        <PickerTriggerCard Label=@EffectiveLabel
+                           HasValue=@HasValue
+                           BadgeText=@NormalizedValue
+                           BadgeIcon=@Colorize
+                           PreviewText=@GetPreviewText()
+                           ActionLabel=@(isPaletteOpen ? L[ColorPickerClosePalette] : L[ColorPickerPalette])
+                           ActionIcon=@Palette
+                           OnAction=@TogglePalette
+                           ResetAriaLabel=@L[ColorPickerResetColor]
+                           OnReset=@Clear
+                           Disabled=@Disabled>
+            <CustomIconBadge>
+                <span @attributes=@GetSwatchAttributes(NormalizedValue)>
+                    <Icon Name=@Palette style=@($"color: {ContrastIconColor};") />
+                    <input type="color"
+                           value=@HexValue
+                           disabled=@Disabled
+                           @onchange=@OnNativeColorChanged
+                           @oninput=@OnNativeColorInput />
+                </span>
+            </CustomIconBadge>
 
-        <CustomActions>
-            <Button Variant=@FilledTonal Icon=@Palette OnClick=@TogglePalette Disabled=@Disabled>
-                @(isPaletteOpen ? L[ColorPickerClosePalette] : L[ColorPickerPalette])
-            </Button>
+            <CustomActions>
+                <Button Variant=@FilledTonal Icon=@Palette OnClick=@TogglePalette Disabled=@Disabled>
+                    @(isPaletteOpen ? L[ColorPickerClosePalette] : L[ColorPickerPalette])
+                </Button>
 
-            <IconButton Icon=@(isCopied ? Check : ContentCopy)
-                        Disabled=@Disabled
-                        AriaLabel=@L[ColorPickerCopyHex]
-                        OnClick=@CopyColorAsync />
-
-            @if (HasValue)
-            {
-                <IconButton Icon=@Close
+                <IconButton Icon=@(isCopied ? Check : ContentCopy)
                             Disabled=@Disabled
-                            AriaLabel=@L[ColorPickerResetColor]
-                            OnClick=@Clear />
-            }
-        </CustomActions>
-    </PickerTriggerCard>
-}
+                            AriaLabel=@L[ColorPickerCopyHex]
+                            OnClick=@CopyColorAsync />
+            </CustomActions>
+        </PickerTriggerCard>
 
-<!-- Presets Popover / Dialog -->
-@if (ShowPresets && isPaletteOpen)
-{
-    <MaterialDialog Open=@isPaletteOpen OnClose=@ClosePalette color-picker-popover>
-        <Headline>
-            <span>@L[ColorPickerRecommendedColors]</span>
-            <IconButton Icon=@Close AriaLabel=@L[ColorPickerClosePalette] OnClick=@ClosePalette />
-        </Headline>
-        <Content>
-            <menu>
+        @if (ShowPresets && isPaletteOpen)
+        {
+            <aside color-popover role="dialog" aria-label=@L[ColorPickerRecommendedColors]>
                 @foreach (var color in EffectivePresets)
                 {
                     var isSelected = string.Equals(NormalizedValue, color, StringComparison.OrdinalIgnoreCase);
-                    <IconButton Selected=@isSelected
-                            @attributes=@GetSwatchAttributes(color)
-                            AriaLabel=@color
-                            OnClick=@(() => SelectPreset(color))>
+                    <button type="button"
+                            swatch
+                            aria-label=@color
+                            aria-pressed=@isSelected
+                            style=@($"background-color: {color}; color: {GetContrastColor(color)};")
+                            @onclick=@(() => SelectPreset(color))>
                         @if (isSelected)
                         {
                             <Icon Name=@Check />
                         }
-                    </IconButton>
+                    </button>
                 }
-            </menu>
-        </Content>
-        <Actions>
-            <TextField TValue=string
-                       Placeholder="RRGGBB"
-                       PrefixText="#"
-                       Value=@RawHexValue
-                       Disabled=@Disabled
-                       ValueChanged=@OnHexTextChangedAsync
-                       ValueExpression=@(() => RawHexValue) />
-            @if (HasValue)
-            {
-                <Button Variant=@Text Icon=@RestartAlt OnClick=@Clear>
-                    @L[ResetAction]
-                </Button>
-            }
-        </Actions>
-    </MaterialDialog>
+                <label custom-color title=@L[ColorPickerClickToSelect] aria-label=@L[ColorPickerClickToSelect]>
+                    <Icon Name=@Colorize />
+                    <input type="color"
+                           value=@HexValue
+                           disabled=@Disabled
+                           @onchange=@OnNativeColorChanged
+                           @oninput=@OnNativeColorInput />
+                </label>
+            </aside>
+        }
+    </section>
 }

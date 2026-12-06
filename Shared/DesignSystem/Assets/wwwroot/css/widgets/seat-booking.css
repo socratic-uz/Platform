@@ -90,7 +90,7 @@
     }
 
     md-dialog[seat-booking] > section[slot="content"] > section > aside > ul > li[data-status="selected"] > span:first-child {
-        background: #00ff7f;
+        background: var(--md-sys-color-tertiary);
     }
 
     md-dialog[seat-booking] > section[slot="content"] > section > aside > ul > li[data-status="occupied"] > span:first-child {
@@ -100,6 +100,12 @@
     @media screen and (max-width: 839.98px) {
         md-dialog[seat-booking] > header[slot="headline"] {
             grid-template-columns: minmax(0, 1fr);
+        }
+
+        md-dialog[seat-booking] > header[slot="headline"] > menu {
+            grid-auto-flow: initial;
+            grid-template-columns: minmax(0, 1fr) auto;
+            width: 100%;
         }
 
         md-dialog[seat-booking] > section[slot="content"] > section {

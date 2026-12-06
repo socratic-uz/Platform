@@ -48,6 +48,26 @@ namespace Domain.Entities
         [Display(Name = "Ссылка на фискальный чек Soliq.uz")]
         public string? FiscalUrl { get; set; }
 
+        [Display(Name = "Адрес доставки")]
+        public string? DeliveryAddress { get; set; }
+
+        [Display(Name = "Точка отправления")]
+        public string? PickupLocation { get; set; }
+
+        [Display(Name = "Точка назначения")]
+        public string? DropoffLocation { get; set; }
+
+        [Display(Name = "Ресурс")]
+        public Guid? ResourceId { get; set; }
+
+        [Display(Name = "Начало брони")]
+        public DateTime? BookingStart { get; set; }
+
+        [Display(Name = "Конец брони")]
+        public DateTime? BookingEnd { get; set; }
+
+        public string? CustomWorkflowState { get; set; }
+
         [Display(Name = "Создан в")]
         public DateTime CreatedAt { get; set; }
 

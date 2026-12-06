@@ -26,7 +26,14 @@ public partial class OrderDto
             OtpToken = entity.OtpToken ?? "",
             PaymentMessage = entity.PaymentMessage ?? "",
             CreatedAt = entity.CreatedAt != DateTime.MinValue ? Timestamp.FromDateTime(entity.CreatedAt.ToUniversalTime()) : null,
-            Watch = entity.Watch
+            Watch = entity.Watch,
+            DeliveryAddress = entity.DeliveryAddress ?? "",
+            PickupLocation = entity.PickupLocation ?? "",
+            DropoffLocation = entity.DropoffLocation ?? "",
+            ResourceId = entity.ResourceId?.ToString() ?? "",
+            BookingStart = entity.BookingStart.HasValue ? Timestamp.FromDateTime(entity.BookingStart.Value.ToUniversalTime()) : null,
+            BookingEnd = entity.BookingEnd.HasValue ? Timestamp.FromDateTime(entity.BookingEnd.Value.ToUniversalTime()) : null,
+            CustomWorkflowState = entity.CustomWorkflowState ?? ""
         };
         if (entity.Assignments is { Count: > 0 })
         {
@@ -56,7 +63,14 @@ public partial class OrderDto
             OtpToken = proto.OtpToken,
             PaymentMessage = proto.PaymentMessage,
             CreatedAt = proto.CreatedAt?.ToDateTime() ?? DateTime.MinValue,
-            Watch = proto.Watch
+            Watch = proto.Watch,
+            DeliveryAddress = proto.HasDeliveryAddress ? proto.DeliveryAddress : null,
+            PickupLocation = proto.HasPickupLocation ? proto.PickupLocation : null,
+            DropoffLocation = proto.HasDropoffLocation ? proto.DropoffLocation : null,
+            ResourceId = Guid.TryParse(proto.ResourceId, out var resId) ? resId : null,
+            BookingStart = proto.BookingStart?.ToDateTime(),
+            BookingEnd = proto.BookingEnd?.ToDateTime(),
+            CustomWorkflowState = proto.HasCustomWorkflowState ? proto.CustomWorkflowState : null
         };
     }
 }

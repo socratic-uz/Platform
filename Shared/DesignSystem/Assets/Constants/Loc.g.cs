@@ -11,7 +11,7 @@ namespace Assets.Constants
 {
     /// <summary>
     /// Strongly-typed string keys for <see cref="Microsoft.Extensions.Localization.IStringLocalizer"/>.
-    /// Total unique keys: 1831.
+    /// Total unique keys: 1853.
     /// </summary>
     public static class Loc
     {
@@ -20504,7 +20504,7 @@ namespace Assets.Constants
         }
 
         /// <summary>
-        /// Domain group: Map (252 keys). Use with <c>@using static Assets.Constants.Loc.Map;</c>.
+        /// Domain group: Map (318 keys). Use with <c>@using static Assets.Constants.Loc.Map;</c>.
         /// </summary>
         public static class Map
         {
@@ -20533,6 +20533,14 @@ namespace Assets.Constants
             public const string ActiveSingleZone = "Map_ActiveSingleZone";
 
             /// <summary>
+            /// Key: <c>Map_AddCircle</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Добавить окружность&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Aylana qo&amp;apos;shish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Add circle&quot;
+            /// </summary>
+            public const string AddCircle = "Map_AddCircle";
+
+            /// <summary>
             /// Key: <c>Map_AddPoint</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Добавить точку&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;Nuqta qo'shish&quot;<br/>
@@ -20555,6 +20563,14 @@ namespace Assets.Constants
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Address / Point&quot;
             /// </summary>
             public const string AddressOrPoint = "Map_AddressOrPoint";
+
+            /// <summary>
+            /// Key: <c>Map_AddRing</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Добавить кольцо&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Halqa qo&amp;apos;shish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Add ring&quot;
+            /// </summary>
+            public const string AddRing = "Map_AddRing";
 
             /// <summary>
             /// Key: <c>Map_AddToRoute</c><br/>
@@ -20597,6 +20613,14 @@ namespace Assets.Constants
             public const string BuildRouteAction = "Map_BuildRouteAction";
 
             /// <summary>
+            /// Key: <c>Map_CenterOnObject</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Центрировать по объекту&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Obyekt markaziga keltirish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Center on object&quot;
+            /// </summary>
+            public const string CenterOnObject = "Map_CenterOnObject";
+
+            /// <summary>
             /// Key: <c>Map_ChangeOnMap</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Изменить на карте&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;Xaritada o'zgartirish&quot;<br/>
@@ -20605,12 +20629,28 @@ namespace Assets.Constants
             public const string ChangeOnMap = "Map_ChangeOnMap";
 
             /// <summary>
+            /// Key: <c>Map_CircleSummary</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Окружность ({0} точек)&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Aylana ({0} nuqta)&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Circle ({0} points)&quot;
+            /// </summary>
+            public const string CircleSummary = "Map_CircleSummary";
+
+            /// <summary>
             /// Key: <c>Map_ClearAddress</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Очистить адрес&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;Manzilni tozalash&quot;<br/>
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Clear Address&quot;
             /// </summary>
             public const string ClearAddress = "Map_ClearAddress";
+
+            /// <summary>
+            /// Key: <c>Map_ClearAllZones</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Очистить все зоны&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Barcha hududlarni tozalash&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Clear all zones&quot;
+            /// </summary>
+            public const string ClearAllZones = "Map_ClearAllZones";
 
             /// <summary>
             /// Key: <c>Map_ClickMapToSetZone</c><br/>
@@ -20637,12 +20677,36 @@ namespace Assets.Constants
             public const string Collapse = "Map_Collapse";
 
             /// <summary>
+            /// Key: <c>Map_ColorPalette</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Палитра цвета&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ranglar palitrasi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Color palette&quot;
+            /// </summary>
+            public const string ColorPalette = "Map_ColorPalette";
+
+            /// <summary>
             /// Key: <c>Map_Coordinates</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Координаты&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;Koordinatalar&quot;<br/>
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Coordinates&quot;
             /// </summary>
             public const string Coordinates = "Map_Coordinates";
+
+            /// <summary>
+            /// Key: <c>Map_CopyAddress</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Копировать адрес&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Manzilni nusxalash&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Copy Address&quot;
+            /// </summary>
+            public const string CopyAddress = "Map_CopyAddress";
+
+            /// <summary>
+            /// Key: <c>Map_CustomColor</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Произвольный цвет&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ixtiyoriy rang&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Custom color&quot;
+            /// </summary>
+            public const string CustomColor = "Map_CustomColor";
 
             /// <summary>
             /// Key: <c>Map_DeletePoint</c><br/>
@@ -20653,12 +20717,28 @@ namespace Assets.Constants
             public const string DeletePoint = "Map_DeletePoint";
 
             /// <summary>
+            /// Key: <c>Map_DeleteSelectedZone</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Удалить выбранную зону&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Tanlangan hududni o&amp;apos;chirish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Delete selected zone&quot;
+            /// </summary>
+            public const string DeleteSelectedZone = "Map_DeleteSelectedZone";
+
+            /// <summary>
             /// Key: <c>Map_DeleteZone</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Удалить зону&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;Hududni o'chirish&quot;<br/>
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Delete Zone&quot;
             /// </summary>
             public const string DeleteZone = "Map_DeleteZone";
+
+            /// <summary>
+            /// Key: <c>Map_DrawPolygon</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Нарисовать полигон&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ko&amp;apos;pburchak chizish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Draw polygon&quot;
+            /// </summary>
+            public const string DrawPolygon = "Map_DrawPolygon";
 
             /// <summary>
             /// Key: <c>Map_EditOnMap</c><br/>
@@ -20749,6 +20829,14 @@ namespace Assets.Constants
             public const string KmPerHour = "Map_KmPerHour";
 
             /// <summary>
+            /// Key: <c>Map_KmUnit</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;км&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;km&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;km&quot;
+            /// </summary>
+            public const string KmUnit = "Map_KmUnit";
+
+            /// <summary>
             /// Key: <c>Map_LoadingRoute</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Загрузка маршрута...&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yo'nalish yuklanmoqda...&quot;<br/>
@@ -20789,6 +20877,14 @@ namespace Assets.Constants
             public const string Map_ActiveSingleZone = "Map_ActiveSingleZone";
 
             /// <summary>
+            /// Key: <c>Map_AddCircle</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Добавить окружность&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Aylana qo&amp;apos;shish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Add circle&quot;
+            /// </summary>
+            public const string Map_AddCircle = "Map_AddCircle";
+
+            /// <summary>
             /// Key: <c>Map_AddPoint</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Добавить точку&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;Nuqta qo'shish&quot;<br/>
@@ -20819,6 +20915,14 @@ namespace Assets.Constants
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Address / Point&quot;
             /// </summary>
             public const string Map_AddressOrPoint = "Map_AddressOrPoint";
+
+            /// <summary>
+            /// Key: <c>Map_AddRing</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Добавить кольцо&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Halqa qo&amp;apos;shish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Add ring&quot;
+            /// </summary>
+            public const string Map_AddRing = "Map_AddRing";
 
             /// <summary>
             /// Key: <c>Map_AddToRoute</c><br/>
@@ -20861,6 +20965,14 @@ namespace Assets.Constants
             public const string Map_BuildRouteAction = "Map_BuildRouteAction";
 
             /// <summary>
+            /// Key: <c>Map_CenterOnObject</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Центрировать по объекту&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Obyekt markaziga keltirish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Center on object&quot;
+            /// </summary>
+            public const string Map_CenterOnObject = "Map_CenterOnObject";
+
+            /// <summary>
             /// Key: <c>Map_ChangeOnMap</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Изменить на карте&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;Xaritada o'zgartirish&quot;<br/>
@@ -20869,12 +20981,28 @@ namespace Assets.Constants
             public const string Map_ChangeOnMap = "Map_ChangeOnMap";
 
             /// <summary>
+            /// Key: <c>Map_CircleSummary</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Окружность ({0} точек)&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Aylana ({0} nuqta)&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Circle ({0} points)&quot;
+            /// </summary>
+            public const string Map_CircleSummary = "Map_CircleSummary";
+
+            /// <summary>
             /// Key: <c>Map_ClearAddress</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Очистить адрес&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;Manzilni tozalash&quot;<br/>
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Clear Address&quot;
             /// </summary>
             public const string Map_ClearAddress = "Map_ClearAddress";
+
+            /// <summary>
+            /// Key: <c>Map_ClearAllZones</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Очистить все зоны&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Barcha hududlarni tozalash&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Clear all zones&quot;
+            /// </summary>
+            public const string Map_ClearAllZones = "Map_ClearAllZones";
 
             /// <summary>
             /// Key: <c>Map_ClickMapToSetZone</c><br/>
@@ -20901,6 +21029,14 @@ namespace Assets.Constants
             public const string Map_Collapse = "Map_Collapse";
 
             /// <summary>
+            /// Key: <c>Map_ColorPalette</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Палитра цвета&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ranglar palitrasi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Color palette&quot;
+            /// </summary>
+            public const string Map_ColorPalette = "Map_ColorPalette";
+
+            /// <summary>
             /// Key: <c>Map_Coordinates</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Координаты&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;Koordinatalar&quot;<br/>
@@ -20909,12 +21045,36 @@ namespace Assets.Constants
             public const string Map_Coordinates = "Map_Coordinates";
 
             /// <summary>
+            /// Key: <c>Map_CopyAddress</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Копировать адрес&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Manzilni nusxalash&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Copy Address&quot;
+            /// </summary>
+            public const string Map_CopyAddress = "Map_CopyAddress";
+
+            /// <summary>
+            /// Key: <c>Map_CustomColor</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Произвольный цвет&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ixtiyoriy rang&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Custom color&quot;
+            /// </summary>
+            public const string Map_CustomColor = "Map_CustomColor";
+
+            /// <summary>
             /// Key: <c>Map_DeletePoint</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Удалить точку&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;Nuqtani o'chirish&quot;<br/>
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Delete Waypoint&quot;
             /// </summary>
             public const string Map_DeletePoint = "Map_DeletePoint";
+
+            /// <summary>
+            /// Key: <c>Map_DeleteSelectedZone</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Удалить выбранную зону&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Tanlangan hududni o&amp;apos;chirish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Delete selected zone&quot;
+            /// </summary>
+            public const string Map_DeleteSelectedZone = "Map_DeleteSelectedZone";
 
             /// <summary>
             /// Key: <c>Map_DeleteZone</c><br/>
@@ -20931,6 +21091,14 @@ namespace Assets.Constants
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Description&quot;
             /// </summary>
             public const string Map_Description = "Map_Description";
+
+            /// <summary>
+            /// Key: <c>Map_DrawPolygon</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Нарисовать полигон&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ko&amp;apos;pburchak chizish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Draw polygon&quot;
+            /// </summary>
+            public const string Map_DrawPolygon = "Map_DrawPolygon";
 
             /// <summary>
             /// Key: <c>Map_EditOnMap</c><br/>
@@ -21021,6 +21189,14 @@ namespace Assets.Constants
             public const string Map_KmPerHour = "Map_KmPerHour";
 
             /// <summary>
+            /// Key: <c>Map_KmUnit</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;км&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;km&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;km&quot;
+            /// </summary>
+            public const string Map_KmUnit = "Map_KmUnit";
+
+            /// <summary>
             /// Key: <c>Map_LoadingRoute</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Загрузка маршрута...&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yo'nalish yuklanmoqda...&quot;<br/>
@@ -21099,6 +21275,14 @@ namespace Assets.Constants
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Walking&quot;
             /// </summary>
             public const string Map_ModeWalk = "Map_ModeWalk";
+
+            /// <summary>
+            /// Key: <c>Map_MultipleZonesSummary</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Зон: {0} ({1} точек)&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Hududlar: {0} ({1} nuqta)&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Zones: {0} ({1} points)&quot;
+            /// </summary>
+            public const string Map_MultipleZonesSummary = "Map_MultipleZonesSummary";
 
             /// <summary>
             /// Key: <c>Map_MyLocation</c><br/>
@@ -21181,6 +21365,14 @@ namespace Assets.Constants
             public const string Map_PointsCount = "Map_PointsCount";
 
             /// <summary>
+            /// Key: <c>Map_PolygonDrawHint</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Клик — вершина • Двойной клик — завершить • Esc — отмена&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Bosish — nuqta • Ikki marta bosish — yakunlash • Esc — bekor&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Click — vertex • Double-click — finish • Esc — cancel&quot;
+            /// </summary>
+            public const string Map_PolygonDrawHint = "Map_PolygonDrawHint";
+
+            /// <summary>
             /// Key: <c>Map_PolygonNotSet</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Полигон не задан&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;Poligon belgilanmagan&quot;<br/>
@@ -21203,6 +21395,14 @@ namespace Assets.Constants
             /// &#x1F1EC;&#x1F1E7; EN: &quot;polygon&quot;
             /// </summary>
             public const string Map_PolygonSingle = "Map_PolygonSingle";
+
+            /// <summary>
+            /// Key: <c>Map_PolygonSummary</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Полигон: {0} точек&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ko&amp;apos;pburchak: {0} nuqta&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Polygon: {0} points&quot;
+            /// </summary>
+            public const string Map_PolygonSummary = "Map_PolygonSummary";
 
             /// <summary>
             /// Key: <c>Map_PolygonUndefined</c><br/>
@@ -21259,6 +21459,22 @@ namespace Assets.Constants
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Route Type&quot;
             /// </summary>
             public const string Map_RouteType = "Map_RouteType";
+
+            /// <summary>
+            /// Key: <c>Map_Ruler</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Линейка&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Masofani o'lchash&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Measure Distance&quot;
+            /// </summary>
+            public const string Map_Ruler = "Map_Ruler";
+
+            /// <summary>
+            /// Key: <c>Map_SatelliteView</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Спутник&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Sun'iy yo'ldosh&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Satellite Layer&quot;
+            /// </summary>
+            public const string Map_SatelliteView = "Map_SatelliteView";
 
             /// <summary>
             /// Key: <c>Map_SearchingNearby</c><br/>
@@ -21373,12 +21589,36 @@ namespace Assets.Constants
             public const string Map_To = "Map_To";
 
             /// <summary>
+            /// Key: <c>Map_ToggleGrid</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Сетка на карте&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Xaritadagi panjara&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Map grid&quot;
+            /// </summary>
+            public const string Map_ToggleGrid = "Map_ToggleGrid";
+
+            /// <summary>
+            /// Key: <c>Map_ToggleSnap</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Прилипание (магнит)&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yopishish (magnit)&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Snap (magnet)&quot;
+            /// </summary>
+            public const string Map_ToggleSnap = "Map_ToggleSnap";
+
+            /// <summary>
             /// Key: <c>Map_ToRoute</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;В маршрут&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yo&amp;apos;nalishga&quot;<br/>
             /// &#x1F1EC;&#x1F1E7; EN: &quot;To Route&quot;
             /// </summary>
             public const string Map_ToRoute = "Map_ToRoute";
+
+            /// <summary>
+            /// Key: <c>Map_UndoZone</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Отменить&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Bekor qilish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Undo&quot;
+            /// </summary>
+            public const string Map_UndoZone = "Map_UndoZone";
 
             /// <summary>
             /// Key: <c>Map_View3D</c><br/>
@@ -21405,6 +21645,14 @@ namespace Assets.Constants
             public const string Map_WhereToEat = "Map_WhereToEat";
 
             /// <summary>
+            /// Key: <c>Map_ZoneColor</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Цвет зоны&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Hudud rangi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Zone color&quot;
+            /// </summary>
+            public const string Map_ZoneColor = "Map_ZoneColor";
+
+            /// <summary>
             /// Key: <c>Map_ZoneNotSet</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Зона не задана&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;Hudud belgilanmagan&quot;<br/>
@@ -21419,6 +21667,22 @@ namespace Assets.Constants
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Configured zones: {0} ({1} points)&quot;
             /// </summary>
             public const string Map_ZonesConfigured = "Map_ZonesConfigured";
+
+            /// <summary>
+            /// Key: <c>Map_ZoneToolsAria</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Инструменты зоны&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Hudud vositalari&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Zone tools&quot;
+            /// </summary>
+            public const string Map_ZoneToolsAria = "Map_ZoneToolsAria";
+
+            /// <summary>
+            /// Key: <c>Map_ZoneUndefined</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Зона не задана&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Hudud belgilanmagan&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Zone not set&quot;
+            /// </summary>
+            public const string Map_ZoneUndefined = "Map_ZoneUndefined";
 
             /// <summary>
             /// Key: <c>Map_ZoomIn</c><br/>
@@ -21461,6 +21725,14 @@ namespace Assets.Constants
             public const string MapActiveSingleZone = "Map_ActiveSingleZone";
 
             /// <summary>
+            /// Key: <c>Map_AddCircle</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Добавить окружность&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Aylana qo&amp;apos;shish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Add circle&quot;
+            /// </summary>
+            public const string MapAddCircle = "Map_AddCircle";
+
+            /// <summary>
             /// Key: <c>Map_AddPoint</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Добавить точку&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;Nuqta qo'shish&quot;<br/>
@@ -21499,6 +21771,14 @@ namespace Assets.Constants
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Address&quot;
             /// </summary>
             public const string MapAddressText = "Map_Address";
+
+            /// <summary>
+            /// Key: <c>Map_AddRing</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Добавить кольцо&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Halqa qo&amp;apos;shish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Add ring&quot;
+            /// </summary>
+            public const string MapAddRing = "Map_AddRing";
 
             /// <summary>
             /// Key: <c>Map_AddToRoute</c><br/>
@@ -21541,6 +21821,14 @@ namespace Assets.Constants
             public const string MapBuildRouteAction = "Map_BuildRouteAction";
 
             /// <summary>
+            /// Key: <c>Map_CenterOnObject</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Центрировать по объекту&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Obyekt markaziga keltirish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Center on object&quot;
+            /// </summary>
+            public const string MapCenterOnObject = "Map_CenterOnObject";
+
+            /// <summary>
             /// Key: <c>Map_ChangeOnMap</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Изменить на карте&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;Xaritada o'zgartirish&quot;<br/>
@@ -21549,12 +21837,28 @@ namespace Assets.Constants
             public const string MapChangeOnMap = "Map_ChangeOnMap";
 
             /// <summary>
+            /// Key: <c>Map_CircleSummary</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Окружность ({0} точек)&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Aylana ({0} nuqta)&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Circle ({0} points)&quot;
+            /// </summary>
+            public const string MapCircleSummary = "Map_CircleSummary";
+
+            /// <summary>
             /// Key: <c>Map_ClearAddress</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Очистить адрес&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;Manzilni tozalash&quot;<br/>
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Clear Address&quot;
             /// </summary>
             public const string MapClearAddress = "Map_ClearAddress";
+
+            /// <summary>
+            /// Key: <c>Map_ClearAllZones</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Очистить все зоны&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Barcha hududlarni tozalash&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Clear all zones&quot;
+            /// </summary>
+            public const string MapClearAllZones = "Map_ClearAllZones";
 
             /// <summary>
             /// Key: <c>Map_ClickMapToSetZone</c><br/>
@@ -21581,6 +21885,14 @@ namespace Assets.Constants
             public const string MapCollapse = "Map_Collapse";
 
             /// <summary>
+            /// Key: <c>Map_ColorPalette</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Палитра цвета&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ranglar palitrasi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Color palette&quot;
+            /// </summary>
+            public const string MapColorPalette = "Map_ColorPalette";
+
+            /// <summary>
             /// Key: <c>Map_Coordinates</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Координаты&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;Koordinatalar&quot;<br/>
@@ -21589,12 +21901,36 @@ namespace Assets.Constants
             public const string MapCoordinates = "Map_Coordinates";
 
             /// <summary>
+            /// Key: <c>Map_CopyAddress</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Копировать адрес&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Manzilni nusxalash&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Copy Address&quot;
+            /// </summary>
+            public const string MapCopyAddress = "Map_CopyAddress";
+
+            /// <summary>
+            /// Key: <c>Map_CustomColor</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Произвольный цвет&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ixtiyoriy rang&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Custom color&quot;
+            /// </summary>
+            public const string MapCustomColor = "Map_CustomColor";
+
+            /// <summary>
             /// Key: <c>Map_DeletePoint</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Удалить точку&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;Nuqtani o'chirish&quot;<br/>
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Delete Waypoint&quot;
             /// </summary>
             public const string MapDeletePoint = "Map_DeletePoint";
+
+            /// <summary>
+            /// Key: <c>Map_DeleteSelectedZone</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Удалить выбранную зону&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Tanlangan hududni o&amp;apos;chirish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Delete selected zone&quot;
+            /// </summary>
+            public const string MapDeleteSelectedZone = "Map_DeleteSelectedZone";
 
             /// <summary>
             /// Key: <c>Map_DeleteZone</c><br/>
@@ -21619,6 +21955,14 @@ namespace Assets.Constants
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Description&quot;
             /// </summary>
             public const string MapDescriptionText = "Map_Description";
+
+            /// <summary>
+            /// Key: <c>Map_DrawPolygon</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Нарисовать полигон&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ko&amp;apos;pburchak chizish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Draw polygon&quot;
+            /// </summary>
+            public const string MapDrawPolygon = "Map_DrawPolygon";
 
             /// <summary>
             /// Key: <c>Map_EditOnMap</c><br/>
@@ -21709,6 +22053,14 @@ namespace Assets.Constants
             public const string MapKmPerHour = "Map_KmPerHour";
 
             /// <summary>
+            /// Key: <c>Map_KmUnit</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;км&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;km&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;km&quot;
+            /// </summary>
+            public const string MapKmUnit = "Map_KmUnit";
+
+            /// <summary>
             /// Key: <c>Map_LoadingRoute</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Загрузка маршрута...&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yo'nalish yuklanmoqda...&quot;<br/>
@@ -21787,6 +22139,14 @@ namespace Assets.Constants
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Walking&quot;
             /// </summary>
             public const string MapModeWalk = "Map_ModeWalk";
+
+            /// <summary>
+            /// Key: <c>Map_MultipleZonesSummary</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Зон: {0} ({1} точек)&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Hududlar: {0} ({1} nuqta)&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Zones: {0} ({1} points)&quot;
+            /// </summary>
+            public const string MapMultipleZonesSummary = "Map_MultipleZonesSummary";
 
             /// <summary>
             /// Key: <c>Map_MyLocation</c><br/>
@@ -21869,6 +22229,14 @@ namespace Assets.Constants
             public const string MapPointsCount = "Map_PointsCount";
 
             /// <summary>
+            /// Key: <c>Map_PolygonDrawHint</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Клик — вершина • Двойной клик — завершить • Esc — отмена&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Bosish — nuqta • Ikki marta bosish — yakunlash • Esc — bekor&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Click — vertex • Double-click — finish • Esc — cancel&quot;
+            /// </summary>
+            public const string MapPolygonDrawHint = "Map_PolygonDrawHint";
+
+            /// <summary>
             /// Key: <c>Map_PolygonNotSet</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Полигон не задан&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;Poligon belgilanmagan&quot;<br/>
@@ -21891,6 +22259,14 @@ namespace Assets.Constants
             /// &#x1F1EC;&#x1F1E7; EN: &quot;polygon&quot;
             /// </summary>
             public const string MapPolygonSingle = "Map_PolygonSingle";
+
+            /// <summary>
+            /// Key: <c>Map_PolygonSummary</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Полигон: {0} точек&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ko&amp;apos;pburchak: {0} nuqta&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Polygon: {0} points&quot;
+            /// </summary>
+            public const string MapPolygonSummary = "Map_PolygonSummary";
 
             /// <summary>
             /// Key: <c>Map_PolygonUndefined</c><br/>
@@ -21947,6 +22323,22 @@ namespace Assets.Constants
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Route Type&quot;
             /// </summary>
             public const string MapRouteType = "Map_RouteType";
+
+            /// <summary>
+            /// Key: <c>Map_Ruler</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Линейка&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Masofani o'lchash&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Measure Distance&quot;
+            /// </summary>
+            public const string MapRuler = "Map_Ruler";
+
+            /// <summary>
+            /// Key: <c>Map_SatelliteView</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Спутник&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Sun'iy yo'ldosh&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Satellite Layer&quot;
+            /// </summary>
+            public const string MapSatelliteView = "Map_SatelliteView";
 
             /// <summary>
             /// Key: <c>Map_SearchingNearby</c><br/>
@@ -22061,12 +22453,36 @@ namespace Assets.Constants
             public const string MapTo = "Map_To";
 
             /// <summary>
+            /// Key: <c>Map_ToggleGrid</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Сетка на карте&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Xaritadagi panjara&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Map grid&quot;
+            /// </summary>
+            public const string MapToggleGrid = "Map_ToggleGrid";
+
+            /// <summary>
+            /// Key: <c>Map_ToggleSnap</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Прилипание (магнит)&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yopishish (magnit)&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Snap (magnet)&quot;
+            /// </summary>
+            public const string MapToggleSnap = "Map_ToggleSnap";
+
+            /// <summary>
             /// Key: <c>Map_ToRoute</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;В маршрут&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yo&amp;apos;nalishga&quot;<br/>
             /// &#x1F1EC;&#x1F1E7; EN: &quot;To Route&quot;
             /// </summary>
             public const string MapToRoute = "Map_ToRoute";
+
+            /// <summary>
+            /// Key: <c>Map_UndoZone</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Отменить&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Bekor qilish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Undo&quot;
+            /// </summary>
+            public const string MapUndoZone = "Map_UndoZone";
 
             /// <summary>
             /// Key: <c>Map_View3D</c><br/>
@@ -22093,6 +22509,14 @@ namespace Assets.Constants
             public const string MapWhereToEat = "Map_WhereToEat";
 
             /// <summary>
+            /// Key: <c>Map_ZoneColor</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Цвет зоны&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Hudud rangi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Zone color&quot;
+            /// </summary>
+            public const string MapZoneColor = "Map_ZoneColor";
+
+            /// <summary>
             /// Key: <c>Map_ZoneNotSet</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Зона не задана&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;Hudud belgilanmagan&quot;<br/>
@@ -22107,6 +22531,22 @@ namespace Assets.Constants
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Configured zones: {0} ({1} points)&quot;
             /// </summary>
             public const string MapZonesConfigured = "Map_ZonesConfigured";
+
+            /// <summary>
+            /// Key: <c>Map_ZoneToolsAria</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Инструменты зоны&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Hudud vositalari&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Zone tools&quot;
+            /// </summary>
+            public const string MapZoneToolsAria = "Map_ZoneToolsAria";
+
+            /// <summary>
+            /// Key: <c>Map_ZoneUndefined</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Зона не задана&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Hudud belgilanmagan&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Zone not set&quot;
+            /// </summary>
+            public const string MapZoneUndefined = "Map_ZoneUndefined";
 
             /// <summary>
             /// Key: <c>Map_ZoomIn</c><br/>
@@ -22189,6 +22629,14 @@ namespace Assets.Constants
             public const string ModeWalk = "Map_ModeWalk";
 
             /// <summary>
+            /// Key: <c>Map_MultipleZonesSummary</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Зон: {0} ({1} точек)&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Hududlar: {0} ({1} nuqta)&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Zones: {0} ({1} points)&quot;
+            /// </summary>
+            public const string MultipleZonesSummary = "Map_MultipleZonesSummary";
+
+            /// <summary>
             /// Key: <c>Map_MyLocation</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Мое местоположение&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;Mening joylashuvim&quot;<br/>
@@ -22269,6 +22717,14 @@ namespace Assets.Constants
             public const string PointText = "Map_Point";
 
             /// <summary>
+            /// Key: <c>Map_PolygonDrawHint</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Клик — вершина • Двойной клик — завершить • Esc — отмена&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Bosish — nuqta • Ikki marta bosish — yakunlash • Esc — bekor&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Click — vertex • Double-click — finish • Esc — cancel&quot;
+            /// </summary>
+            public const string PolygonDrawHint = "Map_PolygonDrawHint";
+
+            /// <summary>
             /// Key: <c>Map_PolygonNotSet</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Полигон не задан&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;Poligon belgilanmagan&quot;<br/>
@@ -22291,6 +22747,14 @@ namespace Assets.Constants
             /// &#x1F1EC;&#x1F1E7; EN: &quot;polygon&quot;
             /// </summary>
             public const string PolygonSingle = "Map_PolygonSingle";
+
+            /// <summary>
+            /// Key: <c>Map_PolygonSummary</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Полигон: {0} точек&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ko&amp;apos;pburchak: {0} nuqta&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Polygon: {0} points&quot;
+            /// </summary>
+            public const string PolygonSummary = "Map_PolygonSummary";
 
             /// <summary>
             /// Key: <c>Map_PolygonUndefined</c><br/>
@@ -22347,6 +22811,22 @@ namespace Assets.Constants
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Route Type&quot;
             /// </summary>
             public const string RouteType = "Map_RouteType";
+
+            /// <summary>
+            /// Key: <c>Map_Ruler</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Линейка&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Masofani o'lchash&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Measure Distance&quot;
+            /// </summary>
+            public const string Ruler = "Map_Ruler";
+
+            /// <summary>
+            /// Key: <c>Map_SatelliteView</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Спутник&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Sun'iy yo'ldosh&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Satellite Layer&quot;
+            /// </summary>
+            public const string SatelliteView = "Map_SatelliteView";
 
             /// <summary>
             /// Key: <c>Map_SearchingNearby</c><br/>
@@ -22461,12 +22941,36 @@ namespace Assets.Constants
             public const string To = "Map_To";
 
             /// <summary>
+            /// Key: <c>Map_ToggleGrid</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Сетка на карте&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Xaritadagi panjara&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Map grid&quot;
+            /// </summary>
+            public const string ToggleGrid = "Map_ToggleGrid";
+
+            /// <summary>
+            /// Key: <c>Map_ToggleSnap</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Прилипание (магнит)&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yopishish (magnit)&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Snap (magnet)&quot;
+            /// </summary>
+            public const string ToggleSnap = "Map_ToggleSnap";
+
+            /// <summary>
             /// Key: <c>Map_ToRoute</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;В маршрут&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yo&amp;apos;nalishga&quot;<br/>
             /// &#x1F1EC;&#x1F1E7; EN: &quot;To Route&quot;
             /// </summary>
             public const string ToRoute = "Map_ToRoute";
+
+            /// <summary>
+            /// Key: <c>Map_UndoZone</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Отменить&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Bekor qilish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Undo&quot;
+            /// </summary>
+            public const string UndoZone = "Map_UndoZone";
 
             /// <summary>
             /// Key: <c>Map_View3D</c><br/>
@@ -22493,6 +22997,14 @@ namespace Assets.Constants
             public const string WhereToEat = "Map_WhereToEat";
 
             /// <summary>
+            /// Key: <c>Map_ZoneColor</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Цвет зоны&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Hudud rangi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Zone color&quot;
+            /// </summary>
+            public const string ZoneColor = "Map_ZoneColor";
+
+            /// <summary>
             /// Key: <c>Map_ZoneNotSet</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Зона не задана&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;Hudud belgilanmagan&quot;<br/>
@@ -22507,6 +23019,22 @@ namespace Assets.Constants
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Configured zones: {0} ({1} points)&quot;
             /// </summary>
             public const string ZonesConfigured = "Map_ZonesConfigured";
+
+            /// <summary>
+            /// Key: <c>Map_ZoneToolsAria</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Инструменты зоны&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Hudud vositalari&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Zone tools&quot;
+            /// </summary>
+            public const string ZoneToolsAria = "Map_ZoneToolsAria";
+
+            /// <summary>
+            /// Key: <c>Map_ZoneUndefined</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Зона не задана&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Hudud belgilanmagan&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Zone not set&quot;
+            /// </summary>
+            public const string ZoneUndefined = "Map_ZoneUndefined";
 
             /// <summary>
             /// Key: <c>Map_ZoomIn</c><br/>
@@ -47888,6 +48416,14 @@ namespace Assets.Constants
         public const string Map_ActiveSingleZone = "Map_ActiveSingleZone";
 
         /// <summary>
+        /// Key: <c>Map_AddCircle</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Добавить окружность&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Aylana qo&amp;apos;shish&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Add circle&quot;
+        /// </summary>
+        public const string Map_AddCircle = "Map_AddCircle";
+
+        /// <summary>
         /// Key: <c>Map_AddPoint</c><br/>
         /// &#x1F1F7;&#x1F1FA; RU: &quot;Добавить точку&quot;<br/>
         /// &#x1F1FA;&#x1F1FF; UZ: &quot;Nuqta qo'shish&quot;<br/>
@@ -47918,6 +48454,14 @@ namespace Assets.Constants
         /// &#x1F1EC;&#x1F1E7; EN: &quot;Address / Point&quot;
         /// </summary>
         public const string Map_AddressOrPoint = "Map_AddressOrPoint";
+
+        /// <summary>
+        /// Key: <c>Map_AddRing</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Добавить кольцо&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Halqa qo&amp;apos;shish&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Add ring&quot;
+        /// </summary>
+        public const string Map_AddRing = "Map_AddRing";
 
         /// <summary>
         /// Key: <c>Map_AddToRoute</c><br/>
@@ -47960,6 +48504,14 @@ namespace Assets.Constants
         public const string Map_BuildRouteAction = "Map_BuildRouteAction";
 
         /// <summary>
+        /// Key: <c>Map_CenterOnObject</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Центрировать по объекту&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Obyekt markaziga keltirish&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Center on object&quot;
+        /// </summary>
+        public const string Map_CenterOnObject = "Map_CenterOnObject";
+
+        /// <summary>
         /// Key: <c>Map_ChangeOnMap</c><br/>
         /// &#x1F1F7;&#x1F1FA; RU: &quot;Изменить на карте&quot;<br/>
         /// &#x1F1FA;&#x1F1FF; UZ: &quot;Xaritada o'zgartirish&quot;<br/>
@@ -47968,12 +48520,28 @@ namespace Assets.Constants
         public const string Map_ChangeOnMap = "Map_ChangeOnMap";
 
         /// <summary>
+        /// Key: <c>Map_CircleSummary</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Окружность ({0} точек)&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Aylana ({0} nuqta)&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Circle ({0} points)&quot;
+        /// </summary>
+        public const string Map_CircleSummary = "Map_CircleSummary";
+
+        /// <summary>
         /// Key: <c>Map_ClearAddress</c><br/>
         /// &#x1F1F7;&#x1F1FA; RU: &quot;Очистить адрес&quot;<br/>
         /// &#x1F1FA;&#x1F1FF; UZ: &quot;Manzilni tozalash&quot;<br/>
         /// &#x1F1EC;&#x1F1E7; EN: &quot;Clear Address&quot;
         /// </summary>
         public const string Map_ClearAddress = "Map_ClearAddress";
+
+        /// <summary>
+        /// Key: <c>Map_ClearAllZones</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Очистить все зоны&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Barcha hududlarni tozalash&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Clear all zones&quot;
+        /// </summary>
+        public const string Map_ClearAllZones = "Map_ClearAllZones";
 
         /// <summary>
         /// Key: <c>Map_ClickMapToSetZone</c><br/>
@@ -48000,6 +48568,14 @@ namespace Assets.Constants
         public const string Map_Collapse = "Map_Collapse";
 
         /// <summary>
+        /// Key: <c>Map_ColorPalette</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Палитра цвета&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ranglar palitrasi&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Color palette&quot;
+        /// </summary>
+        public const string Map_ColorPalette = "Map_ColorPalette";
+
+        /// <summary>
         /// Key: <c>Map_Coordinates</c><br/>
         /// &#x1F1F7;&#x1F1FA; RU: &quot;Координаты&quot;<br/>
         /// &#x1F1FA;&#x1F1FF; UZ: &quot;Koordinatalar&quot;<br/>
@@ -48008,12 +48584,36 @@ namespace Assets.Constants
         public const string Map_Coordinates = "Map_Coordinates";
 
         /// <summary>
+        /// Key: <c>Map_CopyAddress</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Копировать адрес&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Manzilni nusxalash&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Copy Address&quot;
+        /// </summary>
+        public const string Map_CopyAddress = "Map_CopyAddress";
+
+        /// <summary>
+        /// Key: <c>Map_CustomColor</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Произвольный цвет&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ixtiyoriy rang&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Custom color&quot;
+        /// </summary>
+        public const string Map_CustomColor = "Map_CustomColor";
+
+        /// <summary>
         /// Key: <c>Map_DeletePoint</c><br/>
         /// &#x1F1F7;&#x1F1FA; RU: &quot;Удалить точку&quot;<br/>
         /// &#x1F1FA;&#x1F1FF; UZ: &quot;Nuqtani o'chirish&quot;<br/>
         /// &#x1F1EC;&#x1F1E7; EN: &quot;Delete Waypoint&quot;
         /// </summary>
         public const string Map_DeletePoint = "Map_DeletePoint";
+
+        /// <summary>
+        /// Key: <c>Map_DeleteSelectedZone</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Удалить выбранную зону&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Tanlangan hududni o&amp;apos;chirish&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Delete selected zone&quot;
+        /// </summary>
+        public const string Map_DeleteSelectedZone = "Map_DeleteSelectedZone";
 
         /// <summary>
         /// Key: <c>Map_DeleteZone</c><br/>
@@ -48030,6 +48630,14 @@ namespace Assets.Constants
         /// &#x1F1EC;&#x1F1E7; EN: &quot;Description&quot;
         /// </summary>
         public const string Map_Description = "Map_Description";
+
+        /// <summary>
+        /// Key: <c>Map_DrawPolygon</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Нарисовать полигон&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ko&amp;apos;pburchak chizish&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Draw polygon&quot;
+        /// </summary>
+        public const string Map_DrawPolygon = "Map_DrawPolygon";
 
         /// <summary>
         /// Key: <c>Map_EditOnMap</c><br/>
@@ -48120,6 +48728,14 @@ namespace Assets.Constants
         public const string Map_KmPerHour = "Map_KmPerHour";
 
         /// <summary>
+        /// Key: <c>Map_KmUnit</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;км&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;km&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;km&quot;
+        /// </summary>
+        public const string Map_KmUnit = "Map_KmUnit";
+
+        /// <summary>
         /// Key: <c>Map_LoadingRoute</c><br/>
         /// &#x1F1F7;&#x1F1FA; RU: &quot;Загрузка маршрута...&quot;<br/>
         /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yo'nalish yuklanmoqda...&quot;<br/>
@@ -48198,6 +48814,14 @@ namespace Assets.Constants
         /// &#x1F1EC;&#x1F1E7; EN: &quot;Walking&quot;
         /// </summary>
         public const string Map_ModeWalk = "Map_ModeWalk";
+
+        /// <summary>
+        /// Key: <c>Map_MultipleZonesSummary</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Зон: {0} ({1} точек)&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Hududlar: {0} ({1} nuqta)&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Zones: {0} ({1} points)&quot;
+        /// </summary>
+        public const string Map_MultipleZonesSummary = "Map_MultipleZonesSummary";
 
         /// <summary>
         /// Key: <c>Map_MyLocation</c><br/>
@@ -48280,6 +48904,14 @@ namespace Assets.Constants
         public const string Map_PointsCount = "Map_PointsCount";
 
         /// <summary>
+        /// Key: <c>Map_PolygonDrawHint</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Клик — вершина • Двойной клик — завершить • Esc — отмена&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Bosish — nuqta • Ikki marta bosish — yakunlash • Esc — bekor&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Click — vertex • Double-click — finish • Esc — cancel&quot;
+        /// </summary>
+        public const string Map_PolygonDrawHint = "Map_PolygonDrawHint";
+
+        /// <summary>
         /// Key: <c>Map_PolygonNotSet</c><br/>
         /// &#x1F1F7;&#x1F1FA; RU: &quot;Полигон не задан&quot;<br/>
         /// &#x1F1FA;&#x1F1FF; UZ: &quot;Poligon belgilanmagan&quot;<br/>
@@ -48302,6 +48934,14 @@ namespace Assets.Constants
         /// &#x1F1EC;&#x1F1E7; EN: &quot;polygon&quot;
         /// </summary>
         public const string Map_PolygonSingle = "Map_PolygonSingle";
+
+        /// <summary>
+        /// Key: <c>Map_PolygonSummary</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Полигон: {0} точек&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ko&amp;apos;pburchak: {0} nuqta&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Polygon: {0} points&quot;
+        /// </summary>
+        public const string Map_PolygonSummary = "Map_PolygonSummary";
 
         /// <summary>
         /// Key: <c>Map_PolygonUndefined</c><br/>
@@ -48358,6 +48998,22 @@ namespace Assets.Constants
         /// &#x1F1EC;&#x1F1E7; EN: &quot;Route Type&quot;
         /// </summary>
         public const string Map_RouteType = "Map_RouteType";
+
+        /// <summary>
+        /// Key: <c>Map_Ruler</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Линейка&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Masofani o'lchash&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Measure Distance&quot;
+        /// </summary>
+        public const string Map_Ruler = "Map_Ruler";
+
+        /// <summary>
+        /// Key: <c>Map_SatelliteView</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Спутник&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Sun'iy yo'ldosh&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Satellite Layer&quot;
+        /// </summary>
+        public const string Map_SatelliteView = "Map_SatelliteView";
 
         /// <summary>
         /// Key: <c>Map_SearchingNearby</c><br/>
@@ -48472,12 +49128,36 @@ namespace Assets.Constants
         public const string Map_To = "Map_To";
 
         /// <summary>
+        /// Key: <c>Map_ToggleGrid</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Сетка на карте&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Xaritadagi panjara&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Map grid&quot;
+        /// </summary>
+        public const string Map_ToggleGrid = "Map_ToggleGrid";
+
+        /// <summary>
+        /// Key: <c>Map_ToggleSnap</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Прилипание (магнит)&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yopishish (magnit)&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Snap (magnet)&quot;
+        /// </summary>
+        public const string Map_ToggleSnap = "Map_ToggleSnap";
+
+        /// <summary>
         /// Key: <c>Map_ToRoute</c><br/>
         /// &#x1F1F7;&#x1F1FA; RU: &quot;В маршрут&quot;<br/>
         /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yo&amp;apos;nalishga&quot;<br/>
         /// &#x1F1EC;&#x1F1E7; EN: &quot;To Route&quot;
         /// </summary>
         public const string Map_ToRoute = "Map_ToRoute";
+
+        /// <summary>
+        /// Key: <c>Map_UndoZone</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Отменить&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Bekor qilish&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Undo&quot;
+        /// </summary>
+        public const string Map_UndoZone = "Map_UndoZone";
 
         /// <summary>
         /// Key: <c>Map_View3D</c><br/>
@@ -48504,6 +49184,14 @@ namespace Assets.Constants
         public const string Map_WhereToEat = "Map_WhereToEat";
 
         /// <summary>
+        /// Key: <c>Map_ZoneColor</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Цвет зоны&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Hudud rangi&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Zone color&quot;
+        /// </summary>
+        public const string Map_ZoneColor = "Map_ZoneColor";
+
+        /// <summary>
         /// Key: <c>Map_ZoneNotSet</c><br/>
         /// &#x1F1F7;&#x1F1FA; RU: &quot;Зона не задана&quot;<br/>
         /// &#x1F1FA;&#x1F1FF; UZ: &quot;Hudud belgilanmagan&quot;<br/>
@@ -48518,6 +49206,22 @@ namespace Assets.Constants
         /// &#x1F1EC;&#x1F1E7; EN: &quot;Configured zones: {0} ({1} points)&quot;
         /// </summary>
         public const string Map_ZonesConfigured = "Map_ZonesConfigured";
+
+        /// <summary>
+        /// Key: <c>Map_ZoneToolsAria</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Инструменты зоны&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Hudud vositalari&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Zone tools&quot;
+        /// </summary>
+        public const string Map_ZoneToolsAria = "Map_ZoneToolsAria";
+
+        /// <summary>
+        /// Key: <c>Map_ZoneUndefined</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Зона не задана&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Hudud belgilanmagan&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Zone not set&quot;
+        /// </summary>
+        public const string Map_ZoneUndefined = "Map_ZoneUndefined";
 
         /// <summary>
         /// Key: <c>Map_ZoomIn</c><br/>
@@ -48560,6 +49264,14 @@ namespace Assets.Constants
         public const string MapActiveSingleZone = "Map_ActiveSingleZone";
 
         /// <summary>
+        /// Key: <c>Map_AddCircle</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Добавить окружность&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Aylana qo&amp;apos;shish&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Add circle&quot;
+        /// </summary>
+        public const string MapAddCircle = "Map_AddCircle";
+
+        /// <summary>
         /// Key: <c>Map_AddPoint</c><br/>
         /// &#x1F1F7;&#x1F1FA; RU: &quot;Добавить точку&quot;<br/>
         /// &#x1F1FA;&#x1F1FF; UZ: &quot;Nuqta qo'shish&quot;<br/>
@@ -48590,6 +49302,14 @@ namespace Assets.Constants
         /// &#x1F1EC;&#x1F1E7; EN: &quot;Address / Point&quot;
         /// </summary>
         public const string MapAddressOrPoint = "Map_AddressOrPoint";
+
+        /// <summary>
+        /// Key: <c>Map_AddRing</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Добавить кольцо&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Halqa qo&amp;apos;shish&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Add ring&quot;
+        /// </summary>
+        public const string MapAddRing = "Map_AddRing";
 
         /// <summary>
         /// Key: <c>Map_AddToRoute</c><br/>
@@ -48632,6 +49352,14 @@ namespace Assets.Constants
         public const string MapBuildRouteAction = "Map_BuildRouteAction";
 
         /// <summary>
+        /// Key: <c>Map_CenterOnObject</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Центрировать по объекту&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Obyekt markaziga keltirish&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Center on object&quot;
+        /// </summary>
+        public const string MapCenterOnObject = "Map_CenterOnObject";
+
+        /// <summary>
         /// Key: <c>Map_ChangeOnMap</c><br/>
         /// &#x1F1F7;&#x1F1FA; RU: &quot;Изменить на карте&quot;<br/>
         /// &#x1F1FA;&#x1F1FF; UZ: &quot;Xaritada o'zgartirish&quot;<br/>
@@ -48640,12 +49368,28 @@ namespace Assets.Constants
         public const string MapChangeOnMap = "Map_ChangeOnMap";
 
         /// <summary>
+        /// Key: <c>Map_CircleSummary</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Окружность ({0} точек)&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Aylana ({0} nuqta)&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Circle ({0} points)&quot;
+        /// </summary>
+        public const string MapCircleSummary = "Map_CircleSummary";
+
+        /// <summary>
         /// Key: <c>Map_ClearAddress</c><br/>
         /// &#x1F1F7;&#x1F1FA; RU: &quot;Очистить адрес&quot;<br/>
         /// &#x1F1FA;&#x1F1FF; UZ: &quot;Manzilni tozalash&quot;<br/>
         /// &#x1F1EC;&#x1F1E7; EN: &quot;Clear Address&quot;
         /// </summary>
         public const string MapClearAddress = "Map_ClearAddress";
+
+        /// <summary>
+        /// Key: <c>Map_ClearAllZones</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Очистить все зоны&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Barcha hududlarni tozalash&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Clear all zones&quot;
+        /// </summary>
+        public const string MapClearAllZones = "Map_ClearAllZones";
 
         /// <summary>
         /// Key: <c>Map_ClickMapToSetZone</c><br/>
@@ -48672,6 +49416,14 @@ namespace Assets.Constants
         public const string MapCollapse = "Map_Collapse";
 
         /// <summary>
+        /// Key: <c>Map_ColorPalette</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Палитра цвета&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ranglar palitrasi&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Color palette&quot;
+        /// </summary>
+        public const string MapColorPalette = "Map_ColorPalette";
+
+        /// <summary>
         /// Key: <c>Map_Coordinates</c><br/>
         /// &#x1F1F7;&#x1F1FA; RU: &quot;Координаты&quot;<br/>
         /// &#x1F1FA;&#x1F1FF; UZ: &quot;Koordinatalar&quot;<br/>
@@ -48680,12 +49432,36 @@ namespace Assets.Constants
         public const string MapCoordinates = "Map_Coordinates";
 
         /// <summary>
+        /// Key: <c>Map_CopyAddress</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Копировать адрес&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Manzilni nusxalash&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Copy Address&quot;
+        /// </summary>
+        public const string MapCopyAddress = "Map_CopyAddress";
+
+        /// <summary>
+        /// Key: <c>Map_CustomColor</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Произвольный цвет&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ixtiyoriy rang&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Custom color&quot;
+        /// </summary>
+        public const string MapCustomColor = "Map_CustomColor";
+
+        /// <summary>
         /// Key: <c>Map_DeletePoint</c><br/>
         /// &#x1F1F7;&#x1F1FA; RU: &quot;Удалить точку&quot;<br/>
         /// &#x1F1FA;&#x1F1FF; UZ: &quot;Nuqtani o'chirish&quot;<br/>
         /// &#x1F1EC;&#x1F1E7; EN: &quot;Delete Waypoint&quot;
         /// </summary>
         public const string MapDeletePoint = "Map_DeletePoint";
+
+        /// <summary>
+        /// Key: <c>Map_DeleteSelectedZone</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Удалить выбранную зону&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Tanlangan hududni o&amp;apos;chirish&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Delete selected zone&quot;
+        /// </summary>
+        public const string MapDeleteSelectedZone = "Map_DeleteSelectedZone";
 
         /// <summary>
         /// Key: <c>Map_DeleteZone</c><br/>
@@ -48702,6 +49478,14 @@ namespace Assets.Constants
         /// &#x1F1EC;&#x1F1E7; EN: &quot;Description&quot;
         /// </summary>
         public const string MapDescription = "Map_Description";
+
+        /// <summary>
+        /// Key: <c>Map_DrawPolygon</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Нарисовать полигон&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ko&amp;apos;pburchak chizish&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Draw polygon&quot;
+        /// </summary>
+        public const string MapDrawPolygon = "Map_DrawPolygon";
 
         /// <summary>
         /// Key: <c>Map_EditOnMap</c><br/>
@@ -48792,6 +49576,14 @@ namespace Assets.Constants
         public const string MapKmPerHour = "Map_KmPerHour";
 
         /// <summary>
+        /// Key: <c>Map_KmUnit</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;км&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;km&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;km&quot;
+        /// </summary>
+        public const string MapKmUnit = "Map_KmUnit";
+
+        /// <summary>
         /// Key: <c>Map_LoadingRoute</c><br/>
         /// &#x1F1F7;&#x1F1FA; RU: &quot;Загрузка маршрута...&quot;<br/>
         /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yo'nalish yuklanmoqda...&quot;<br/>
@@ -48870,6 +49662,14 @@ namespace Assets.Constants
         /// &#x1F1EC;&#x1F1E7; EN: &quot;Walking&quot;
         /// </summary>
         public const string MapModeWalk = "Map_ModeWalk";
+
+        /// <summary>
+        /// Key: <c>Map_MultipleZonesSummary</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Зон: {0} ({1} точек)&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Hududlar: {0} ({1} nuqta)&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Zones: {0} ({1} points)&quot;
+        /// </summary>
+        public const string MapMultipleZonesSummary = "Map_MultipleZonesSummary";
 
         /// <summary>
         /// Key: <c>Map_MyLocation</c><br/>
@@ -48952,6 +49752,14 @@ namespace Assets.Constants
         public const string MapPointsCount = "Map_PointsCount";
 
         /// <summary>
+        /// Key: <c>Map_PolygonDrawHint</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Клик — вершина • Двойной клик — завершить • Esc — отмена&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Bosish — nuqta • Ikki marta bosish — yakunlash • Esc — bekor&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Click — vertex • Double-click — finish • Esc — cancel&quot;
+        /// </summary>
+        public const string MapPolygonDrawHint = "Map_PolygonDrawHint";
+
+        /// <summary>
         /// Key: <c>Map_PolygonNotSet</c><br/>
         /// &#x1F1F7;&#x1F1FA; RU: &quot;Полигон не задан&quot;<br/>
         /// &#x1F1FA;&#x1F1FF; UZ: &quot;Poligon belgilanmagan&quot;<br/>
@@ -48974,6 +49782,14 @@ namespace Assets.Constants
         /// &#x1F1EC;&#x1F1E7; EN: &quot;polygon&quot;
         /// </summary>
         public const string MapPolygonSingle = "Map_PolygonSingle";
+
+        /// <summary>
+        /// Key: <c>Map_PolygonSummary</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Полигон: {0} точек&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ko&amp;apos;pburchak: {0} nuqta&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Polygon: {0} points&quot;
+        /// </summary>
+        public const string MapPolygonSummary = "Map_PolygonSummary";
 
         /// <summary>
         /// Key: <c>Map_PolygonUndefined</c><br/>
@@ -49030,6 +49846,22 @@ namespace Assets.Constants
         /// &#x1F1EC;&#x1F1E7; EN: &quot;Route Type&quot;
         /// </summary>
         public const string MapRouteType = "Map_RouteType";
+
+        /// <summary>
+        /// Key: <c>Map_Ruler</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Линейка&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Masofani o'lchash&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Measure Distance&quot;
+        /// </summary>
+        public const string MapRuler = "Map_Ruler";
+
+        /// <summary>
+        /// Key: <c>Map_SatelliteView</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Спутник&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Sun'iy yo'ldosh&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Satellite Layer&quot;
+        /// </summary>
+        public const string MapSatelliteView = "Map_SatelliteView";
 
         /// <summary>
         /// Key: <c>Map_SearchingNearby</c><br/>
@@ -49152,12 +49984,36 @@ namespace Assets.Constants
         public const string MapTo = "Map_To";
 
         /// <summary>
+        /// Key: <c>Map_ToggleGrid</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Сетка на карте&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Xaritadagi panjara&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Map grid&quot;
+        /// </summary>
+        public const string MapToggleGrid = "Map_ToggleGrid";
+
+        /// <summary>
+        /// Key: <c>Map_ToggleSnap</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Прилипание (магнит)&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yopishish (magnit)&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Snap (magnet)&quot;
+        /// </summary>
+        public const string MapToggleSnap = "Map_ToggleSnap";
+
+        /// <summary>
         /// Key: <c>Map_ToRoute</c><br/>
         /// &#x1F1F7;&#x1F1FA; RU: &quot;В маршрут&quot;<br/>
         /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yo&amp;apos;nalishga&quot;<br/>
         /// &#x1F1EC;&#x1F1E7; EN: &quot;To Route&quot;
         /// </summary>
         public const string MapToRoute = "Map_ToRoute";
+
+        /// <summary>
+        /// Key: <c>Map_UndoZone</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Отменить&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Bekor qilish&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Undo&quot;
+        /// </summary>
+        public const string MapUndoZone = "Map_UndoZone";
 
         /// <summary>
         /// Key: <c>Map_View3D</c><br/>
@@ -49184,6 +50040,14 @@ namespace Assets.Constants
         public const string MapWhereToEat = "Map_WhereToEat";
 
         /// <summary>
+        /// Key: <c>Map_ZoneColor</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Цвет зоны&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Hudud rangi&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Zone color&quot;
+        /// </summary>
+        public const string MapZoneColor = "Map_ZoneColor";
+
+        /// <summary>
         /// Key: <c>Map_ZoneNotSet</c><br/>
         /// &#x1F1F7;&#x1F1FA; RU: &quot;Зона не задана&quot;<br/>
         /// &#x1F1FA;&#x1F1FF; UZ: &quot;Hudud belgilanmagan&quot;<br/>
@@ -49198,6 +50062,22 @@ namespace Assets.Constants
         /// &#x1F1EC;&#x1F1E7; EN: &quot;Configured zones: {0} ({1} points)&quot;
         /// </summary>
         public const string MapZonesConfigured = "Map_ZonesConfigured";
+
+        /// <summary>
+        /// Key: <c>Map_ZoneToolsAria</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Инструменты зоны&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Hudud vositalari&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Zone tools&quot;
+        /// </summary>
+        public const string MapZoneToolsAria = "Map_ZoneToolsAria";
+
+        /// <summary>
+        /// Key: <c>Map_ZoneUndefined</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Зона не задана&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Hudud belgilanmagan&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Zone not set&quot;
+        /// </summary>
+        public const string MapZoneUndefined = "Map_ZoneUndefined";
 
         /// <summary>
         /// Key: <c>Map_ZoomIn</c><br/>

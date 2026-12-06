@@ -39,7 +39,7 @@ main[map]>section>aside {
     right: 16px;
     bottom: max(24px, env(safe-area-inset-bottom, 24px));
     z-index: var(--md-sys-z-sticky);
-    gap: var(--md-sys-spacing-3);
+    gap: var(--md-sys-spacing-2);
     justify-items: center;
     pointer-events: auto;
     padding: 0;
@@ -55,7 +55,7 @@ main[map]>section>aside>nav:first-of-type {
 
 main[map]>section>aside>nav:last-of-type {
     grid-auto-flow: row;
-    gap: var(--md-sys-spacing-2);
+    gap: 0;
     align-items: center;
     justify-items: center;
     border-radius: var(--md-sys-shape-corner-full);
@@ -170,11 +170,10 @@ section[route-mode]>header {
 }
 
 section[route-mode]>nav {
-    grid-auto-flow: column;
-    grid-auto-columns: max-content;
-    gap: var(--md-sys-spacing-2);
-    overflow-x: auto;
-    scrollbar-width: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(38px, max-content));
+    gap: var(--md-sys-spacing-1);
+    align-items: center;
 }
 
 section[route-mode]>fieldset {
@@ -195,15 +194,34 @@ section[route-mode]>fieldset>ol>li {
     align-items: center;
 }
 
+section[route-mode]>fieldset>menu {
+    display: grid;
+    grid-auto-flow: row;
+    gap: var(--md-sys-spacing-1);
+    align-self: center;
+    padding: 0;
+}
+
 section[route-mode]>menu {
+    display: grid;
+    grid-auto-flow: row;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: var(--md-sys-spacing-2);
     padding: 0;
 }
 
+section[route-mode]>menu>* {
+    min-width: 0;
+    width: 100%;
+}
+
+section[route-mode]>menu>:first-child {
+    grid-column: 1 / -1;
+}
+
 /* --- Place Details Inside Controls Panel --- */
 article[place-details] {
-    gap: var(--md-sys-spacing-4);
+    gap: var(--md-sys-spacing-3);
     padding: var(--md-sys-spacing-2) 0;
     background: transparent;
 }
@@ -222,12 +240,20 @@ article[place-details]>section {
     align-items: center;
 }
 
+article[place-details]>section:has(> md-icon-button) {
+    grid-template-columns: auto minmax(0, 1fr) auto;
+}
+
 article[place-details]>menu {
     display: grid;
     grid-auto-flow: row;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
     gap: var(--md-sys-spacing-2);
     padding: 0;
+}
+
+article[place-details]>menu>:first-child {
+    grid-column: 1 / -1;
 }
 
 article[place-details]>menu>* {
@@ -259,12 +285,8 @@ aside>md-dialog[map-controls]>section[slot="content"]>search[search-mode]>header
 }
 
 aside>md-dialog[map-controls]>section[slot="content"]>search[search-mode]>nav {
-    grid-auto-flow: column;
-    grid-auto-columns: max-content;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: var(--md-sys-spacing-2);
-    overflow-x: auto;
-    padding-bottom: var(--md-sys-spacing-1);
-    scrollbar-width: none;
 }
 
 aside>md-dialog[map-controls][expanded]>section[slot="content"]>search[search-mode]>header {
@@ -309,7 +331,29 @@ main[map]:has(> article[navigator]) > section > aside {
 }
 
 @media screen and (min-width: 840px) {
-aside > md-dialog[map-controls]:not([expanded]) > section[slot="content"] > search[search-mode] > :not(header) {
+aside > md-dialog[map-controls] {
+        width: clamp(380px, 30vw, 430px);
+        max-width: 430px;
+    }
+
+aside > md-dialog[map-controls]:not([expanded]) > section[slot="content"] > search[search-mode] > :not(header, nav, ul) {
         display: none;
     }
+}
+
+figure[map] > aside[ruler-badge] {
+    position: absolute;
+    top: var(--md-sys-spacing-4);
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: var(--md-sys-z-sticky);
+    padding: var(--md-sys-spacing-1) var(--md-sys-spacing-3);
+    border-radius: var(--md-sys-shape-corner-full);
+    background: var(--md-sys-color-surface-container-highest);
+    color: var(--md-sys-color-on-surface);
+    border: 1px solid var(--md-sys-color-outline-variant);
+    box-shadow: var(--md-sys-elevation-level2);
+    font-size: 0.875rem;
+    font-weight: 600;
+    pointer-events: none;
 }

@@ -216,10 +216,31 @@ md-dialog[wide] {
 }
 
 md-dialog>section[map-viewport][slot="content"] {
-    height: 100%;
+    height: calc(min(760px, 100dvh - 24px) - 160px);
+    min-height: 300px;
     max-height: none;
     overflow: hidden;
     padding: 0 var(--md-sys-spacing-6);
+}
+
+md-dialog>nav[zone-tools][slot="content"] {
+    display: grid;
+    grid-auto-flow: column;
+    align-items: center;
+    justify-content: start;
+    gap: var(--md-sys-spacing-2, 8px);
+    padding: var(--md-sys-spacing-2, 8px) var(--md-sys-spacing-6, 24px);
+}
+
+md-dialog>nav[zone-tools][slot="content"] ~ section[map-viewport][slot="content"] {
+    height: calc(min(760px, 100dvh - 24px) - 224px);
+    min-height: 280px;
+}
+
+@media screen and (max-width: 680px) {
+    md-dialog>nav[zone-tools][slot="content"] ~ section[map-viewport][slot="content"] {
+        height: calc(min(760px, 100dvh - 24px) - 272px);
+    }
 }
 
 md-dialog[fullscreen] {

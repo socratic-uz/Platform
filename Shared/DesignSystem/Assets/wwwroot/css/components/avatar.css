@@ -170,6 +170,10 @@ md-dialog[profile]>section[slot="content"] form>section>md-list-item:last-child 
     border-end-end-radius: var(--md-sys-shape-corner-extra-large, 28px);
 }
 
+md-dialog[profile]>section[slot="content"] form>section>details[open] {
+    overflow: visible;
+}
+
 md-dialog[profile]>section[slot="content"] form>section>details[open]>p {
     font-size: var(--md-sys-typescale-body-small-size);
     color: var(--md-sys-color-on-surface-variant);
@@ -228,24 +232,13 @@ md-dialog[profile]>section[slot="content"] form>section>details[open]>md-outline
     display: grid;
 }
 
-md-dialog[profile]>section[slot="content"] form>section>details[open]>md-outlined-text-field {
-    display: grid;
-}
-
-md-dialog[profile]>section[slot="content"] form>section>details[open]>md-outlined-text-field {
-    display: grid;
-}
-
-md-dialog[profile]>section[slot="content"] form>section>details[open]>md-outlined-text-field {
-    display: grid;
-}
-
 md-dialog[profile]>section[slot="content"] form>section>details[open]> :last-child {
     margin-bottom: var(--md-sys-spacing-4);
 }
 
-md-dialog[profile]>section[slot="content"] form>section>details[open]> :last-child {
-    margin-bottom: var(--md-sys-spacing-4);
+md-dialog[profile] section[color-picker-compact]>aside[color-popover] {
+    top: auto;
+    bottom: calc(100% + 6px);
 }
 
 /* В мобильном нижнем баре кнопка аватара не отображается */

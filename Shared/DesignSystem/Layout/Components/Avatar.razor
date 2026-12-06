@@ -215,10 +215,10 @@
 							</fieldset>
 						</details>
 
-						<!--Accent-->
+						<!--Color-->
 						<details open=@(!IsAuthenticated)>
 							<summary>
-								<ListItem type="button" Headline=@l[AccentLabel] StartIcon=@Palette EndIcon=@ArrowDropDown />
+								<ListItem type="button" Headline=@l[PaletteColor] StartIcon=@Palette EndIcon=@ArrowDropDown />
 							</summary>
 
 							<fieldset>
@@ -228,7 +228,7 @@
 										ValueChanged=@OnThemeChanged
 										ValueExpression="() => ThemeString"
 										Options=@ThemeOptions />
-								<ColorPicker Label=@l[PaletteColor] Value=@(color.HasValue ? Shared.Layout.Color.ToHex(color.Value) : "#00ffb3") ValueChanged=@ChangeTheme />
+								<ColorPicker Compact=@true Label=@l[AccentLabel] Value=@(color.HasValue ? Shared.Layout.Color.ToHex(color.Value) : "#00ffb3") ValueChanged=@ChangeTheme />
 							</fieldset>
 						</details>
 					</section>

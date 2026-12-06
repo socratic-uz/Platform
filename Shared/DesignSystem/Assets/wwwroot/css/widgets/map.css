@@ -12,6 +12,131 @@ section[map-viewport] {
     overflow: hidden;
 }
 
+md-dialog > section[map-viewport][slot="content"] {
+    height: calc(min(760px, 100dvh - 24px) - 160px);
+    min-height: 300px;
+}
+
+section[map-viewport] > nav[zone-tools] {
+    position: absolute;
+    left: 16px;
+    bottom: max(16px, env(safe-area-inset-bottom, 16px));
+    z-index: var(--md-sys-z-sticky);
+    overflow: visible !important;
+    display: grid;
+    grid-auto-flow: row;
+    justify-items: center;
+    gap: var(--md-sys-spacing-2);
+    padding: 0;
+    background: transparent;
+    box-shadow: none;
+    pointer-events: auto;
+}
+
+section[map-viewport] > nav[zone-tools] > aside[color-popover] {
+    position: absolute;
+    left: calc(100% + 12px);
+    bottom: 0;
+    z-index: 1200;
+    display: grid;
+    grid-template-columns: repeat(3, 28px);
+    align-items: center;
+    justify-items: center;
+    gap: 8px;
+    padding: 10px;
+    border-radius: var(--md-sys-shape-corner-large, 16px);
+    background: var(--md-sys-color-surface-container-highest);
+    border: 1px solid var(--md-sys-color-outline-variant);
+    box-shadow: var(--md-sys-elevation-level3);
+}
+
+section[map-viewport] > nav[zone-tools] > aside[color-popover] > button[swatch] {
+    width: 28px;
+    height: 28px;
+    min-width: 28px;
+    min-height: 28px;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    border: 2px solid transparent;
+    padding: 0;
+    cursor: pointer;
+    transition: transform 0.12s ease;
+}
+
+section[map-viewport] > nav[zone-tools] > aside[color-popover] > button[swatch][aria-pressed="true"] {
+    border-color: var(--md-sys-color-on-surface);
+    transform: scale(1.14);
+}
+
+section[map-viewport] > nav[zone-tools] > aside[color-popover] > label[custom-color] {
+    position: relative;
+    display: inline-grid;
+    place-items: center;
+    width: 28px;
+    height: 28px;
+    min-width: 28px;
+    min-height: 28px;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    border: 1px dashed var(--md-sys-color-outline);
+    color: var(--md-sys-color-on-surface);
+    cursor: pointer;
+    overflow: hidden;
+}
+
+section[map-viewport] > nav[zone-tools] > aside[color-popover] > label[custom-color] > input[type="color"] {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    width: 100%;
+    height: 100%;
+    cursor: pointer;
+}
+
+md-dialog > p[draw-hint][slot="content"] {
+    position: absolute;
+    left: 50%;
+    bottom: 84px;
+    transform: translateX(-50%);
+    z-index: 25;
+    margin: 0;
+    padding: 6px 14px;
+    border-radius: 999px;
+    background: var(--md-sys-color-inverse-surface);
+    color: var(--md-sys-color-inverse-on-surface);
+    font-size: 0.75rem;
+    font-weight: 500;
+    white-space: nowrap;
+    pointer-events: none;
+    box-shadow: var(--md-sys-elevation-level2);
+}
+
+@media screen and (max-width: 680px) {
+    section[map-viewport] > nav[zone-tools] {
+        top: 16px;
+        left: 16px;
+        right: 16px;
+        bottom: auto;
+        grid-auto-flow: column;
+        justify-content: center;
+        padding: 0;
+        background: transparent;
+        box-shadow: none;
+    }
+
+    section[map-viewport] > nav[zone-tools] > aside[color-popover] {
+        left: 50%;
+        top: calc(100% + 8px);
+        bottom: auto;
+        transform: translateX(-50%);
+    }
+
+    md-dialog > p[draw-hint][slot="content"] {
+        max-width: calc(100% - 32px);
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+}
 section[map-viewport] > figure,
 figure[map] {
     position: absolute;

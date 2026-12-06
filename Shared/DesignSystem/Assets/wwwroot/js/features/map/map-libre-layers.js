@@ -193,8 +193,9 @@ export function applyOverlayVisibility() {
     setLayerVisibility("selected-place-marker", state.showOrganizationsLayer);
     setLayerVisibility("route-casing", state.showRouteLayer);
     setLayerVisibility("route-line", state.showRouteLayer);
-    setLayerVisibility("zone-fill", state.showZoneLayer);
-    setLayerVisibility("zone-line", state.showZoneLayer);
+    const showReadonlyZones = state.showZoneLayer && !state.isPolygonDrawActive;
+    setLayerVisibility("zone-fill", showReadonlyZones);
+    setLayerVisibility("zone-line", showReadonlyZones);
     setLayerVisibility(TRANSPORT_LAYER_ID, state.showTransportLayer);
     setLayerVisibility(TRAFFIC_LAYER_ID, state.showTrafficLayer);
     setLayerVisibility("3d-buildings", true);
@@ -573,14 +574,50 @@ export function ensureSourcesAndLayers() {
             id: "zone-fill",
             type: "fill",
             source: ZONE_SOURCE_ID,
-            paint: { "fill-color": "#f97316", "fill-opacity": 0.34 }
+            layout: {
+                visibility: (state.showZoneLayer && !state.isPolygonDrawActive) ? "visible" : "none"
+            },
+            paint: {
+                "fill-color": [
+                    "coalesce",
+                    ["get", "color"],
+                    [
+                        "match",
+                        ["coalesce", ["get", "zoneIndex"], 0],
+                        0, "#22c55e",
+                        1, "#f97316",
+                        2, "#3b82f6",
+                        3, "#a855f7",
+                        "#f97316"
+                    ]
+                ],
+                "fill-opacity": 0.34
+            }
         });
 
         addLayerIfMissing({
             id: "zone-line",
             type: "line",
             source: ZONE_SOURCE_ID,
-            paint: { "line-color": "#ea580c", "line-width": 4 }
+            layout: {
+                visibility: (state.showZoneLayer && !state.isPolygonDrawActive) ? "visible" : "none"
+            },
+            paint: {
+                "line-color": [
+                    "coalesce",
+                    ["get", "color"],
+                    [
+                        "match",
+                        ["coalesce", ["get", "zoneIndex"], 0],
+                        0, "#16a34a",
+                        1, "#ea580c",
+                        2, "#2563eb",
+                        3, "#9333ea",
+                        "#ea580c"
+                    ]
+                ],
+                "line-width": 4
+            }
         });
 
         addLayerIfMissing({

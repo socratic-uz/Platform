@@ -5002,6 +5002,15 @@
   <data name="Map_View3D" xml:space="preserve">
     <value>3D ko'rinish</value>
   </data>
+  <data name="Map_SatelliteView" xml:space="preserve">
+    <value>Sun'iy yo'ldosh</value>
+  </data>
+  <data name="Map_Ruler" xml:space="preserve">
+    <value>Masofani o'lchash</value>
+  </data>
+  <data name="Map_CopyAddress" xml:space="preserve">
+    <value>Manzilni nusxalash</value>
+  </data>
   <data name="Map_FloorShort" xml:space="preserve">
     <value>Qav.</value>
   </data>
@@ -5399,4 +5408,23 @@
   <data name="Vision_FfmpegAnalysisCancelled" xml:space="preserve"><value>FFmpeg oqim tahlili foydalanuvchi tomonidan bekor qilindi.</value></data>
   <data name="Vision_FfmpegAnalysisStopped" xml:space="preserve"><value>FFmpeg oqim tahlili to‘xtatildi.</value></data>
   <data name="Vision_FfmpegStandaloneDisabled" xml:space="preserve"><value>FFmpegProcessor bo‘lmagan mustaqil rejimda FFmpeg oqim tahlili o‘chirilgan.</value></data>
+  <data name="Map_ZoneToolsAria" xml:space="preserve"><value>Hudud vositalari</value></data>
+  <data name="Map_AddCircle" xml:space="preserve"><value>Aylana qo&apos;shish</value></data>
+  <data name="Map_AddRing" xml:space="preserve"><value>Halqa qo&apos;shish</value></data>
+  <data name="Map_DrawPolygon" xml:space="preserve"><value>Ko&apos;pburchak chizish</value></data>
+  <data name="Map_ToggleGrid" xml:space="preserve"><value>Xaritadagi panjara</value></data>
+  <data name="Map_ToggleSnap" xml:space="preserve"><value>Yopishish (magnit)</value></data>
+  <data name="Map_UndoZone" xml:space="preserve"><value>Bekor qilish</value></data>
+  <data name="Map_CenterOnObject" xml:space="preserve"><value>Obyekt markaziga keltirish</value></data>
+  <data name="Map_DeleteSelectedZone" xml:space="preserve"><value>Tanlangan hududni o&apos;chirish</value></data>
+  <data name="Map_ClearAllZones" xml:space="preserve"><value>Barcha hududlarni tozalash</value></data>
+  <data name="Map_ZoneColor" xml:space="preserve"><value>Hudud rangi</value></data>
+  <data name="Map_ColorPalette" xml:space="preserve"><value>Ranglar palitrasi</value></data>
+  <data name="Map_CustomColor" xml:space="preserve"><value>Ixtiyoriy rang</value></data>
+  <data name="Map_KmUnit" xml:space="preserve"><value>km</value></data>
+  <data name="Map_ZoneUndefined" xml:space="preserve"><value>Hudud belgilanmagan</value></data>
+  <data name="Map_CircleSummary" xml:space="preserve"><value>Aylana ({0} nuqta)</value></data>
+  <data name="Map_PolygonSummary" xml:space="preserve"><value>Ko&apos;pburchak: {0} nuqta</value></data>
+  <data name="Map_MultipleZonesSummary" xml:space="preserve"><value>Hududlar: {0} ({1} nuqta)</value></data>
+  <data name="Map_PolygonDrawHint" xml:space="preserve"><value>Bosish — nuqta • Ikki marta bosish — yakunlash • Esc — bekor</value></data>
 </root>
