@@ -42,7 +42,7 @@
 
 @media (max-width: 599.98px) {
     :root {
-        --md-sys-touch-target-kiosk: 44px;
-        --md-sys-touch-target-min: 44px;
+        --md-sys-touch-target-kiosk: 56px;
+        --md-sys-touch-target-min: 48px;
     }
 }

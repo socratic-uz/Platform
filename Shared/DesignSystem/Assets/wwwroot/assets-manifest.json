@@ -114,12 +114,12 @@
     {
       "url": "_content/Assets/css/foundations/buttons.css",
       "size": 1784,
-      "hash": "sha256-bac8e997c4d9"
+      "hash": "sha256-522a0bc4fd7b"
     },
     {
       "url": "_content/Assets/css/foundations/dialogs.css",
-      "size": 11452,
-      "hash": "sha256-dbf9126ddb41"
+      "size": 11397,
+      "hash": "sha256-96b8ca77833d"
     },
     {
       "url": "_content/Assets/css/foundations/drawer.css",
@@ -238,8 +238,8 @@
     },
     {
       "url": "_content/Assets/css/pages/docs.css",
-      "size": 3590,
-      "hash": "sha256-9e3e761563a1"
+      "size": 3882,
+      "hash": "sha256-eb07f42acb26"
     },
     {
       "url": "_content/Assets/css/pages/help.css",
@@ -248,8 +248,8 @@
     },
     {
       "url": "_content/Assets/css/pages/home.css",
-      "size": 3274,
-      "hash": "sha256-5932e9d5e58a"
+      "size": 3592,
+      "hash": "sha256-78c1763b716a"
     },
     {
       "url": "_content/Assets/css/pages/kiosk.css",
@@ -359,7 +359,7 @@
     {
       "url": "_content/Assets/css/tokens/sizing.css",
       "size": 1735,
-      "hash": "sha256-74ca76239d9f"
+      "hash": "sha256-6383368a667f"
     },
     {
       "url": "_content/Assets/css/tokens/spacing.css",
@@ -853,8 +853,8 @@
     },
     {
       "url": "_content/Assets/js/components/dialog-patch.js",
-      "size": 29806,
-      "hash": "sha256-3bc12deca82e"
+      "size": 29881,
+      "hash": "sha256-354d7577818d"
     },
     {
       "url": "_content/Assets/js/components/material-color-utilities.bundle.js",

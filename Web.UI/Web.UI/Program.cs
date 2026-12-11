@@ -328,7 +328,7 @@ if (app.Environment.IsDevelopment())
         {
             var identity = new System.Security.Claims.ClaimsIdentity(
             [
-                new Claim("OrganizationId", "20240824-0000-0000-0000-000000000001"),
+                new Claim("OrganizationId", "24082024-0000-0000-0000-000000000000"),
                 new Claim("UserId", "9b5273f7-218e-433b-bb39-fb4b1b9bc9cc"),
                 new Claim("RoleId", "6e789daf-3b35-4052-9370-9a67d880e4ce"),
                 new Claim("Permission", "1098654101708")

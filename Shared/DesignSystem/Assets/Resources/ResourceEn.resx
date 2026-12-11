@@ -5427,4 +5427,13 @@
   <data name="Map_PolygonSummary" xml:space="preserve"><value>Polygon: {0} points</value></data>
   <data name="Map_MultipleZonesSummary" xml:space="preserve"><value>Zones: {0} ({1} points)</value></data>
   <data name="Map_PolygonDrawHint" xml:space="preserve"><value>Click — vertex • Double-click — finish • Esc — cancel</value></data>
+  <data name="Home_CategoryFilter" xml:space="preserve"><value>Filter by category</value></data>
+  <data name="Home_FilterRestaurants" xml:space="preserve"><value>Restaurants</value></data>
+  <data name="Home_FilterStores" xml:space="preserve"><value>Stores</value></data>
+  <data name="Home_FilterPharmacies" xml:space="preserve"><value>Pharmacies</value></data>
+  <data name="Home_FilterFlowers" xml:space="preserve"><value>Flowers</value></data>
+  <data name="Home_FilterCosmetics" xml:space="preserve"><value>Cosmetics</value></data>
+  <data name="Home_FilterPets" xml:space="preserve"><value>Pet shops</value></data>
+  <data name="Home_FilterHomeGoods" xml:space="preserve"><value>Home goods</value></data>
+  <data name="Home_FilterKids" xml:space="preserve"><value>Kids</value></data>
 </root>

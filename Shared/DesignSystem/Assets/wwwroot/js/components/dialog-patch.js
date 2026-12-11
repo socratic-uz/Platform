@@ -495,14 +495,14 @@ export function patchDialog() {
                         grid-template-rows: minmax(0, 1fr) !important;
                     }
                     slot[name=content]::slotted(*) {
-                        padding: 16px !important;
+                        padding: var(--md-sys-spacing-4, 16px) !important;
                         min-height: 0 !important;
                         max-height: 100% !important;
                         overflow-y: auto !important;
                         box-sizing: border-box !important;
                     }
                     slot[name=headline]::slotted(*) {
-                        padding: 12px 16px !important;
+                        padding: var(--md-sys-spacing-3, 12px) var(--md-sys-spacing-4, 16px) !important;
                     }
                 `;
                 shadow.appendChild(style);

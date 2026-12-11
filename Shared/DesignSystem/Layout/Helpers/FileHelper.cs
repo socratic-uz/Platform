@@ -59,6 +59,11 @@ namespace Shared.Helpers
 
             var normalized = image.TrimStart('/');
 
+            if (normalized.StartsWith("_content/", StringComparison.OrdinalIgnoreCase))
+            {
+                return $"/{normalized}";
+            }
+
             if (normalized.StartsWith("img/", StringComparison.OrdinalIgnoreCase))
             {
                 return $"{MinIOUrl}/{normalized}";

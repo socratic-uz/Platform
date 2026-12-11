@@ -5427,4 +5427,13 @@
   <data name="Map_PolygonSummary" xml:space="preserve"><value>Ko&apos;pburchak: {0} nuqta</value></data>
   <data name="Map_MultipleZonesSummary" xml:space="preserve"><value>Hududlar: {0} ({1} nuqta)</value></data>
   <data name="Map_PolygonDrawHint" xml:space="preserve"><value>Bosish — nuqta • Ikki marta bosish — yakunlash • Esc — bekor</value></data>
+  <data name="Home_CategoryFilter" xml:space="preserve"><value>Kategoriyalar bo&apos;yicha filtr</value></data>
+  <data name="Home_FilterRestaurants" xml:space="preserve"><value>Restoranlar</value></data>
+  <data name="Home_FilterStores" xml:space="preserve"><value>Do&apos;konlar</value></data>
+  <data name="Home_FilterPharmacies" xml:space="preserve"><value>Dorixonalar</value></data>
+  <data name="Home_FilterFlowers" xml:space="preserve"><value>Gullar</value></data>
+  <data name="Home_FilterCosmetics" xml:space="preserve"><value>Kosmetika</value></data>
+  <data name="Home_FilterPets" xml:space="preserve"><value>Hayvonlar do&apos;konlari</value></data>
+  <data name="Home_FilterHomeGoods" xml:space="preserve"><value>Uy-ro&apos;zg&apos;or</value></data>
+  <data name="Home_FilterKids" xml:space="preserve"><value>Bolalar</value></data>
 </root>

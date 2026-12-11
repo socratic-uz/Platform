@@ -5427,4 +5427,13 @@
   <data name="Map_PolygonSummary" xml:space="preserve"><value>Полигон: {0} точек</value></data>
   <data name="Map_MultipleZonesSummary" xml:space="preserve"><value>Зон: {0} ({1} точек)</value></data>
   <data name="Map_PolygonDrawHint" xml:space="preserve"><value>Клик — вершина • Двойной клик — завершить • Esc — отмена</value></data>
+  <data name="Home_CategoryFilter" xml:space="preserve"><value>Фильтр по категориям</value></data>
+  <data name="Home_FilterRestaurants" xml:space="preserve"><value>Рестораны</value></data>
+  <data name="Home_FilterStores" xml:space="preserve"><value>Магазины</value></data>
+  <data name="Home_FilterPharmacies" xml:space="preserve"><value>Аптеки</value></data>
+  <data name="Home_FilterFlowers" xml:space="preserve"><value>Цветы</value></data>
+  <data name="Home_FilterCosmetics" xml:space="preserve"><value>Косметика</value></data>
+  <data name="Home_FilterPets" xml:space="preserve"><value>Зоомагазины</value></data>
+  <data name="Home_FilterHomeGoods" xml:space="preserve"><value>Для дома</value></data>
+  <data name="Home_FilterKids" xml:space="preserve"><value>Детские</value></data>
 </root>

@@ -31,7 +31,7 @@ md-dialog>[slot="headline"] {
     align-items: center;
     gap: var(--md-sys-spacing-3);
     width: 100%;
-    padding: var(--md-sys-spacing-5, 20px) var(--md-sys-spacing-5, 20px) var(--md-sys-spacing-3, 12px) var(--md-sys-spacing-6, 24px);
+    padding: var(--md-sys-spacing-4, 16px) var(--md-sys-spacing-4, 16px) var(--md-sys-spacing-2, 8px);
 }
 
 md-dialog>header[slot="headline"]>hgroup,
@@ -96,7 +96,7 @@ md-dialog>[slot="content"] {
     display: grid;
     gap: var(--md-sys-spacing-4);
     min-width: 0;
-    padding: var(--md-sys-spacing-4) var(--md-sys-spacing-6);
+    padding: var(--md-sys-spacing-4);
     color: var(--md-dialog-supporting-text-color);
     font-family: var(--md-dialog-supporting-text-font);
     font-size: var(--md-sys-typescale-body-medium-size, 0.875rem);
@@ -185,7 +185,7 @@ md-dialog>[slot="actions"] {
     gap: var(--md-sys-spacing-2);
     justify-content: end;
     align-items: center;
-    padding: var(--md-sys-spacing-3) var(--md-sys-spacing-6) var(--md-sys-spacing-4);
+    padding: var(--md-sys-spacing-3) var(--md-sys-spacing-4) var(--md-sys-spacing-4);
 }
 
 md-dialog>footer[slot="actions"]:has(> p),

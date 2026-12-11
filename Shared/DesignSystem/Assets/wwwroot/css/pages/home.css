@@ -27,12 +27,20 @@ main[home] > h1 {
     color: var(--md-sys-color-on-surface);
 }
 
+main[home] > md-chip-set {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--md-sys-spacing-2);
+}
+
 main[home] > section > a {
     padding: 0;
     gap: 0;
 }
 
 main[home] > section > a > figure {
+    display: grid;
+    place-items: center;
     position: relative;
     width: 100%;
     margin: 0;
@@ -45,6 +53,11 @@ main[home] > section > a > figure > img {
     width: 100%;
     height: 100%;
     object-fit: cover;
+}
+
+main[home] > section > a > figure > md-icon {
+    color: var(--md-sys-color-on-surface-variant);
+    font-size: 48px;
 }
 
 main[home] > section > a > section {

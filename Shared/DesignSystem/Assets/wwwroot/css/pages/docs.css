@@ -113,6 +113,10 @@ main[docs] {
         padding-left: max(0.75rem, env(safe-area-inset-left, 0px));
     }
 
+main[docs] > section {
+        padding: 1rem;
+    }
+
 main[docs] > section > header {
         grid-template-columns: auto minmax(0, 1fr);
         gap: 0.75rem;
@@ -120,5 +124,17 @@ main[docs] > section > header {
         min-height: 56px;
         padding: 0.5rem 1rem;
         background: var(--md-sys-color-surface-container-low);
+    }
+
+main[docs] > section > article {
+        width: 100%;
+        min-width: 0;
+        padding: 1rem;
+    }
+
+main[docs] > section > article > h1 {
+        max-width: 100%;
+        font-size: clamp(1.5rem, 7vw, 2rem);
+        line-height: 1.2;
     }
 }

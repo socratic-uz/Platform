@@ -11,7 +11,7 @@ namespace Assets.Constants
 {
     /// <summary>
     /// Strongly-typed string keys for <see cref="Microsoft.Extensions.Localization.IStringLocalizer"/>.
-    /// Total unique keys: 1853.
+    /// Total unique keys: 1862.
     /// </summary>
     public static class Loc
     {
@@ -471,7 +471,7 @@ namespace Assets.Constants
         }
 
         /// <summary>
-        /// Domain group: Common (588 keys). Use with <c>@using static Assets.Constants.Loc.Common;</c>.
+        /// Domain group: Common (606 keys). Use with <c>@using static Assets.Constants.Loc.Common;</c>.
         /// </summary>
         public static class Common
         {
@@ -1809,12 +1809,84 @@ namespace Assets.Constants
             public const string HeroTerminal = "HeroTerminal";
 
             /// <summary>
+            /// Key: <c>Home_CategoryFilter</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Фильтр по категориям&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Kategoriyalar bo&amp;apos;yicha filtr&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Filter by category&quot;
+            /// </summary>
+            public const string Home_CategoryFilter = "Home_CategoryFilter";
+
+            /// <summary>
             /// Key: <c>Home_DirectorySubtitle</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Выберите заведение для заказа через киоск или бронирования&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;Kiosk yoki bron qilish orqali buyurtma berish uchun muassasani tanlang&quot;<br/>
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Choose a venue to order via kiosk or make a reservation&quot;
             /// </summary>
             public const string Home_DirectorySubtitle = "Home_DirectorySubtitle";
+
+            /// <summary>
+            /// Key: <c>Home_FilterCosmetics</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Косметика&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Kosmetika&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Cosmetics&quot;
+            /// </summary>
+            public const string Home_FilterCosmetics = "Home_FilterCosmetics";
+
+            /// <summary>
+            /// Key: <c>Home_FilterFlowers</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Цветы&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Gullar&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Flowers&quot;
+            /// </summary>
+            public const string Home_FilterFlowers = "Home_FilterFlowers";
+
+            /// <summary>
+            /// Key: <c>Home_FilterHomeGoods</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Для дома&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Uy-ro&amp;apos;zg&amp;apos;or&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Home goods&quot;
+            /// </summary>
+            public const string Home_FilterHomeGoods = "Home_FilterHomeGoods";
+
+            /// <summary>
+            /// Key: <c>Home_FilterKids</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Детские&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Bolalar&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Kids&quot;
+            /// </summary>
+            public const string Home_FilterKids = "Home_FilterKids";
+
+            /// <summary>
+            /// Key: <c>Home_FilterPets</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Зоомагазины&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Hayvonlar do&amp;apos;konlari&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Pet shops&quot;
+            /// </summary>
+            public const string Home_FilterPets = "Home_FilterPets";
+
+            /// <summary>
+            /// Key: <c>Home_FilterPharmacies</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Аптеки&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Dorixonalar&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Pharmacies&quot;
+            /// </summary>
+            public const string Home_FilterPharmacies = "Home_FilterPharmacies";
+
+            /// <summary>
+            /// Key: <c>Home_FilterRestaurants</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Рестораны&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Restoranlar&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Restaurants&quot;
+            /// </summary>
+            public const string Home_FilterRestaurants = "Home_FilterRestaurants";
+
+            /// <summary>
+            /// Key: <c>Home_FilterStores</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Магазины&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Do&amp;apos;konlar&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Stores&quot;
+            /// </summary>
+            public const string Home_FilterStores = "Home_FilterStores";
 
             /// <summary>
             /// Key: <c>Home_LoadingPlayer</c><br/>
@@ -1889,12 +1961,84 @@ namespace Assets.Constants
             public const string Home_SearchNoResultsDesc = "Home_SearchNoResultsDesc";
 
             /// <summary>
+            /// Key: <c>Home_CategoryFilter</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Фильтр по категориям&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Kategoriyalar bo&amp;apos;yicha filtr&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Filter by category&quot;
+            /// </summary>
+            public const string HomeCategoryFilter = "Home_CategoryFilter";
+
+            /// <summary>
             /// Key: <c>Home_DirectorySubtitle</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Выберите заведение для заказа через киоск или бронирования&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;Kiosk yoki bron qilish orqali buyurtma berish uchun muassasani tanlang&quot;<br/>
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Choose a venue to order via kiosk or make a reservation&quot;
             /// </summary>
             public const string HomeDirectorySubtitle = "Home_DirectorySubtitle";
+
+            /// <summary>
+            /// Key: <c>Home_FilterCosmetics</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Косметика&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Kosmetika&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Cosmetics&quot;
+            /// </summary>
+            public const string HomeFilterCosmetics = "Home_FilterCosmetics";
+
+            /// <summary>
+            /// Key: <c>Home_FilterFlowers</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Цветы&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Gullar&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Flowers&quot;
+            /// </summary>
+            public const string HomeFilterFlowers = "Home_FilterFlowers";
+
+            /// <summary>
+            /// Key: <c>Home_FilterHomeGoods</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Для дома&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Uy-ro&amp;apos;zg&amp;apos;or&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Home goods&quot;
+            /// </summary>
+            public const string HomeFilterHomeGoods = "Home_FilterHomeGoods";
+
+            /// <summary>
+            /// Key: <c>Home_FilterKids</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Детские&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Bolalar&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Kids&quot;
+            /// </summary>
+            public const string HomeFilterKids = "Home_FilterKids";
+
+            /// <summary>
+            /// Key: <c>Home_FilterPets</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Зоомагазины&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Hayvonlar do&amp;apos;konlari&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Pet shops&quot;
+            /// </summary>
+            public const string HomeFilterPets = "Home_FilterPets";
+
+            /// <summary>
+            /// Key: <c>Home_FilterPharmacies</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Аптеки&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Dorixonalar&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Pharmacies&quot;
+            /// </summary>
+            public const string HomeFilterPharmacies = "Home_FilterPharmacies";
+
+            /// <summary>
+            /// Key: <c>Home_FilterRestaurants</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Рестораны&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Restoranlar&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Restaurants&quot;
+            /// </summary>
+            public const string HomeFilterRestaurants = "Home_FilterRestaurants";
+
+            /// <summary>
+            /// Key: <c>Home_FilterStores</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Магазины&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Do&amp;apos;konlar&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Stores&quot;
+            /// </summary>
+            public const string HomeFilterStores = "Home_FilterStores";
 
             /// <summary>
             /// Key: <c>Home</c><br/>
@@ -45528,12 +45672,84 @@ namespace Assets.Constants
         public const string HeroTerminal = "HeroTerminal";
 
         /// <summary>
+        /// Key: <c>Home_CategoryFilter</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Фильтр по категориям&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Kategoriyalar bo&amp;apos;yicha filtr&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Filter by category&quot;
+        /// </summary>
+        public const string Home_CategoryFilter = "Home_CategoryFilter";
+
+        /// <summary>
         /// Key: <c>Home_DirectorySubtitle</c><br/>
         /// &#x1F1F7;&#x1F1FA; RU: &quot;Выберите заведение для заказа через киоск или бронирования&quot;<br/>
         /// &#x1F1FA;&#x1F1FF; UZ: &quot;Kiosk yoki bron qilish orqali buyurtma berish uchun muassasani tanlang&quot;<br/>
         /// &#x1F1EC;&#x1F1E7; EN: &quot;Choose a venue to order via kiosk or make a reservation&quot;
         /// </summary>
         public const string Home_DirectorySubtitle = "Home_DirectorySubtitle";
+
+        /// <summary>
+        /// Key: <c>Home_FilterCosmetics</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Косметика&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Kosmetika&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Cosmetics&quot;
+        /// </summary>
+        public const string Home_FilterCosmetics = "Home_FilterCosmetics";
+
+        /// <summary>
+        /// Key: <c>Home_FilterFlowers</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Цветы&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Gullar&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Flowers&quot;
+        /// </summary>
+        public const string Home_FilterFlowers = "Home_FilterFlowers";
+
+        /// <summary>
+        /// Key: <c>Home_FilterHomeGoods</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Для дома&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Uy-ro&amp;apos;zg&amp;apos;or&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Home goods&quot;
+        /// </summary>
+        public const string Home_FilterHomeGoods = "Home_FilterHomeGoods";
+
+        /// <summary>
+        /// Key: <c>Home_FilterKids</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Детские&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Bolalar&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Kids&quot;
+        /// </summary>
+        public const string Home_FilterKids = "Home_FilterKids";
+
+        /// <summary>
+        /// Key: <c>Home_FilterPets</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Зоомагазины&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Hayvonlar do&amp;apos;konlari&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Pet shops&quot;
+        /// </summary>
+        public const string Home_FilterPets = "Home_FilterPets";
+
+        /// <summary>
+        /// Key: <c>Home_FilterPharmacies</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Аптеки&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Dorixonalar&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Pharmacies&quot;
+        /// </summary>
+        public const string Home_FilterPharmacies = "Home_FilterPharmacies";
+
+        /// <summary>
+        /// Key: <c>Home_FilterRestaurants</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Рестораны&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Restoranlar&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Restaurants&quot;
+        /// </summary>
+        public const string Home_FilterRestaurants = "Home_FilterRestaurants";
+
+        /// <summary>
+        /// Key: <c>Home_FilterStores</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Магазины&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Do&amp;apos;konlar&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Stores&quot;
+        /// </summary>
+        public const string Home_FilterStores = "Home_FilterStores";
 
         /// <summary>
         /// Key: <c>Home_LoadingPlayer</c><br/>
@@ -45608,12 +45824,84 @@ namespace Assets.Constants
         public const string Home_SearchNoResultsDesc = "Home_SearchNoResultsDesc";
 
         /// <summary>
+        /// Key: <c>Home_CategoryFilter</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Фильтр по категориям&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Kategoriyalar bo&amp;apos;yicha filtr&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Filter by category&quot;
+        /// </summary>
+        public const string HomeCategoryFilter = "Home_CategoryFilter";
+
+        /// <summary>
         /// Key: <c>Home_DirectorySubtitle</c><br/>
         /// &#x1F1F7;&#x1F1FA; RU: &quot;Выберите заведение для заказа через киоск или бронирования&quot;<br/>
         /// &#x1F1FA;&#x1F1FF; UZ: &quot;Kiosk yoki bron qilish orqali buyurtma berish uchun muassasani tanlang&quot;<br/>
         /// &#x1F1EC;&#x1F1E7; EN: &quot;Choose a venue to order via kiosk or make a reservation&quot;
         /// </summary>
         public const string HomeDirectorySubtitle = "Home_DirectorySubtitle";
+
+        /// <summary>
+        /// Key: <c>Home_FilterCosmetics</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Косметика&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Kosmetika&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Cosmetics&quot;
+        /// </summary>
+        public const string HomeFilterCosmetics = "Home_FilterCosmetics";
+
+        /// <summary>
+        /// Key: <c>Home_FilterFlowers</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Цветы&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Gullar&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Flowers&quot;
+        /// </summary>
+        public const string HomeFilterFlowers = "Home_FilterFlowers";
+
+        /// <summary>
+        /// Key: <c>Home_FilterHomeGoods</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Для дома&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Uy-ro&amp;apos;zg&amp;apos;or&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Home goods&quot;
+        /// </summary>
+        public const string HomeFilterHomeGoods = "Home_FilterHomeGoods";
+
+        /// <summary>
+        /// Key: <c>Home_FilterKids</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Детские&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Bolalar&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Kids&quot;
+        /// </summary>
+        public const string HomeFilterKids = "Home_FilterKids";
+
+        /// <summary>
+        /// Key: <c>Home_FilterPets</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Зоомагазины&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Hayvonlar do&amp;apos;konlari&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Pet shops&quot;
+        /// </summary>
+        public const string HomeFilterPets = "Home_FilterPets";
+
+        /// <summary>
+        /// Key: <c>Home_FilterPharmacies</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Аптеки&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Dorixonalar&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Pharmacies&quot;
+        /// </summary>
+        public const string HomeFilterPharmacies = "Home_FilterPharmacies";
+
+        /// <summary>
+        /// Key: <c>Home_FilterRestaurants</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Рестораны&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Restoranlar&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Restaurants&quot;
+        /// </summary>
+        public const string HomeFilterRestaurants = "Home_FilterRestaurants";
+
+        /// <summary>
+        /// Key: <c>Home_FilterStores</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Магазины&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Do&amp;apos;konlar&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Stores&quot;
+        /// </summary>
+        public const string HomeFilterStores = "Home_FilterStores";
 
         /// <summary>
         /// Key: <c>Home_LoadingPlayer</c><br/>
