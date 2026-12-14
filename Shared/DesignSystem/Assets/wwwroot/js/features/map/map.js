@@ -27,6 +27,7 @@ export {
 
 export {
     setOverlayVisibility,
+    setOsmPois,
     setOrganizations,
     setUserLocation,
     setWaypoints,

@@ -168,6 +168,7 @@ export function getFallbackStyle() {
     if (isDark) {
         return {
             version: 8,
+            glyphs: "https://tiles.openfreemap.org/fonts/{fontstack}/{range}.pbf",
             sources: {
                 "dark-base": {
                     type: "raster",
@@ -201,6 +202,7 @@ export function getFallbackStyle() {
     }
     return {
         version: 8,
+        glyphs: "https://tiles.openfreemap.org/fonts/{fontstack}/{range}.pbf",
         sources: {
             osm: {
                 type: "raster",

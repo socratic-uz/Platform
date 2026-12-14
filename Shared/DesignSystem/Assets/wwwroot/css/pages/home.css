@@ -115,6 +115,11 @@ main[home] > md-circular-progress {
     margin: var(--md-sys-spacing-8) auto;
 }
 
+main[home] > md-fab {
+    right: max(var(--md-sys-spacing-6), env(safe-area-inset-right, 0px));
+    bottom: max(var(--md-sys-spacing-6), env(safe-area-inset-bottom, 0px));
+}
+
 /* ==========================================================================
    RESPONSIVE BREAKPOINTS
    ========================================================================== */
@@ -124,5 +129,10 @@ main[home] {
         padding: var(--md-sys-spacing-4) var(--md-sys-spacing-4) calc(var(--md-sys-spacing-bottom-nav) + env(safe-area-inset-bottom, 0px) + var(--md-sys-spacing-6));
         padding-right: max(var(--md-sys-spacing-4), env(safe-area-inset-right, 0px));
         padding-left: max(var(--md-sys-spacing-4), env(safe-area-inset-left, 0px));
+    }
+
+main[home] > md-fab {
+        right: max(var(--md-sys-spacing-4), env(safe-area-inset-right, 0px));
+        bottom: calc(var(--md-sys-spacing-bottom-nav) + env(safe-area-inset-bottom, 0px) + var(--md-sys-spacing-4));
     }
 }

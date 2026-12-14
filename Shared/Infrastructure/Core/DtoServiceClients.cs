@@ -73,6 +73,18 @@ public class ProductServiceClient : IServiceClient<Product>
         return result;
     }
 
+    public async Task<Product> ToggleWish(Product dto, System.Threading.CancellationToken ct = default)
+    {
+        if (_protoClient is Shopping.Application.Protos.ProductService.ProductServiceClient grpcClient)
+        {
+            var result = await grpcClient.ToggleWishAsync((ProductDto)dto, cancellationToken: ct);
+            return result;
+        }
+
+        var fallbackResult = await _protoClient.Update(dto);
+        return fallbackResult;
+    }
+
     public Task<bool> Delete(Product dto)
     {
         return _protoClient.Delete(dto);

@@ -30,6 +30,11 @@ md-secondary-tab {
     transition: background-color var(--md-sys-motion-duration-short4) ease;
 }
 
+md-primary-tab {
+    min-width: max-content;
+    padding-inline: 2rem;
+}
+
 md-primary-tab:not([active]):hover,
 md-secondary-tab:not([active]):hover {
     background: var(--md-sys-color-surface-container-high);

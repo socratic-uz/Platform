@@ -10,25 +10,10 @@ header[wishlist]>nav {
     gap: 0.5rem;
 }
 
-header[wishlist]>nav>hgroup {
-    display: inline-grid;
-    grid-auto-flow: row;
-    gap: 0.125rem;
-    min-width: 0;
-}
-
-header[wishlist]>nav>hgroup>h1 {
+header[wishlist]>nav>h1 {
     font-size: 1.125rem;
     font-weight: 700;
     color: var(--md-sys-color-on-surface);
-    white-space: nowrap;
-}
-
-header[wishlist]>nav>hgroup>p {
-    font-size: 0.75rem;
-    color: var(--md-sys-color-on-surface-variant);
-    overflow: hidden;
-    text-overflow: ellipsis;
     white-space: nowrap;
 }
 
@@ -41,7 +26,7 @@ header[wishlist]>nav>span {
    LANDMARK: WISHLIST (<main wishlist>)
    ========================================================================== */
 main[wishlist] {
-    gap: var(--md-sys-spacing-4);
+    gap: var(--md-sys-spacing-6);
     align-content: start;
     padding: var(--md-sys-spacing-6) var(--md-sys-gutter-page) var(--md-sys-spacing-12);
     padding-right: max(var(--md-sys-gutter-page), env(safe-area-inset-right, 0px));
@@ -52,6 +37,57 @@ main[wishlist]>section {
     grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
     gap: var(--md-sys-spacing-4);
     align-items: stretch;
+}
+
+main[wishlist]>section>header {
+    grid-column: 1 / -1;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: var(--md-sys-spacing-3);
+    padding-bottom: var(--md-sys-spacing-2);
+    border-bottom: 1px solid var(--md-sys-color-outline-variant);
+}
+
+main[wishlist]>section>header>h2 {
+    min-width: 0;
+    font-size: 1.125rem;
+    font-weight: 700;
+    color: var(--md-sys-color-on-surface);
+}
+
+main[wishlist]>section>header>h2>a {
+    display: inline-grid;
+    grid-auto-flow: column;
+    align-items: center;
+    gap: var(--md-sys-spacing-2);
+    color: inherit;
+    text-decoration: none;
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+main[wishlist]>section>header>h2>a:hover {
+    color: var(--md-sys-color-primary);
+}
+
+main[wishlist]>section>header>h2>a>md-icon {
+    font-size: 1.25rem;
+    color: var(--md-sys-color-primary);
+}
+
+main[wishlist]>section>header>span {
+    display: inline-grid;
+    place-items: center;
+    min-width: 1.75rem;
+    height: 1.75rem;
+    padding: 0 0.5rem;
+    border-radius: var(--md-sys-shape-corner-full);
+    background: var(--md-sys-color-secondary-container);
+    color: var(--md-sys-color-on-secondary-container);
+    font-size: 0.75rem;
+    font-weight: 700;
 }
 
 /* Wishlist Product Card */
@@ -170,17 +206,5 @@ main[wishlist] {
         padding: var(--md-sys-spacing-4) var(--md-sys-spacing-4) calc(var(--md-sys-spacing-bottom-nav) + env(safe-area-inset-bottom, 0px) + var(--md-sys-spacing-6));
         padding-right: max(var(--md-sys-spacing-4), env(safe-area-inset-right, 0px));
         padding-left: max(var(--md-sys-spacing-4), env(safe-area-inset-left, 0px));
-    }
-}
-
-@media screen and (max-width: 599.98px) {
-header[wishlist]>nav>hgroup>p {
-        display: none;
-    }
-}
-
-@media (max-width: 599.98px) {
-header[wishlist]>nav>hgroup>p {
-        display: none;
     }
 }

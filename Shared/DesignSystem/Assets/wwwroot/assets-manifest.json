@@ -198,8 +198,8 @@
     },
     {
       "url": "_content/Assets/css/foundations/tabs.css",
-      "size": 2926,
-      "hash": "sha256-a74d4f996155"
+      "size": 3000,
+      "hash": "sha256-11e9398ab0a4"
     },
     {
       "url": "_content/Assets/css/foundations/typography.css",
@@ -248,8 +248,8 @@
     },
     {
       "url": "_content/Assets/css/pages/home.css",
-      "size": 3592,
-      "hash": "sha256-78c1763b716a"
+      "size": 4001,
+      "hash": "sha256-c1382c9b3243"
     },
     {
       "url": "_content/Assets/css/pages/kiosk.css",
@@ -313,8 +313,8 @@
     },
     {
       "url": "_content/Assets/css/pages/wishlist.css",
-      "size": 5201,
-      "hash": "sha256-4e85c2a171a1"
+      "size": 5974,
+      "hash": "sha256-ee79e2145a19"
     },
     {
       "url": "_content/Assets/css/styles.css",
@@ -908,13 +908,13 @@
     },
     {
       "url": "_content/Assets/js/features/map/map-libre-core.js",
-      "size": 68565,
-      "hash": "sha256-2289afc1327b"
+      "size": 68728,
+      "hash": "sha256-9d11ba9e415a"
     },
     {
       "url": "_content/Assets/js/features/map/map-libre-layers.js",
-      "size": 39657,
-      "hash": "sha256-24aab7ebc5f7"
+      "size": 44496,
+      "hash": "sha256-6a5599c58c67"
     },
     {
       "url": "_content/Assets/js/features/map/map-libre-services.js",
@@ -928,8 +928,8 @@
     },
     {
       "url": "_content/Assets/js/features/map/map.js",
-      "size": 1078,
-      "hash": "sha256-2a4b0be14bf4"
+      "size": 1094,
+      "hash": "sha256-69ef4e3f42fc"
     },
     {
       "url": "_content/Assets/js/file-shim.js",

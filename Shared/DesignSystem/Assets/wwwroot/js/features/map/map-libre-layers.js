@@ -69,6 +69,12 @@ export function getSource(id) {
     return source && typeof source.setData === "function" ? source : null;
 }
 
+export function syncOsmPois() {
+    const source = getSource("osm-pois");
+    if (!source) return;
+    source.setData(state.osmPoiGeoJson || { type: "FeatureCollection", features: [] });
+}
+
 export function syncOrganizations() {
     const source = getSource(ORG_SOURCE_ID);
     if (!source) return;
@@ -109,6 +115,7 @@ export function syncSelectedPlace() {
 }
 
 export function syncAllSources() {
+    syncOsmPois();
     syncOrganizations();
     syncUser();
     syncWaypoints();
@@ -119,12 +126,19 @@ export function syncAllSources() {
 
 export function addLayerIfMissing(layer, beforeLayerId) {
     if (!state.map || state.map.getLayer(layer.id)) return;
-
-    if (beforeLayerId && state.map.getLayer(beforeLayerId)) {
-        state.map.addLayer(layer, beforeLayerId);
+    if (layer.type === "symbol" && layer.layout?.["text-field"] && !state.map.getStyle()?.glyphs) {
         return;
     }
-    state.map.addLayer(layer);
+
+    try {
+        if (beforeLayerId && state.map.getLayer(beforeLayerId)) {
+            state.map.addLayer(layer, beforeLayerId);
+            return;
+        }
+        state.map.addLayer(layer);
+    } catch (e) {
+        console.warn("Skipped layer", layer.id, e?.message || e);
+    }
 }
 
 export function setLayerVisibility(layerId, isVisible) {
@@ -187,6 +201,9 @@ export function ensureSupplementaryOverlays() {
 }
 
 export function applyOverlayVisibility() {
+    setLayerVisibility("osm-poi-circles", state.showOrganizationsLayer);
+    setLayerVisibility("organization-clusters", state.showOrganizationsLayer);
+    setLayerVisibility("organization-cluster-count", state.showOrganizationsLayer);
     setLayerVisibility("organization-circles", state.showOrganizationsLayer);
     setLayerVisibility("waypoint-circles", state.showOrganizationsLayer);
     setLayerVisibility("user-circle", state.showOrganizationsLayer);
@@ -206,8 +223,17 @@ export function ensureSourcesAndLayers() {
 
     state.isEnsuringLayers = true;
     try {
+        if (!state.map.getSource("osm-pois")) {
+            state.map.addSource("osm-pois", { type: "geojson", data: { type: "FeatureCollection", features: [] } });
+        }
         if (!state.map.getSource(ORG_SOURCE_ID)) {
-            state.map.addSource(ORG_SOURCE_ID, { type: "geojson", data: { type: "FeatureCollection", features: [] } });
+            state.map.addSource(ORG_SOURCE_ID, {
+                type: "geojson",
+                data: { type: "FeatureCollection", features: [] },
+                cluster: true,
+                clusterMaxZoom: 14,
+                clusterRadius: 48
+            });
         }
         if (!state.map.getSource(USER_SOURCE_ID)) {
             state.map.addSource(USER_SOURCE_ID, { type: "geojson", data: { type: "FeatureCollection", features: [] } });
@@ -637,9 +663,62 @@ export function ensureSourcesAndLayers() {
         });
 
         addLayerIfMissing({
+            id: "osm-poi-circles",
+            type: "circle",
+            source: "osm-pois",
+            paint: {
+                "circle-radius": 7,
+                "circle-color": "#0ea5e9",
+                "circle-stroke-color": "#ffffff",
+                "circle-stroke-width": 2
+            }
+        });
+
+        addLayerIfMissing({
+            id: "organization-clusters",
+            type: "circle",
+            source: ORG_SOURCE_ID,
+            filter: ["has", "point_count"],
+            paint: {
+                "circle-color": [
+                    "step",
+                    ["get", "point_count"],
+                    "#ef4444",
+                    15, "#dc2626",
+                    50, "#991b1b"
+                ],
+                "circle-radius": [
+                    "step",
+                    ["get", "point_count"],
+                    16,
+                    15, 20,
+                    50, 25
+                ],
+                "circle-stroke-color": "#ffffff",
+                "circle-stroke-width": 2.5
+            }
+        });
+
+        addLayerIfMissing({
+            id: "organization-cluster-count",
+            type: "symbol",
+            source: ORG_SOURCE_ID,
+            filter: ["has", "point_count"],
+            layout: {
+                "text-field": ["get", "point_count_abbreviated"],
+                "text-font": ["noto_sans_regular"],
+                "text-size": 12
+            },
+            paint: {
+                "text-color": "#ffffff"
+            }
+        });
+
+        addLayerIfMissing({
             id: "organization-circles",
             type: "circle",
             source: ORG_SOURCE_ID,
+            filter: ["!", ["has", "point_count"]],
             paint: {
                 "circle-radius": 9,
                 "circle-color": "#dc2626",
@@ -685,6 +764,29 @@ export function ensureSourcesAndLayers() {
         });
 
         if (!state.map.__orgClickHandlerAttached) {
+            state.map.on("click", "organization-clusters", async (event) => {
+                const feature = event?.features?.[0];
+                const clusterId = feature?.properties?.cluster_id;
+                if (clusterId === undefined || clusterId === null) return;
+                const source = state.map.getSource(ORG_SOURCE_ID);
+                if (!source || typeof source.getClusterExpansionZoom !== "function") return;
+                try {
+                    const zoom = await source.getClusterExpansionZoom(clusterId);
+                    const coords = feature?.geometry?.coordinates;
+                    if (Array.isArray(coords) && coords.length >= 2) {
+                        state.map.easeTo({ center: coords, zoom: Number(zoom) || 14, duration: 280 });
+                    }
+                } catch { }
+            });
+
+            state.map.on("mouseenter", "organization-clusters", () => {
+                state.map.getCanvas().style.cursor = "pointer";
+            });
+
+            state.map.on("mouseleave", "organization-clusters", () => {
+                state.map.getCanvas().style.cursor = "";
+            });
+
             state.map.on("click", "organization-circles", (event) => {
                 const feature = event?.features?.[0];
                 if (!feature) return;
@@ -713,9 +815,18 @@ export function ensureSourcesAndLayers() {
 
                 // Skip if click was on an organization marker
                 const orgFeatures = state.map.queryRenderedFeatures(event.point, {
-                    layers: ["organization-circles"]
+                    layers: ["organization-circles", "organization-clusters", "osm-poi-circles"]
                 });
-                if (orgFeatures && orgFeatures.length > 0) return;
+                if (orgFeatures && orgFeatures.length > 0) {
+                    const osmFeat = orgFeatures.find((f) => f.layer?.id === "osm-poi-circles");
+                    if (osmFeat && !orgFeatures.some((f) => f.layer?.id === "organization-circles")) {
+                        const coords = osmFeat.geometry?.coordinates;
+                        if (Array.isArray(coords) && coords.length >= 2 && state.activeDotNetRef?.invokeMethodAsync) {
+                            state.activeDotNetRef.invokeMethodAsync("OnMapClickedAtPoint", Number(coords[1]), Number(coords[0])).catch(() => { });
+                        }
+                    }
+                    return;
+                }
 
                 // Skip if click was on a waypoint
                 const waypointFeatures = state.map.queryRenderedFeatures(event.point, {
@@ -868,6 +979,15 @@ export function ensureSourcesAndLayers() {
     }
 }
 
+export function setOsmPois(geoJson) {
+    if (state.map && !state.mapReady && typeof state.map.isStyleLoaded === "function" && state.map.isStyleLoaded()) {
+        state.mapReady = true;
+        ensureSourcesAndLayers();
+    }
+    state.osmPoiGeoJson = geoJson;
+    syncOsmPois();
+}
+
 export function setOrganizations(geoJson) {
     state.setOrganizationsCallCount += 1;
 
@@ -878,6 +998,7 @@ export function setOrganizations(geoJson) {
 
     state.organizationGeoJson = geoJson;
     state.lastSetOrganizationsCount = geoJson?.features?.length || 0;
+    syncOsmPois();
     syncOrganizations();
 }
 
