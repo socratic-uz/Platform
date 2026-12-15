@@ -146,6 +146,291 @@ export function setLayerVisibility(layerId, isVisible) {
     state.map.setLayoutProperty(layerId, "visibility", isVisible ? "visible" : "none");
 }
 
+function isDarkMapTheme() {
+    return document.documentElement?.getAttribute("data-theme") === "dark";
+}
+
+function drawTeardropPin(width, height, topColor, bottomColor, strokeColor, innerKind) {
+    const canvas = document.createElement("canvas");
+    canvas.width = width;
+    canvas.height = height;
+    const ctx = canvas.getContext("2d");
+    if (!ctx) return null;
+
+    const isSelected = innerKind === "selected";
+    const isClicked = innerKind === "clicked";
+    const s = width / 48;
+    const cx = width / 2;
+
+    if (isSelected || isClicked) {
+        // Classic Google Maps pin: compact 1:1.40 proportions, full rounded shoulders & smooth rounded ~2px tip
+        const cy = 22 * s;
+        const r = 17.5 * s;
+        const tipY = cy + r * 1.82;
+
+        ctx.save();
+        const shadowGrad = ctx.createRadialGradient(cx, tipY + 0.5 * s, 0.5 * s, cx, tipY + 0.5 * s, 7.5 * s);
+        shadowGrad.addColorStop(0, "rgba(0, 0, 0, 0.28)");
+        shadowGrad.addColorStop(1, "rgba(0, 0, 0, 0)");
+        ctx.fillStyle = shadowGrad;
+        ctx.beginPath();
+        ctx.ellipse(cx, tipY + 0.5 * s, 7.5 * s, 2.8 * s, 0, 0, Math.PI * 2);
+        ctx.fill();
+
+        ctx.beginPath();
+        ctx.moveTo(cx, cy - r);
+        ctx.bezierCurveTo(cx - r * 0.56, cy - r, cx - r, cy - r * 0.56, cx - r, cy);
+        ctx.bezierCurveTo(cx - r, cy + r * 0.62, cx - r * 0.34, cy + r * 1.12, cx - 1.1 * s, tipY - 1.0 * s);
+        ctx.quadraticCurveTo(cx, tipY + 0.6 * s, cx + 1.1 * s, tipY - 1.0 * s);
+        ctx.bezierCurveTo(cx + r * 0.34, cy + r * 1.12, cx + r, cy + r * 0.62, cx + r, cy);
+        ctx.bezierCurveTo(cx + r, cy - r * 0.56, cx + r * 0.56, cy - r, cx, cy - r);
+        ctx.closePath();
+
+        ctx.fillStyle = bottomColor || topColor;
+        ctx.fill();
+
+        // Inner center dot: dark-red (#b31412) for selected red pin, crisp white for blue click pin
+        ctx.fillStyle = isSelected ? (strokeColor || "#b31412") : "#ffffff";
+        ctx.beginPath();
+        ctx.arc(cx, cy, r * 0.40, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.restore();
+
+        return ctx.getImageData(0, 0, width, height);
+    }
+
+    // Standard Google Maps POI & cluster lightbulb pin:
+    // True 252-deg circular bulb head + subtle inward S-curve neck + rounded narrower tip
+    const cy = 21 * s;
+    const rOut = 18.0 * s;
+    const r = 14.3 * s;
+    const tipY = cy + rOut * 1.34;
+    const startAngle = Math.PI * 0.22;
+    const endAngle = Math.PI * 0.78;
+    const lx = cx + rOut * Math.cos(endAngle);
+    const ly = cy + rOut * Math.sin(endAngle);
+
+    ctx.save();
+    ctx.shadowColor = "rgba(0, 0, 0, 0.28)";
+    ctx.shadowBlur = 3.2 * s;
+    ctx.shadowOffsetX = 0;
+    ctx.shadowOffsetY = 1.6 * s;
+
+    ctx.beginPath();
+    ctx.arc(cx, cy, rOut, endAngle, startAngle, false);
+    ctx.bezierCurveTo(
+        cx + rOut * 0.63, ly + rOut * 0.17,
+        cx + rOut * 0.30, tipY - rOut * 0.18,
+        cx + rOut * 0.14, tipY - rOut * 0.03
+    );
+    ctx.quadraticCurveTo(cx, tipY + rOut * 0.03, cx - rOut * 0.14, tipY - rOut * 0.03);
+    ctx.bezierCurveTo(
+        cx - rOut * 0.30, tipY - rOut * 0.18,
+        lx + rOut * 0.14, ly + rOut * 0.17,
+        lx, ly
+    );
+    ctx.closePath();
+
+    ctx.fillStyle = strokeColor || "#ffffff";
+    ctx.fill();
+    ctx.restore();
+
+    // Inner colored circle
+    ctx.save();
+    ctx.fillStyle = bottomColor || topColor;
+    ctx.beginPath();
+    ctx.arc(cx, cy, r, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.restore();
+
+    // Inner crisp white glyph
+    ctx.save();
+    ctx.fillStyle = "#ffffff";
+    ctx.strokeStyle = "#ffffff";
+    if (innerKind === "restaurant") {
+        // 3-prong fork on left + flat-bottom knife on right (matches Google Maps POI glyph)
+        ctx.lineCap = "round";
+        ctx.lineJoin = "round";
+        ctx.lineWidth = Math.max(1.4, r * 0.13);
+        const fx = cx - r * 0.28;
+        ctx.beginPath();
+        ctx.moveTo(fx, cy - r * 0.04); ctx.lineTo(fx, cy + r * 0.46);
+        ctx.moveTo(fx - r * 0.16, cy - r * 0.46); ctx.lineTo(fx - r * 0.16, cy - r * 0.14);
+        ctx.moveTo(fx, cy - r * 0.46); ctx.lineTo(fx, cy - r * 0.14);
+        ctx.moveTo(fx + r * 0.16, cy - r * 0.46); ctx.lineTo(fx + r * 0.16, cy - r * 0.14);
+        ctx.stroke();
+        ctx.beginPath();
+        ctx.arc(fx, cy - r * 0.14, r * 0.16, 0, Math.PI, false);
+        ctx.stroke();
+
+        // Knife blade + stem
+        const kx = cx + r * 0.28;
+        ctx.beginPath();
+        ctx.moveTo(kx + r * 0.06, cy - r * 0.48);
+        ctx.lineTo(kx + r * 0.06, cy + r * 0.46);
+        ctx.lineTo(kx - r * 0.08, cy + r * 0.46);
+        ctx.lineTo(kx - r * 0.08, cy + r * 0.06);
+        ctx.lineTo(kx - r * 0.18, cy + r * 0.06);
+        ctx.lineTo(kx - r * 0.18, cy - r * 0.28);
+        ctx.quadraticCurveTo(kx - r * 0.18, cy - r * 0.48, kx + r * 0.06, cy - r * 0.48);
+        ctx.closePath();
+        ctx.fill();
+    } else if (innerKind === "store") {
+        const st = r * 0.44;
+        ctx.beginPath();
+        ctx.roundRect(cx - st, cy - st * 0.42, st * 2, st * 1.48, 2.2 * s);
+        ctx.fill();
+        ctx.lineWidth = Math.max(1.4, r * 0.14);
+        ctx.beginPath();
+        ctx.arc(cx, cy - st * 0.42, st * 0.56, Math.PI, 0, false);
+        ctx.stroke();
+    } else if (innerKind === "pharmacy") {
+        ctx.beginPath();
+        ctx.roundRect(cx - r * 0.17, cy - r * 0.48, r * 0.34, r * 0.96, 1.4 * s);
+        ctx.roundRect(cx - r * 0.48, cy - r * 0.17, r * 0.96, r * 0.34, 1.4 * s);
+        ctx.fill();
+    } else if (innerKind === "flower") {
+        for (let i = 0; i < 5; i++) {
+            const a = (i * Math.PI * 2) / 5 - Math.PI / 2;
+            ctx.beginPath();
+            ctx.arc(cx + Math.cos(a) * r * 0.28, cy + Math.sin(a) * r * 0.28, r * 0.20, 0, Math.PI * 2);
+            ctx.fill();
+        }
+    } else if (innerKind === "cosmetics") {
+        ctx.beginPath();
+        ctx.moveTo(cx, cy - r * 0.50);
+        ctx.quadraticCurveTo(cx + r * 0.12, cy - r * 0.12, cx + r * 0.50, cy);
+        ctx.quadraticCurveTo(cx + r * 0.12, cy + r * 0.12, cx, cy + r * 0.50);
+        ctx.quadraticCurveTo(cx - r * 0.12, cy + r * 0.12, cx - r * 0.50, cy);
+        ctx.quadraticCurveTo(cx - r * 0.12, cy - r * 0.12, cx, cy - r * 0.50);
+        ctx.fill();
+    } else if (innerKind === "pets") {
+        ctx.beginPath();
+        ctx.ellipse(cx, cy + r * 0.18, r * 0.29, r * 0.23, 0, 0, Math.PI * 2);
+        ctx.fill();
+        const toes = [[-0.33, -0.15], [-0.12, -0.33], [0.12, -0.33], [0.33, -0.15]];
+        for (const [tx, ty] of toes) {
+            ctx.beginPath();
+            ctx.arc(cx + tx * r, cy + ty * r, r * 0.12, 0, Math.PI * 2);
+            ctx.fill();
+        }
+    } else if (innerKind === "home-goods") {
+        ctx.beginPath();
+        ctx.moveTo(cx, cy - r * 0.46);
+        ctx.lineTo(cx + r * 0.48, cy - r * 0.02);
+        ctx.lineTo(cx + r * 0.34, cy - r * 0.02);
+        ctx.lineTo(cx + r * 0.34, cy + r * 0.44);
+        ctx.lineTo(cx - r * 0.34, cy + r * 0.44);
+        ctx.lineTo(cx - r * 0.34, cy - r * 0.02);
+        ctx.lineTo(cx - r * 0.48, cy - r * 0.02);
+        ctx.closePath();
+        ctx.fill();
+    } else if (innerKind === "kids") {
+        ctx.beginPath();
+        for (let i = 0; i < 10; i++) {
+            const rad = i % 2 === 0 ? r * 0.48 : r * 0.22;
+            const a = (i * Math.PI) / 5 - Math.PI / 2;
+            const px = cx + Math.cos(a) * rad;
+            const py = cy + Math.sin(a) * rad;
+            if (i === 0) ctx.moveTo(px, py);
+            else ctx.lineTo(px, py);
+        }
+        ctx.closePath();
+        ctx.fill();
+    } else if (innerKind !== "cluster") {
+        ctx.beginPath();
+        ctx.arc(cx, cy, r * 0.36, 0, Math.PI * 2);
+        ctx.fill();
+    }
+    ctx.restore();
+
+    return ctx.getImageData(0, 0, width, height);
+}
+
+function drawUserBlueDot(size) {
+    const canvas = document.createElement("canvas");
+    canvas.width = size;
+    canvas.height = size;
+    const ctx = canvas.getContext("2d");
+    if (!ctx) return null;
+
+    const c = size / 2;
+    // Soft accuracy halo
+    ctx.fillStyle = "rgba(66, 133, 244, 0.22)";
+    ctx.beginPath();
+    ctx.arc(c, c, size * 0.46, 0, Math.PI * 2);
+    ctx.fill();
+
+    // Crisp white ring
+    ctx.fillStyle = "#ffffff";
+    ctx.beginPath();
+    ctx.arc(c, c, size * 0.28, 0, Math.PI * 2);
+    ctx.fill();
+
+    // Solid Google Blue core
+    ctx.fillStyle = "#4285f4";
+    ctx.beginPath();
+    ctx.arc(c, c, size * 0.20, 0, Math.PI * 2);
+    ctx.fill();
+
+    return ctx.getImageData(0, 0, size, size);
+}
+
+function drawWaypointBadge(size) {
+    const canvas = document.createElement("canvas");
+    canvas.width = size;
+    canvas.height = size;
+    const ctx = canvas.getContext("2d");
+    if (!ctx) return null;
+
+    const c = size / 2;
+    ctx.fillStyle = "#ffffff";
+    ctx.beginPath();
+    ctx.arc(c, c, size * 0.42, 0, Math.PI * 2);
+    ctx.fill();
+
+    ctx.fillStyle = "#1f2937";
+    ctx.beginPath();
+    ctx.arc(c, c, size * 0.31, 0, Math.PI * 2);
+    ctx.fill();
+
+    ctx.fillStyle = "#ffffff";
+    ctx.beginPath();
+    ctx.arc(c, c, size * 0.13, 0, Math.PI * 2);
+    ctx.fill();
+
+    return ctx.getImageData(0, 0, size, size);
+}
+
+function ensurePinImages() {
+    if (!state.map || typeof state.map.hasImage !== "function" || typeof state.map.addImage !== "function") return;
+
+    const defs = [
+        ["pin-org", () => drawTeardropPin(64, 78, "#ea4335", "#ea4335", "#ffffff", "org")],
+        ["pin-org-restaurant", () => drawTeardropPin(64, 78, "#f97316", "#f97316", "#ffffff", "restaurant")],
+        ["pin-org-store", () => drawTeardropPin(64, 78, "#1a73e8", "#1a73e8", "#ffffff", "store")],
+        ["pin-org-pharmacy", () => drawTeardropPin(64, 78, "#d93025", "#d93025", "#ffffff", "pharmacy")],
+        ["pin-org-flower", () => drawTeardropPin(64, 78, "#188038", "#188038", "#ffffff", "flower")],
+        ["pin-org-cosmetics", () => drawTeardropPin(64, 78, "#e52592", "#e52592", "#ffffff", "cosmetics")],
+        ["pin-org-pets", () => drawTeardropPin(64, 78, "#8e24aa", "#8e24aa", "#ffffff", "pets")],
+        ["pin-org-home-goods", () => drawTeardropPin(64, 78, "#3f51b5", "#3f51b5", "#ffffff", "home-goods")],
+        ["pin-org-kids", () => drawTeardropPin(64, 78, "#00897b", "#00897b", "#ffffff", "kids")],
+        ["pin-cluster", () => drawTeardropPin(72, 88, "#ea4335", "#ea4335", "#ffffff", "cluster")],
+        ["pin-osm", () => drawTeardropPin(54, 66, "#0284c7", "#0284c7", "#ffffff", "osm")],
+        ["pin-selected", () => drawTeardropPin(74, 96, "#ea4335", "#ea4335", "#b31412", "selected")],
+        ["pin-clicked", () => drawTeardropPin(72, 94, "#2b7de9", "#2b7de9", "#ffffff", "clicked")],
+        ["pin-user", () => drawUserBlueDot(44)],
+        ["pin-waypoint", () => drawWaypointBadge(34)]
+    ];
+
+    for (const [id, factory] of defs) {
+        if (!state.map.hasImage(id)) {
+            const img = factory();
+            if (img) state.map.addImage(id, img, { pixelRatio: 2 });
+        }
+    }
+}
+
 export function ensureSupplementaryOverlays() {
     if (!state.map || !state.mapReady) return;
 
@@ -200,10 +485,25 @@ export function ensureSupplementaryOverlays() {
     );
 }
 
+export function hideUnwantedPolygonLayers() {
+    if (!state.map) return;
+    const layers = state.map.getStyle()?.layers || [];
+    for (const l of layers) {
+        if (l.type !== "fill") continue;
+        if (l.id === "zone-fill" || l.id === "country-fills" || l.id === "state-fills" || l.id === "smart-zone-fill" || l.id === "grid-fill") {
+            continue;
+        }
+        if (!state.satelliteEnabled && (l.id.startsWith("water") || l.id === "land-forest" || l.id === "land-grass")) {
+            continue;
+        }
+        state.map.setLayoutProperty(l.id, "visibility", "none");
+    }
+}
+
 export function applyOverlayVisibility() {
+    hideUnwantedPolygonLayers();
     setLayerVisibility("osm-poi-circles", state.showOrganizationsLayer);
     setLayerVisibility("organization-clusters", state.showOrganizationsLayer);
-    setLayerVisibility("organization-cluster-count", state.showOrganizationsLayer);
     setLayerVisibility("organization-circles", state.showOrganizationsLayer);
     setLayerVisibility("waypoint-circles", state.showOrganizationsLayer);
     setLayerVisibility("user-circle", state.showOrganizationsLayer);
@@ -506,6 +806,7 @@ export function ensureSourcesAndLayers() {
             }, "route-casing");
         }
 
+        ensurePinImages();
         ensureSupplementaryOverlays();
 
         const buildingHeightExpr = [
@@ -524,10 +825,14 @@ export function ensureSourcesAndLayers() {
         const existingBuildingLayer = state.map.getStyle()?.layers?.find(
             (l) => l.type === "fill" && (l["source-layer"] === "buildings" || l["source-layer"] === "building")
         );
-        const buildingsSourceId = existingBuildingLayer?.source || "3d-buildings-vector";
+        const styleSources = state.map.getStyle()?.sources || {};
+        const existingVectorSourceId = Object.keys(styleSources).find(
+            (key) => styleSources[key]?.type === "vector"
+        );
+        const buildingsSourceId = existingBuildingLayer?.source || existingVectorSourceId || "3d-buildings-vector";
         const buildingsSourceLayer = existingBuildingLayer?.["source-layer"] || "buildings";
 
-        if (!existingBuildingLayer && !state.map.getSource("3d-buildings-vector")) {
+        if (!existingBuildingLayer && !existingVectorSourceId && !state.map.getSource("3d-buildings-vector")) {
             state.map.addSource("3d-buildings-vector", {
                 type: "vector",
                 tiles: ["https://tiles.versatiles.org/tiles/osm/{z}/{x}/{y}"],
@@ -537,63 +842,29 @@ export function ensureSourcesAndLayers() {
             });
         }
 
+        const buildingColorExpr = [
+            "interpolate",
+            ["linear"],
+            buildingHeightExpr,
+            0, "#00ffd0",
+            16, "#aaff00",
+            50, "#ff8c00",
+            125, "#b700ff",
+            250, "#00d0ff"
+        ];
+
         addLayerIfMissing({
             id: "3d-buildings",
             type: "fill-extrusion",
             source: buildingsSourceId,
             "source-layer": buildingsSourceLayer,
-            minzoom: 14,
+            minzoom: 15,
             paint: {
-                "fill-extrusion-color": [
-                    "interpolate",
-                    ["linear"],
-                    buildingHeightExpr,
-                    0, "#00ffd0",     // 1
-                    8, "#00ff66",     // 2
-                    16, "#aaff00",    // 3
-                    25, "#00ffb3",    // 4
-                    36, "#ffd500",    // 5
-                    50, "#ff8c00",    // 6
-                    70, "#ff3c00",    // 7
-                    95, "#ff0066",    // 8
-                    125, "#b700ff",   // 9
-                    160, "#6f00ff",   // 10
-                    200, "#0066ff",   // 11
-                    250, "#00d0ff"    // 12
-                ],
+                "fill-extrusion-color": buildingColorExpr,
                 "fill-extrusion-height": buildingHeightExpr,
                 "fill-extrusion-base": buildingMinHeightExpr,
                 "fill-extrusion-opacity": 0.78
             }
-        });
-
-        const originalBuildingColor = [
-            "interpolate",
-            ["linear"],
-            buildingHeightExpr,
-            0, "#00ffd0",
-            8, "#00ff66",
-            16, "#aaff00",
-            25, "#00ffb3",
-            36, "#ffd500",
-            50, "#ff8c00",
-            70, "#ff3c00",
-            95, "#ff0066",
-            125, "#b700ff",
-            160, "#6f00ff",
-            200, "#0066ff",
-            250, "#00d0ff"
-        ];
-
-        state.map.on("mouseenter", "3d-buildings", () => {
-            state.map.getCanvas().style.cursor = "pointer";
-            state.map.setPaintProperty("3d-buildings", "fill-extrusion-opacity", 0.92);
-        });
-
-        state.map.on("mouseleave", "3d-buildings", () => {
-            state.map.getCanvas().style.cursor = "";
-            state.map.setPaintProperty("3d-buildings", "fill-extrusion-opacity", 0.78);
-            state.map.setPaintProperty("3d-buildings", "fill-extrusion-color", originalBuildingColor);
         });
 
         addLayerIfMissing({
@@ -662,52 +933,71 @@ export function ensureSourcesAndLayers() {
             paint: { "line-color": state.routeColor, "line-width": 6 }
         });
 
+        const darkTheme = isDarkMapTheme();
+        const labelColor = darkTheme ? "#e8eaed" : "#1f2937";
+        const labelHalo = darkTheme ? "#212121" : "#ffffff";
+
         addLayerIfMissing({
             id: "osm-poi-circles",
-            type: "circle",
+            type: "symbol",
             source: "osm-pois",
+            minzoom: 14,
+            layout: {
+                "icon-image": "pin-osm",
+                "icon-anchor": "bottom",
+                "icon-allow-overlap": true,
+                "icon-size": 1,
+                "text-field": ["coalesce", ["get", "name"], ""],
+                "text-font": ["noto_sans_regular"],
+                "text-size": 11.5,
+                "text-variable-anchor": ["left", "right"],
+                "text-radial-offset": 0.85,
+                "text-max-width": 10,
+                "text-optional": true
+            },
             paint: {
-                "circle-radius": 7,
-                "circle-color": "#0ea5e9",
-                "circle-stroke-color": "#ffffff",
-                "circle-stroke-width": 2
+                "text-color": labelColor,
+                "text-halo-color": labelHalo,
+                "text-halo-width": 1.6,
+                "text-opacity": ["step", ["zoom"], 0, 15, 1]
             }
         });
 
         addLayerIfMissing({
             id: "organization-clusters",
-            type: "circle",
-            source: ORG_SOURCE_ID,
-            filter: ["has", "point_count"],
-            paint: {
-                "circle-color": [
-                    "step",
-                    ["get", "point_count"],
-                    "#ef4444",
-                    15, "#dc2626",
-                    50, "#991b1b"
-                ],
-                "circle-radius": [
-                    "step",
-                    ["get", "point_count"],
-                    16,
-                    15, 20,
-                    50, 25
-                ],
-                "circle-stroke-color": "#ffffff",
-                "circle-stroke-width": 2.5
-            }
-        });
-
-        addLayerIfMissing({
-            id: "organization-cluster-count",
             type: "symbol",
             source: ORG_SOURCE_ID,
             filter: ["has", "point_count"],
             layout: {
+                "icon-image": "pin-cluster",
+                "icon-anchor": "bottom",
+                "icon-size": [
+                    "step",
+                    ["get", "point_count"],
+                    0.92,
+                    15, 1.05,
+                    50, 1.20
+                ],
+                "icon-allow-overlap": true,
                 "text-field": ["get", "point_count_abbreviated"],
-                "text-font": ["noto_sans_regular"],
-                "text-size": 12
+                "text-font": ["noto_sans_bold"],
+                "text-size": [
+                    "step",
+                    ["get", "point_count"],
+                    11,
+                    15, 11.5,
+                    50, 12
+                ],
+                "text-anchor": "center",
+                "text-offset": [
+                    "step",
+                    ["get", "point_count"],
+                    ["literal", [0, -2.36]],
+                    15, ["literal", [0, -2.58]],
+                    50, ["literal", [0, -2.82]]
+                ],
+                "text-allow-overlap": true,
+                "text-ignore-placement": true
             },
             paint: {
                 "text-color": "#ffffff"
@@ -716,50 +1006,88 @@ export function ensureSourcesAndLayers() {
 
         addLayerIfMissing({
             id: "organization-circles",
-            type: "circle",
+            type: "symbol",
             source: ORG_SOURCE_ID,
             filter: ["!", ["has", "point_count"]],
+            layout: {
+                "icon-image": [
+                    "match",
+                    ["coalesce", ["get", "tag"], "default"],
+                    "restaurant", "pin-org-restaurant",
+                    "store", "pin-org-store",
+                    "pharmacy", "pin-org-pharmacy",
+                    "flower", "pin-org-flower",
+                    "cosmetics", "pin-org-cosmetics",
+                    "pets", "pin-org-pets",
+                    "home-goods", "pin-org-home-goods",
+                    "kids", "pin-org-kids",
+                    "pin-org"
+                ],
+                "icon-anchor": "bottom",
+                "icon-allow-overlap": true,
+                "icon-size": 1,
+                "text-field": ["step", ["zoom"], "", 14, ["coalesce", ["get", "title"], ""]],
+                "text-font": ["noto_sans_bold"],
+                "text-size": 11.5,
+                "text-variable-anchor": ["left", "right"],
+                "text-radial-offset": 0.85,
+                "text-max-width": 11,
+                "text-optional": true
+            },
             paint: {
-                "circle-radius": 9,
-                "circle-color": "#dc2626",
-                "circle-stroke-color": "#ffffff",
-                "circle-stroke-width": 2.5
+                "text-color": ["coalesce", ["get", "color"], labelColor],
+                "text-halo-color": labelHalo,
+                "text-halo-width": 1.6
             }
         });
 
         addLayerIfMissing({
             id: "waypoint-circles",
-            type: "circle",
+            type: "symbol",
             source: WAYPOINT_SOURCE_ID,
-            paint: {
-                "circle-radius": 6,
-                "circle-color": "#111827",
-                "circle-stroke-color": "#ffffff",
-                "circle-stroke-width": 2
+            layout: {
+                "icon-image": "pin-waypoint",
+                "icon-anchor": "center",
+                "icon-allow-overlap": true
             }
         });
 
         addLayerIfMissing({
             id: "user-circle",
-            type: "circle",
+            type: "symbol",
             source: USER_SOURCE_ID,
-            paint: {
-                "circle-radius": 8,
-                "circle-color": "#2563eb",
-                "circle-stroke-color": "#ffffff",
-                "circle-stroke-width": 2.5
+            layout: {
+                "icon-image": "pin-user",
+                "icon-anchor": "center",
+                "icon-allow-overlap": true
             }
         });
 
         addLayerIfMissing({
             id: "selected-place-marker",
-            type: "circle",
+            type: "symbol",
             source: SELECTED_PLACE_SOURCE_ID,
+            layout: {
+                "icon-image": [
+                    "match",
+                    ["coalesce", ["get", "kind"], "selected"],
+                    "clicked", "pin-clicked",
+                    "pin-selected"
+                ],
+                "icon-anchor": "bottom",
+                "icon-allow-overlap": true,
+                "text-field": ["coalesce", ["get", "title"], ""],
+                "text-font": ["noto_sans_bold"],
+                "text-size": 12,
+                "text-variable-anchor": ["left", "right", "top", "bottom"],
+                "text-radial-offset": 1.15,
+                "text-max-width": 12,
+                "text-optional": true
+            },
             paint: {
-                "circle-radius": 10,
-                "circle-color": "#10b981",
-                "circle-stroke-color": "#ffffff",
-                "circle-stroke-width": 3
+                "text-color": "#ea4335",
+                "text-halo-color": labelHalo,
+                "text-halo-width": 1.8
             }
         });
 
@@ -962,7 +1290,11 @@ export function ensureSourcesAndLayers() {
         }
 
         if (!state.map.__mapMoveHandlerAttached) {
+            let lastInteractionAt = 0;
             state.map.on("dragstart", () => {
+                const now = performance.now();
+                if (now - lastInteractionAt < 2000) return;
+                lastInteractionAt = now;
                 if (state.activeDotNetRef?.invokeMethodAsync) {
                     state.activeDotNetRef
                         .invokeMethodAsync("OnMapUserInteraction")
@@ -1010,6 +1342,14 @@ export function setUserLocation(geoJson) {
 export function setSelectedPlace(geoJson) {
     state.selectedPlaceGeoJson = geoJson;
     syncSelectedPlace();
+    if (state.map && state.map.getLayer("organization-circles")) {
+        const selectedOrgId = geoJson?.features?.[0]?.properties?.selectedOrgId;
+        if (selectedOrgId) {
+            state.map.setFilter("organization-circles", ["all", ["!", ["has", "point_count"]], ["!=", ["get", "id"], String(selectedOrgId)]]);
+        } else {
+            state.map.setFilter("organization-circles", ["!", ["has", "point_count"]]);
+        }
+    }
 }
 
 
@@ -1103,7 +1443,7 @@ function updateClickedPointMarker(lng, lat) {
         features: [{
             type: "Feature",
             geometry: { type: "Point", coordinates: [lng, lat] },
-            properties: {}
+            properties: { kind: "clicked" }
         }]
     };
     state.selectedPlaceGeoJson = geoJson;

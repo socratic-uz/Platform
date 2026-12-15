@@ -357,3 +357,22 @@ figure[map] > aside[ruler-badge] {
     font-weight: 600;
     pointer-events: none;
 }
+aside>md-dialog[map-controls] section[nearby]>header {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: var(--md-sys-spacing-2);
+}
+
+aside>md-dialog[map-controls] section[nearby]>header>h5 {
+    margin: 0;
+    min-width: 0;
+}
+
+@media screen and (max-width: 839.98px) {
+    main[map] .maplibregl-ctrl-bottom-left {
+        top: 16px;
+        left: 16px;
+        bottom: auto;
+    }
+}

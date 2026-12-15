@@ -263,8 +263,8 @@
     },
     {
       "url": "_content/Assets/css/pages/map.css",
-      "size": 10063,
-      "hash": "sha256-ba6acb20858b"
+      "size": 10497,
+      "hash": "sha256-6949ffaaeb14"
     },
     {
       "url": "_content/Assets/css/pages/model-viewer.css",
@@ -908,13 +908,13 @@
     },
     {
       "url": "_content/Assets/js/features/map/map-libre-core.js",
-      "size": 68728,
-      "hash": "sha256-9d11ba9e415a"
+      "size": 71234,
+      "hash": "sha256-c5c63ae283cd"
     },
     {
       "url": "_content/Assets/js/features/map/map-libre-layers.js",
-      "size": 44496,
-      "hash": "sha256-6a5599c58c67"
+      "size": 58394,
+      "hash": "sha256-eaefbc2eb40e"
     },
     {
       "url": "_content/Assets/js/features/map/map-libre-services.js",
@@ -1018,13 +1018,13 @@
     },
     {
       "url": "_content/Assets/maps/dark.json",
-      "size": 30260,
-      "hash": "sha256-a632bce51db4"
+      "size": 323128,
+      "hash": "sha256-fdd5ce9368ce"
     },
     {
       "url": "_content/Assets/maps/light.json",
-      "size": 188922,
-      "hash": "sha256-bc0d1ba4fd20"
+      "size": 188742,
+      "hash": "sha256-8a5525cb1caa"
     }
   ]
 }

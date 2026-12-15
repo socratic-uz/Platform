@@ -116,22 +116,32 @@ export async function toggleSatelliteLayer() {
         if (!state.map.getLayer(layerId)) {
             const layers = state.map.getStyle()?.layers || [];
             const firstLabelOrOverlay = layers.find((l) =>
-                l.id === 'delivery-zone-fill' ||
-                l.id === 'organizations-unclustered' ||
+                l.id === 'zone-fill' ||
+                l.id === '3d-buildings' ||
+                l.type === 'line' ||
                 l.type === 'symbol'
             );
             state.map.addLayer({
                 id: layerId,
                 type: 'raster',
                 source: sourceId,
-                paint: { 'raster-opacity': 0.92 }
+                paint: { 'raster-opacity': 0.94 }
             }, firstLabelOrOverlay?.id);
         } else {
             state.map.setLayoutProperty(layerId, 'visibility', 'visible');
         }
-    } else if (state.map.getLayer(layerId)) {
-        state.map.setLayoutProperty(layerId, 'visibility', 'none');
+    } else {
+        if (state.map.getLayer(layerId)) {
+            state.map.setLayoutProperty(layerId, 'visibility', 'none');
+        }
+        const layers = state.map.getStyle()?.layers || [];
+        for (const l of layers) {
+            if (l.type === 'fill' && l.id !== 'zone-fill' && l.id !== 'country-fills' && l.id !== 'state-fills') {
+                state.map.setLayoutProperty(l.id, 'visibility', 'visible');
+            }
+        }
     }
+    applyOverlayVisibility();
     return state.satelliteEnabled;
 }
 
@@ -263,12 +273,29 @@ export function loadMapLibre() {
 }
 
 export async function ensureMap(styleUrl) {
-    if (state.ensureMapLock) {
-        return await state.ensureMapLock;
+    if (typeof document !== "undefined" && state.map && state.mapReady) {
+        const container = document.getElementById(MAP_CONTAINER_ID)
+            || document.querySelector("figure[map], .map-canvas");
+        if (container && state.map.getContainer() === container && container.isConnected) {
+            state.ensureMapLock = null;
+            return state.map;
+        }
     }
-    state.ensureMapLock = ensureMapInternal(styleUrl);
+    if (state.ensureMapLock) {
+        return await Promise.race([
+            state.ensureMapLock,
+            new Promise((resolve) => setTimeout(() => resolve(state.map || null), 4000))
+        ]);
+    }
+    state.ensureMapLock = Promise.race([
+        ensureMapInternal(styleUrl),
+        new Promise((resolve) => setTimeout(() => resolve(state.map || null), 5000))
+    ]);
     try {
-        return await state.ensureMapLock;
+        return await Promise.race([
+            state.ensureMapLock,
+            new Promise((resolve) => setTimeout(() => resolve(state.map || null), 4000))
+        ]);
     } finally {
         state.ensureMapLock = null;
     }
@@ -386,7 +413,9 @@ async function ensureMapInternal(styleUrl) {
                 style,
                 center: [69.2401, 41.2995],
                 zoom: 11,
-                antialias: true,
+                antialias: false,
+                fadeDuration: 150,
+                maxTileCacheSize: 64,
                 pitchWithRotate: true,
                 dragRotate: true,
                 touchPitch: true,
@@ -396,6 +425,17 @@ async function ensureMapInternal(styleUrl) {
             try {
                 state.map.addControl(new window.maplibregl.ScaleControl({ maxWidth: 120, unit: 'metric' }), 'bottom-left');
             } catch (e) { }
+
+            if (typeof document !== 'undefined' && !window.__socraticMapThemeObserver) {
+                window.__socraticMapThemeObserver = new MutationObserver(() => {
+                    const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+                    const nextStyle = isDark ? '/_content/Assets/maps/dark.json' : '/_content/Assets/maps/light.json';
+                    if (state.activeStyleUrl !== nextStyle) {
+                        setBaseMapStyle(nextStyle);
+                    }
+                });
+                window.__socraticMapThemeObserver.observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+            }
 
             state.map.on("load", () => {
                 console.log("MapLibre 'load' event fired");
@@ -1756,7 +1796,14 @@ export function clearDrawnPolygons() {
         state.activeDotNetRef.invokeMethodAsync("OnPolygonChanged", "");
     }
 }
-export async function destroyMap() {
+export async function destroyMap(force = false) {
+    if (!force && typeof document !== "undefined") {
+        const liveContainer = document.getElementById(MAP_CONTAINER_ID)
+            || document.querySelector("figure[map], .map-canvas");
+        if (liveContainer && liveContainer.isConnected && state.map && state.map.getContainer() === liveContainer) {
+            return;
+        }
+    }
     if (state.map) {
         try {
             state.map.remove();
