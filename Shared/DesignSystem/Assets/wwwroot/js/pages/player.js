@@ -33,17 +33,18 @@ export async function initPlayer(playerId = 'mediaPlayer', sourceId = 'videoSour
         if (!videoUrl && origUrl) {
             try {
                 const encodedOrig = encodeURIComponent(origUrl);
-                const apiUrl = window.location.hostname === 'identity.socratic.uz'
-                    ? `/api/instagram/video?url=${encodedOrig}`
-                    : `https://identity.socratic.uz/api/instagram/video?url=${encodedOrig}`;
+                const baseOrigin = window.location.hostname === 'identity.socratic.uz'
+                    ? ''
+                    : 'https://identity.socratic.uz';
+                const apiUrl = `${baseOrigin}/api/instagram/video?url=${encodedOrig}`;
                 const res = await fetch(apiUrl, { mode: 'cors' }).catch(() => null);
                 if (res && res.ok) {
                     const data = await res.json();
                     if (data?.videoUrl) {
-                        videoUrl = data.videoUrl.replace(/\\\//g, '/').replace(/\\u0026/g, '&');
+                        videoUrl = `${baseOrigin}/api/instagram/stream?url=${encodedOrig}`;
                     }
                     if (!thumbUrl && data?.thumbnailUrl) {
-                        thumbUrl = data.thumbnailUrl.replace(/\\\//g, '/').replace(/\\u0026/g, '&');
+                        thumbUrl = `${baseOrigin}/api/instagram/stream?url=${encodedOrig}&kind=thumb`;
                     }
                 }
             } catch (err) {
