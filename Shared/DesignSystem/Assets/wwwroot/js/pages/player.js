@@ -79,6 +79,20 @@ export async function initPlayer(playerId = 'mediaPlayer', sourceId = 'videoSour
     }
 }
 
+export function redirectIfTelegramStartParam() {
+    if (typeof window === 'undefined' || window.location.pathname === '/player') return;
+    let startParam = window.Telegram?.WebApp?.initDataUnsafe?.start_param || '';
+    if (!startParam && window.location.hash) {
+        const hashMatch = window.location.hash.match(/tgWebAppStartParam=([^&]+)/);
+        if (hashMatch) startParam = decodeURIComponent(hashMatch[1]);
+    }
+    if (startParam && startParam.startsWith('p_')) {
+        const shortcode = startParam.substring(2);
+        const orig = encodeURIComponent(`https://www.instagram.com/p/${shortcode}/`);
+        window.location.replace(`/player?orig=${orig}`);
+    }
+}
+
 export function autoMountPlayer() {
     if (typeof document === 'undefined') return;
     const player = document.getElementById('mediaPlayer') || document.querySelector('main[player] video');

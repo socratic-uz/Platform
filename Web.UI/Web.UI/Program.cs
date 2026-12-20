@@ -369,6 +369,20 @@ app.Use(async (context, next) =>
         }
     }
 
+    if (context.Request.Path == "/" && HttpMethods.IsGet(context.Request.Method))
+    {
+        var startParam = context.Request.Query["tgWebAppStartParam"].FirstOrDefault()
+            ?? context.Request.Query["startapp"].FirstOrDefault();
+
+        if (!string.IsNullOrWhiteSpace(startParam) && startParam.StartsWith("p_", StringComparison.Ordinal))
+        {
+            var shortcode = startParam[2..];
+            var orig = Uri.EscapeDataString($"https://www.instagram.com/p/{shortcode}/");
+            context.Response.Redirect($"/player?orig={orig}", permanent: false);
+            return;
+        }
+    }
+
     await next();
 });
 

@@ -37,6 +37,8 @@ import * as Home from './pages/home.js';
 import * as Landing from './pages/landing.js';
 import * as Player from './pages/player.js';
 
+Player.redirectIfTelegramStartParam();
+
 // ==========================================================================
 // Centralized Component Lifecycle Registrations (Single Observer)
 // ==========================================================================
