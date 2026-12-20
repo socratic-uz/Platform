@@ -12,6 +12,7 @@ export async function initPlayer(playerId = 'mediaPlayer', sourceId = 'videoSour
         const urlParams = new URLSearchParams(window.location.search);
         let videoUrl = urlParams.get('video');
         let origUrl = urlParams.get('orig');
+        let thumbUrl = urlParams.get('thumb');
 
         if (!videoUrl && !origUrl) {
             let startParam = window.Telegram?.WebApp?.initDataUnsafe?.start_param || '';
@@ -31,16 +32,18 @@ export async function initPlayer(playerId = 'mediaPlayer', sourceId = 'videoSour
 
         if (!videoUrl && origUrl) {
             try {
-                let apiUrl = '/api/instagram/video?url=' + encodeURIComponent(origUrl);
-                let res = await fetch(apiUrl).catch(() => null);
-                if (!res || !res.ok) {
-                    apiUrl = 'https://identity.socratic.uz/api/instagram/video?url=' + encodeURIComponent(origUrl);
-                    res = await fetch(apiUrl, { mode: 'cors' }).catch(() => null);
-                }
+                const encodedOrig = encodeURIComponent(origUrl);
+                const apiUrl = window.location.hostname === 'identity.socratic.uz'
+                    ? `/api/instagram/video?url=${encodedOrig}`
+                    : `https://identity.socratic.uz/api/instagram/video?url=${encodedOrig}`;
+                const res = await fetch(apiUrl, { mode: 'cors' }).catch(() => null);
                 if (res && res.ok) {
                     const data = await res.json();
                     if (data?.videoUrl) {
                         videoUrl = data.videoUrl.replace(/\\\//g, '/').replace(/\\u0026/g, '&');
+                    }
+                    if (!thumbUrl && data?.thumbnailUrl) {
+                        thumbUrl = data.thumbnailUrl.replace(/\\\//g, '/').replace(/\\u0026/g, '&');
                     }
                 }
             } catch (err) {
@@ -53,12 +56,18 @@ export async function initPlayer(playerId = 'mediaPlayer', sourceId = 'videoSour
         const loader = document.getElementById(loaderId);
 
         if (videoUrl && player && source) {
+            if (thumbUrl) {
+                player.poster = thumbUrl;
+            }
             source.src = videoUrl;
             player.removeAttribute('hidden');
             player.load();
             if (loader) loader.style.display = 'none';
             player.style.display = 'block';
-            player.play().catch(() => {});
+            player.play().catch(() => {
+                player.muted = true;
+                player.play().catch(() => {});
+            });
         } else if (loader) {
             const text = document.getElementById(textId);
             if (text) {
