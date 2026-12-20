@@ -11,7 +11,7 @@ namespace Assets.Constants
 {
     /// <summary>
     /// Strongly-typed string keys for <see cref="Microsoft.Extensions.Localization.IStringLocalizer"/>.
-    /// Total unique keys: 1862.
+    /// Total unique keys: 1885.
     /// </summary>
     public static class Loc
     {
@@ -471,7 +471,7 @@ namespace Assets.Constants
         }
 
         /// <summary>
-        /// Domain group: Common (606 keys). Use with <c>@using static Assets.Constants.Loc.Common;</c>.
+        /// Domain group: Common (652 keys). Use with <c>@using static Assets.Constants.Loc.Common;</c>.
         /// </summary>
         public static class Common
         {
@@ -1111,6 +1111,374 @@ namespace Assets.Constants
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Completed&quot;
             /// </summary>
             public const string CompletedText = "Completed";
+
+            /// <summary>
+            /// Key: <c>Contacting_JoinCall</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Тестовый WebRTC-звонок&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;WebRTC qo'ng'iroqni sinash&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Test WebRTC call&quot;
+            /// </summary>
+            public const string Contacting_JoinCall = "Contacting_JoinCall";
+
+            /// <summary>
+            /// Key: <c>Contacting_LeaveCall</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Завершить звонок&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Qo'ng'iroqni tugatish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;End call&quot;
+            /// </summary>
+            public const string Contacting_LeaveCall = "Contacting_LeaveCall";
+
+            /// <summary>
+            /// Key: <c>Contacting_ModePool</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Номер Socratic&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Socratic raqami&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Socratic Number&quot;
+            /// </summary>
+            public const string Contacting_ModePool = "Contacting_ModePool";
+
+            /// <summary>
+            /// Key: <c>Contacting_ModeTenant</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Свой GoIP / Android / SIP&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;O'z GoIP / Android / SIP&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Own GoIP / Android / SIP&quot;
+            /// </summary>
+            public const string Contacting_ModeTenant = "Contacting_ModeTenant";
+
+            /// <summary>
+            /// Key: <c>Contacting_MuteMic</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Выкл. микрофон&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Mikrofonni o'chirish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Mute mic&quot;
+            /// </summary>
+            public const string Contacting_MuteMic = "Contacting_MuteMic";
+
+            /// <summary>
+            /// Key: <c>Contacting_PhoneNumber</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Номер телефона&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Telefon raqami&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Phone number&quot;
+            /// </summary>
+            public const string Contacting_PhoneNumber = "Contacting_PhoneNumber";
+
+            /// <summary>
+            /// Key: <c>Contacting_RegisterLine</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Подключить линию&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Liniyani ulash&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Connect line&quot;
+            /// </summary>
+            public const string Contacting_RegisterLine = "Contacting_RegisterLine";
+
+            /// <summary>
+            /// Key: <c>Contacting_SipServer</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;SIP-сервер&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;SIP server&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;SIP server&quot;
+            /// </summary>
+            public const string Contacting_SipServer = "Contacting_SipServer";
+
+            /// <summary>
+            /// Key: <c>Contacting_SipUsername</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;SIP-логин (необязательно)&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;SIP login (ixtiyoriy)&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;SIP login (optional)&quot;
+            /// </summary>
+            public const string Contacting_SipUsername = "Contacting_SipUsername";
+
+            /// <summary>
+            /// Key: <c>Contacting_SmsEndpointUrl</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;URL шлюза (напр. http://100.100.139.63:8080)&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Shlyuz URL (mas. http://100.100.139.63:8080)&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Gateway URL (e.g. http://100.100.139.63:8080)&quot;
+            /// </summary>
+            public const string Contacting_SmsEndpointUrl = "Contacting_SmsEndpointUrl";
+
+            /// <summary>
+            /// Key: <c>Contacting_SmsPassword</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Пароль / Секрет&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Parol / Maxfiy kalit&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Password / API secret&quot;
+            /// </summary>
+            public const string Contacting_SmsPassword = "Contacting_SmsPassword";
+
+            /// <summary>
+            /// Key: <c>Contacting_SmsProviderAndroid</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Android SMS Gateway&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Android SMS Gateway&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Android SMS Gateway&quot;
+            /// </summary>
+            public const string Contacting_SmsProviderAndroid = "Contacting_SmsProviderAndroid";
+
+            /// <summary>
+            /// Key: <c>Contacting_SmsProviderEskiz</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Eskiz.uz&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Eskiz.uz&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Eskiz.uz&quot;
+            /// </summary>
+            public const string Contacting_SmsProviderEskiz = "Contacting_SmsProviderEskiz";
+
+            /// <summary>
+            /// Key: <c>Contacting_SmsSave</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Сохранить SMS-шлюз&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;SMS shlyuzni saqlash&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Save SMS gateway&quot;
+            /// </summary>
+            public const string Contacting_SmsSave = "Contacting_SmsSave";
+
+            /// <summary>
+            /// Key: <c>Contacting_SmsSaved</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;SMS-шлюз сохранён&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;SMS shlyuz saqlandi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;SMS gateway saved&quot;
+            /// </summary>
+            public const string Contacting_SmsSaved = "Contacting_SmsSaved";
+
+            /// <summary>
+            /// Key: <c>Contacting_SmsSenderId</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Sender ID (необязательно)&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Sender ID (ixtiyoriy)&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Sender ID (optional)&quot;
+            /// </summary>
+            public const string Contacting_SmsSenderId = "Contacting_SmsSenderId";
+
+            /// <summary>
+            /// Key: <c>Contacting_SmsSendTest</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Отправить тест SMS&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Sinov SMS yuborish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Send test SMS&quot;
+            /// </summary>
+            public const string Contacting_SmsSendTest = "Contacting_SmsSendTest";
+
+            /// <summary>
+            /// Key: <c>Contacting_SmsTestPhone</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Тестовый номер (+998...)&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Sinov raqami (+998...)&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Test recipient phone (+998...)&quot;
+            /// </summary>
+            public const string Contacting_SmsTestPhone = "Contacting_SmsTestPhone";
+
+            /// <summary>
+            /// Key: <c>Contacting_SmsTestSent</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Тест SMS отправлен&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Sinov SMS yuborildi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Test SMS accepted&quot;
+            /// </summary>
+            public const string Contacting_SmsTestSent = "Contacting_SmsTestSent";
+
+            /// <summary>
+            /// Key: <c>Contacting_SmsTitle</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;SMS-шлюз&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;SMS shlyuz&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;SMS Gateway&quot;
+            /// </summary>
+            public const string Contacting_SmsTitle = "Contacting_SmsTitle";
+
+            /// <summary>
+            /// Key: <c>Contacting_SmsUsername</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Логин / Email&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Login / Email&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Login / Email&quot;
+            /// </summary>
+            public const string Contacting_SmsUsername = "Contacting_SmsUsername";
+
+            /// <summary>
+            /// Key: <c>Contacting_Title</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Телефония и голосовые линии&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Telefoniya va ovozli liniyalar&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Telephony &amp;amp; Voice Lines&quot;
+            /// </summary>
+            public const string Contacting_Title = "Contacting_Title";
+
+            /// <summary>
+            /// Key: <c>Contacting_UnmuteMic</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Вкл. микрофон&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Mikrofonni yoqish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Unmute mic&quot;
+            /// </summary>
+            public const string Contacting_UnmuteMic = "Contacting_UnmuteMic";
+
+            /// <summary>
+            /// Key: <c>Contacting_JoinCall</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Тестовый WebRTC-звонок&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;WebRTC qo'ng'iroqni sinash&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Test WebRTC call&quot;
+            /// </summary>
+            public const string ContactingJoinCall = "Contacting_JoinCall";
+
+            /// <summary>
+            /// Key: <c>Contacting_LeaveCall</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Завершить звонок&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Qo'ng'iroqni tugatish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;End call&quot;
+            /// </summary>
+            public const string ContactingLeaveCall = "Contacting_LeaveCall";
+
+            /// <summary>
+            /// Key: <c>Contacting_ModePool</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Номер Socratic&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Socratic raqami&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Socratic Number&quot;
+            /// </summary>
+            public const string ContactingModePool = "Contacting_ModePool";
+
+            /// <summary>
+            /// Key: <c>Contacting_ModeTenant</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Свой GoIP / Android / SIP&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;O'z GoIP / Android / SIP&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Own GoIP / Android / SIP&quot;
+            /// </summary>
+            public const string ContactingModeTenant = "Contacting_ModeTenant";
+
+            /// <summary>
+            /// Key: <c>Contacting_MuteMic</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Выкл. микрофон&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Mikrofonni o'chirish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Mute mic&quot;
+            /// </summary>
+            public const string ContactingMuteMic = "Contacting_MuteMic";
+
+            /// <summary>
+            /// Key: <c>Contacting_PhoneNumber</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Номер телефона&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Telefon raqami&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Phone number&quot;
+            /// </summary>
+            public const string ContactingPhoneNumber = "Contacting_PhoneNumber";
+
+            /// <summary>
+            /// Key: <c>Contacting_RegisterLine</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Подключить линию&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Liniyani ulash&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Connect line&quot;
+            /// </summary>
+            public const string ContactingRegisterLine = "Contacting_RegisterLine";
+
+            /// <summary>
+            /// Key: <c>Contacting_SipServer</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;SIP-сервер&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;SIP server&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;SIP server&quot;
+            /// </summary>
+            public const string ContactingSipServer = "Contacting_SipServer";
+
+            /// <summary>
+            /// Key: <c>Contacting_SipUsername</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;SIP-логин (необязательно)&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;SIP login (ixtiyoriy)&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;SIP login (optional)&quot;
+            /// </summary>
+            public const string ContactingSipUsername = "Contacting_SipUsername";
+
+            /// <summary>
+            /// Key: <c>Contacting_SmsEndpointUrl</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;URL шлюза (напр. http://100.100.139.63:8080)&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Shlyuz URL (mas. http://100.100.139.63:8080)&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Gateway URL (e.g. http://100.100.139.63:8080)&quot;
+            /// </summary>
+            public const string ContactingSmsEndpointUrl = "Contacting_SmsEndpointUrl";
+
+            /// <summary>
+            /// Key: <c>Contacting_SmsPassword</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Пароль / Секрет&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Parol / Maxfiy kalit&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Password / API secret&quot;
+            /// </summary>
+            public const string ContactingSmsPassword = "Contacting_SmsPassword";
+
+            /// <summary>
+            /// Key: <c>Contacting_SmsProviderAndroid</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Android SMS Gateway&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Android SMS Gateway&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Android SMS Gateway&quot;
+            /// </summary>
+            public const string ContactingSmsProviderAndroid = "Contacting_SmsProviderAndroid";
+
+            /// <summary>
+            /// Key: <c>Contacting_SmsProviderEskiz</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Eskiz.uz&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Eskiz.uz&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Eskiz.uz&quot;
+            /// </summary>
+            public const string ContactingSmsProviderEskiz = "Contacting_SmsProviderEskiz";
+
+            /// <summary>
+            /// Key: <c>Contacting_SmsSave</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Сохранить SMS-шлюз&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;SMS shlyuzni saqlash&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Save SMS gateway&quot;
+            /// </summary>
+            public const string ContactingSmsSave = "Contacting_SmsSave";
+
+            /// <summary>
+            /// Key: <c>Contacting_SmsSaved</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;SMS-шлюз сохранён&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;SMS shlyuz saqlandi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;SMS gateway saved&quot;
+            /// </summary>
+            public const string ContactingSmsSaved = "Contacting_SmsSaved";
+
+            /// <summary>
+            /// Key: <c>Contacting_SmsSenderId</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Sender ID (необязательно)&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Sender ID (ixtiyoriy)&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Sender ID (optional)&quot;
+            /// </summary>
+            public const string ContactingSmsSenderId = "Contacting_SmsSenderId";
+
+            /// <summary>
+            /// Key: <c>Contacting_SmsSendTest</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Отправить тест SMS&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Sinov SMS yuborish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Send test SMS&quot;
+            /// </summary>
+            public const string ContactingSmsSendTest = "Contacting_SmsSendTest";
+
+            /// <summary>
+            /// Key: <c>Contacting_SmsTestPhone</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Тестовый номер (+998...)&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Sinov raqami (+998...)&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Test recipient phone (+998...)&quot;
+            /// </summary>
+            public const string ContactingSmsTestPhone = "Contacting_SmsTestPhone";
+
+            /// <summary>
+            /// Key: <c>Contacting_SmsTestSent</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Тест SMS отправлен&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Sinov SMS yuborildi&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Test SMS accepted&quot;
+            /// </summary>
+            public const string ContactingSmsTestSent = "Contacting_SmsTestSent";
+
+            /// <summary>
+            /// Key: <c>Contacting_SmsTitle</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;SMS-шлюз&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;SMS shlyuz&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;SMS Gateway&quot;
+            /// </summary>
+            public const string ContactingSmsTitle = "Contacting_SmsTitle";
+
+            /// <summary>
+            /// Key: <c>Contacting_SmsUsername</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Логин / Email&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Login / Email&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Login / Email&quot;
+            /// </summary>
+            public const string ContactingSmsUsername = "Contacting_SmsUsername";
+
+            /// <summary>
+            /// Key: <c>Contacting_Title</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Телефония и голосовые линии&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Telefoniya va ovozli liniyalar&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Telephony &amp;amp; Voice Lines&quot;
+            /// </summary>
+            public const string ContactingTitle = "Contacting_Title";
+
+            /// <summary>
+            /// Key: <c>Contacting_UnmuteMic</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Вкл. микрофон&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Mikrofonni yoqish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Unmute mic&quot;
+            /// </summary>
+            public const string ContactingUnmuteMic = "Contacting_UnmuteMic";
 
             /// <summary>
             /// Key: <c>Control panel</c><br/>
@@ -42654,6 +43022,374 @@ namespace Assets.Constants
         /// &#x1F1EC;&#x1F1E7; EN: &quot;Confirm&quot;
         /// </summary>
         public const string Confirm = "Confirm";
+
+        /// <summary>
+        /// Key: <c>Contacting_JoinCall</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Тестовый WebRTC-звонок&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;WebRTC qo'ng'iroqni sinash&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Test WebRTC call&quot;
+        /// </summary>
+        public const string Contacting_JoinCall = "Contacting_JoinCall";
+
+        /// <summary>
+        /// Key: <c>Contacting_LeaveCall</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Завершить звонок&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Qo'ng'iroqni tugatish&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;End call&quot;
+        /// </summary>
+        public const string Contacting_LeaveCall = "Contacting_LeaveCall";
+
+        /// <summary>
+        /// Key: <c>Contacting_ModePool</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Номер Socratic&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Socratic raqami&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Socratic Number&quot;
+        /// </summary>
+        public const string Contacting_ModePool = "Contacting_ModePool";
+
+        /// <summary>
+        /// Key: <c>Contacting_ModeTenant</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Свой GoIP / Android / SIP&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;O'z GoIP / Android / SIP&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Own GoIP / Android / SIP&quot;
+        /// </summary>
+        public const string Contacting_ModeTenant = "Contacting_ModeTenant";
+
+        /// <summary>
+        /// Key: <c>Contacting_MuteMic</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Выкл. микрофон&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Mikrofonni o'chirish&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Mute mic&quot;
+        /// </summary>
+        public const string Contacting_MuteMic = "Contacting_MuteMic";
+
+        /// <summary>
+        /// Key: <c>Contacting_PhoneNumber</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Номер телефона&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Telefon raqami&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Phone number&quot;
+        /// </summary>
+        public const string Contacting_PhoneNumber = "Contacting_PhoneNumber";
+
+        /// <summary>
+        /// Key: <c>Contacting_RegisterLine</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Подключить линию&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Liniyani ulash&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Connect line&quot;
+        /// </summary>
+        public const string Contacting_RegisterLine = "Contacting_RegisterLine";
+
+        /// <summary>
+        /// Key: <c>Contacting_SipServer</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;SIP-сервер&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;SIP server&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;SIP server&quot;
+        /// </summary>
+        public const string Contacting_SipServer = "Contacting_SipServer";
+
+        /// <summary>
+        /// Key: <c>Contacting_SipUsername</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;SIP-логин (необязательно)&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;SIP login (ixtiyoriy)&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;SIP login (optional)&quot;
+        /// </summary>
+        public const string Contacting_SipUsername = "Contacting_SipUsername";
+
+        /// <summary>
+        /// Key: <c>Contacting_SmsEndpointUrl</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;URL шлюза (напр. http://100.100.139.63:8080)&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Shlyuz URL (mas. http://100.100.139.63:8080)&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Gateway URL (e.g. http://100.100.139.63:8080)&quot;
+        /// </summary>
+        public const string Contacting_SmsEndpointUrl = "Contacting_SmsEndpointUrl";
+
+        /// <summary>
+        /// Key: <c>Contacting_SmsPassword</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Пароль / Секрет&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Parol / Maxfiy kalit&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Password / API secret&quot;
+        /// </summary>
+        public const string Contacting_SmsPassword = "Contacting_SmsPassword";
+
+        /// <summary>
+        /// Key: <c>Contacting_SmsProviderAndroid</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Android SMS Gateway&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Android SMS Gateway&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Android SMS Gateway&quot;
+        /// </summary>
+        public const string Contacting_SmsProviderAndroid = "Contacting_SmsProviderAndroid";
+
+        /// <summary>
+        /// Key: <c>Contacting_SmsProviderEskiz</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Eskiz.uz&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Eskiz.uz&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Eskiz.uz&quot;
+        /// </summary>
+        public const string Contacting_SmsProviderEskiz = "Contacting_SmsProviderEskiz";
+
+        /// <summary>
+        /// Key: <c>Contacting_SmsSave</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Сохранить SMS-шлюз&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;SMS shlyuzni saqlash&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Save SMS gateway&quot;
+        /// </summary>
+        public const string Contacting_SmsSave = "Contacting_SmsSave";
+
+        /// <summary>
+        /// Key: <c>Contacting_SmsSaved</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;SMS-шлюз сохранён&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;SMS shlyuz saqlandi&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;SMS gateway saved&quot;
+        /// </summary>
+        public const string Contacting_SmsSaved = "Contacting_SmsSaved";
+
+        /// <summary>
+        /// Key: <c>Contacting_SmsSenderId</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Sender ID (необязательно)&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Sender ID (ixtiyoriy)&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Sender ID (optional)&quot;
+        /// </summary>
+        public const string Contacting_SmsSenderId = "Contacting_SmsSenderId";
+
+        /// <summary>
+        /// Key: <c>Contacting_SmsSendTest</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Отправить тест SMS&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Sinov SMS yuborish&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Send test SMS&quot;
+        /// </summary>
+        public const string Contacting_SmsSendTest = "Contacting_SmsSendTest";
+
+        /// <summary>
+        /// Key: <c>Contacting_SmsTestPhone</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Тестовый номер (+998...)&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Sinov raqami (+998...)&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Test recipient phone (+998...)&quot;
+        /// </summary>
+        public const string Contacting_SmsTestPhone = "Contacting_SmsTestPhone";
+
+        /// <summary>
+        /// Key: <c>Contacting_SmsTestSent</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Тест SMS отправлен&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Sinov SMS yuborildi&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Test SMS accepted&quot;
+        /// </summary>
+        public const string Contacting_SmsTestSent = "Contacting_SmsTestSent";
+
+        /// <summary>
+        /// Key: <c>Contacting_SmsTitle</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;SMS-шлюз&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;SMS shlyuz&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;SMS Gateway&quot;
+        /// </summary>
+        public const string Contacting_SmsTitle = "Contacting_SmsTitle";
+
+        /// <summary>
+        /// Key: <c>Contacting_SmsUsername</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Логин / Email&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Login / Email&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Login / Email&quot;
+        /// </summary>
+        public const string Contacting_SmsUsername = "Contacting_SmsUsername";
+
+        /// <summary>
+        /// Key: <c>Contacting_Title</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Телефония и голосовые линии&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Telefoniya va ovozli liniyalar&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Telephony &amp;amp; Voice Lines&quot;
+        /// </summary>
+        public const string Contacting_Title = "Contacting_Title";
+
+        /// <summary>
+        /// Key: <c>Contacting_UnmuteMic</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Вкл. микрофон&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Mikrofonni yoqish&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Unmute mic&quot;
+        /// </summary>
+        public const string Contacting_UnmuteMic = "Contacting_UnmuteMic";
+
+        /// <summary>
+        /// Key: <c>Contacting_JoinCall</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Тестовый WebRTC-звонок&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;WebRTC qo'ng'iroqni sinash&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Test WebRTC call&quot;
+        /// </summary>
+        public const string ContactingJoinCall = "Contacting_JoinCall";
+
+        /// <summary>
+        /// Key: <c>Contacting_LeaveCall</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Завершить звонок&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Qo'ng'iroqni tugatish&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;End call&quot;
+        /// </summary>
+        public const string ContactingLeaveCall = "Contacting_LeaveCall";
+
+        /// <summary>
+        /// Key: <c>Contacting_ModePool</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Номер Socratic&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Socratic raqami&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Socratic Number&quot;
+        /// </summary>
+        public const string ContactingModePool = "Contacting_ModePool";
+
+        /// <summary>
+        /// Key: <c>Contacting_ModeTenant</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Свой GoIP / Android / SIP&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;O'z GoIP / Android / SIP&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Own GoIP / Android / SIP&quot;
+        /// </summary>
+        public const string ContactingModeTenant = "Contacting_ModeTenant";
+
+        /// <summary>
+        /// Key: <c>Contacting_MuteMic</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Выкл. микрофон&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Mikrofonni o'chirish&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Mute mic&quot;
+        /// </summary>
+        public const string ContactingMuteMic = "Contacting_MuteMic";
+
+        /// <summary>
+        /// Key: <c>Contacting_PhoneNumber</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Номер телефона&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Telefon raqami&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Phone number&quot;
+        /// </summary>
+        public const string ContactingPhoneNumber = "Contacting_PhoneNumber";
+
+        /// <summary>
+        /// Key: <c>Contacting_RegisterLine</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Подключить линию&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Liniyani ulash&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Connect line&quot;
+        /// </summary>
+        public const string ContactingRegisterLine = "Contacting_RegisterLine";
+
+        /// <summary>
+        /// Key: <c>Contacting_SipServer</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;SIP-сервер&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;SIP server&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;SIP server&quot;
+        /// </summary>
+        public const string ContactingSipServer = "Contacting_SipServer";
+
+        /// <summary>
+        /// Key: <c>Contacting_SipUsername</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;SIP-логин (необязательно)&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;SIP login (ixtiyoriy)&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;SIP login (optional)&quot;
+        /// </summary>
+        public const string ContactingSipUsername = "Contacting_SipUsername";
+
+        /// <summary>
+        /// Key: <c>Contacting_SmsEndpointUrl</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;URL шлюза (напр. http://100.100.139.63:8080)&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Shlyuz URL (mas. http://100.100.139.63:8080)&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Gateway URL (e.g. http://100.100.139.63:8080)&quot;
+        /// </summary>
+        public const string ContactingSmsEndpointUrl = "Contacting_SmsEndpointUrl";
+
+        /// <summary>
+        /// Key: <c>Contacting_SmsPassword</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Пароль / Секрет&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Parol / Maxfiy kalit&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Password / API secret&quot;
+        /// </summary>
+        public const string ContactingSmsPassword = "Contacting_SmsPassword";
+
+        /// <summary>
+        /// Key: <c>Contacting_SmsProviderAndroid</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Android SMS Gateway&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Android SMS Gateway&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Android SMS Gateway&quot;
+        /// </summary>
+        public const string ContactingSmsProviderAndroid = "Contacting_SmsProviderAndroid";
+
+        /// <summary>
+        /// Key: <c>Contacting_SmsProviderEskiz</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Eskiz.uz&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Eskiz.uz&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Eskiz.uz&quot;
+        /// </summary>
+        public const string ContactingSmsProviderEskiz = "Contacting_SmsProviderEskiz";
+
+        /// <summary>
+        /// Key: <c>Contacting_SmsSave</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Сохранить SMS-шлюз&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;SMS shlyuzni saqlash&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Save SMS gateway&quot;
+        /// </summary>
+        public const string ContactingSmsSave = "Contacting_SmsSave";
+
+        /// <summary>
+        /// Key: <c>Contacting_SmsSaved</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;SMS-шлюз сохранён&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;SMS shlyuz saqlandi&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;SMS gateway saved&quot;
+        /// </summary>
+        public const string ContactingSmsSaved = "Contacting_SmsSaved";
+
+        /// <summary>
+        /// Key: <c>Contacting_SmsSenderId</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Sender ID (необязательно)&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Sender ID (ixtiyoriy)&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Sender ID (optional)&quot;
+        /// </summary>
+        public const string ContactingSmsSenderId = "Contacting_SmsSenderId";
+
+        /// <summary>
+        /// Key: <c>Contacting_SmsSendTest</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Отправить тест SMS&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Sinov SMS yuborish&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Send test SMS&quot;
+        /// </summary>
+        public const string ContactingSmsSendTest = "Contacting_SmsSendTest";
+
+        /// <summary>
+        /// Key: <c>Contacting_SmsTestPhone</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Тестовый номер (+998...)&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Sinov raqami (+998...)&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Test recipient phone (+998...)&quot;
+        /// </summary>
+        public const string ContactingSmsTestPhone = "Contacting_SmsTestPhone";
+
+        /// <summary>
+        /// Key: <c>Contacting_SmsTestSent</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Тест SMS отправлен&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Sinov SMS yuborildi&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Test SMS accepted&quot;
+        /// </summary>
+        public const string ContactingSmsTestSent = "Contacting_SmsTestSent";
+
+        /// <summary>
+        /// Key: <c>Contacting_SmsTitle</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;SMS-шлюз&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;SMS shlyuz&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;SMS Gateway&quot;
+        /// </summary>
+        public const string ContactingSmsTitle = "Contacting_SmsTitle";
+
+        /// <summary>
+        /// Key: <c>Contacting_SmsUsername</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Логин / Email&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Login / Email&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Login / Email&quot;
+        /// </summary>
+        public const string ContactingSmsUsername = "Contacting_SmsUsername";
+
+        /// <summary>
+        /// Key: <c>Contacting_Title</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Телефония и голосовые линии&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Telefoniya va ovozli liniyalar&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Telephony &amp;amp; Voice Lines&quot;
+        /// </summary>
+        public const string ContactingTitle = "Contacting_Title";
+
+        /// <summary>
+        /// Key: <c>Contacting_UnmuteMic</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Вкл. микрофон&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Mikrofonni yoqish&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Unmute mic&quot;
+        /// </summary>
+        public const string ContactingUnmuteMic = "Contacting_UnmuteMic";
 
         /// <summary>
         /// Key: <c>Control panel</c><br/>

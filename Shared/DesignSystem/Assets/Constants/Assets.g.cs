@@ -85,6 +85,7 @@ namespace Assets.Constants
         public const string Home = "./_content/Assets/js/pages/home.js";
         public const string Landing = "./_content/Assets/js/pages/landing.js";
         public const string Lifecycle = "./_content/Assets/js/lifecycle.js";
+        public const string LivekitBridge = "./_content/Assets/js/livekit-bridge.js";
         public const string Map = "./_content/Assets/js/features/map/map.js";
         public const string MapLibreCore = "./_content/Assets/js/features/map/map-libre-core.js";
         public const string MapLibreLayers = "./_content/Assets/js/features/map/map-libre-layers.js";

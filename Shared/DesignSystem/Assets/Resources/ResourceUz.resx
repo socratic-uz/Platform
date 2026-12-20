@@ -5436,4 +5436,27 @@
   <data name="Home_FilterPets" xml:space="preserve"><value>Hayvonlar do&apos;konlari</value></data>
   <data name="Home_FilterHomeGoods" xml:space="preserve"><value>Uy-ro&apos;zg&apos;or</value></data>
   <data name="Home_FilterKids" xml:space="preserve"><value>Bolalar</value></data>
+  <data name="Contacting_Title" xml:space="preserve"><value>Telefoniya va ovozli liniyalar</value></data>
+  <data name="Contacting_ModePool" xml:space="preserve"><value>Socratic raqami</value></data>
+  <data name="Contacting_ModeTenant" xml:space="preserve"><value>O'z GoIP / Android / SIP</value></data>
+  <data name="Contacting_PhoneNumber" xml:space="preserve"><value>Telefon raqami</value></data>
+  <data name="Contacting_SipUsername" xml:space="preserve"><value>SIP login (ixtiyoriy)</value></data>
+  <data name="Contacting_RegisterLine" xml:space="preserve"><value>Liniyani ulash</value></data>
+  <data name="Contacting_SipServer" xml:space="preserve"><value>SIP server</value></data>
+  <data name="Contacting_JoinCall" xml:space="preserve"><value>WebRTC qo'ng'iroqni sinash</value></data>
+  <data name="Contacting_LeaveCall" xml:space="preserve"><value>Qo'ng'iroqni tugatish</value></data>
+  <data name="Contacting_MuteMic" xml:space="preserve"><value>Mikrofonni o'chirish</value></data>
+  <data name="Contacting_UnmuteMic" xml:space="preserve"><value>Mikrofonni yoqish</value></data>
+  <data name="Contacting_SmsTitle" xml:space="preserve"><value>SMS shlyuz</value></data>
+  <data name="Contacting_SmsProviderAndroid" xml:space="preserve"><value>Android SMS Gateway</value></data>
+  <data name="Contacting_SmsProviderEskiz" xml:space="preserve"><value>Eskiz.uz</value></data>
+  <data name="Contacting_SmsEndpointUrl" xml:space="preserve"><value>Shlyuz URL (mas. http://100.100.139.63:8080)</value></data>
+  <data name="Contacting_SmsSenderId" xml:space="preserve"><value>Sender ID (ixtiyoriy)</value></data>
+  <data name="Contacting_SmsUsername" xml:space="preserve"><value>Login / Email</value></data>
+  <data name="Contacting_SmsPassword" xml:space="preserve"><value>Parol / Maxfiy kalit</value></data>
+  <data name="Contacting_SmsSave" xml:space="preserve"><value>SMS shlyuzni saqlash</value></data>
+  <data name="Contacting_SmsSaved" xml:space="preserve"><value>SMS shlyuz saqlandi</value></data>
+  <data name="Contacting_SmsTestPhone" xml:space="preserve"><value>Sinov raqami (+998...)</value></data>
+  <data name="Contacting_SmsSendTest" xml:space="preserve"><value>Sinov SMS yuborish</value></data>
+  <data name="Contacting_SmsTestSent" xml:space="preserve"><value>Sinov SMS yuborildi</value></data>
 </root>

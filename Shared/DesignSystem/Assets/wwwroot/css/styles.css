@@ -98,6 +98,7 @@
 @import "pages/analytics.css" layer(pages);
 @import "pages/auth.css" layer(pages);
 @import "pages/chat.css" layer(pages);
+@import "pages/contacting.css" layer(pages);
 @import "pages/detector.css" layer(pages);
 @import "pages/docs.css" layer(pages);
 @import "pages/help.css" layer(pages);

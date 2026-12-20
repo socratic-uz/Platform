@@ -93,6 +93,9 @@ namespace Infrastructure.Core
             services.AddGrpcClient<Ordering.Application.Protos.OrderService.OrderServiceClient>(configuration[ORDERING_SERVICE_URL]);
             services.AddGrpcClient<Ordering.Application.Protos.OrderItemService.OrderItemServiceClient>(configuration[ORDERING_SERVICE_URL]);
             services.AddGrpcClient<PaymentServiceClient>(configuration[PAYING_SERVICE_URL]);
+            services.AddGrpcClient<Contacting.Application.Protos.ContactingService.ContactingServiceClient>(
+                configuration["CONTACTING-SERVICE-URL"] ?? "https://contact.socratic.uz");
+            services.AddScoped<Infrastructure.Gateways.ILiveKitRoomGateway, Infrastructure.Gateways.LiveKitRoomGateway>();
             services.AddGrpcClientWrappers();
             services.AddScoped<IServiceClientFactory, ServiceClientFactory>();
 

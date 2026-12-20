@@ -5436,4 +5436,27 @@
   <data name="Home_FilterPets" xml:space="preserve"><value>Pet shops</value></data>
   <data name="Home_FilterHomeGoods" xml:space="preserve"><value>Home goods</value></data>
   <data name="Home_FilterKids" xml:space="preserve"><value>Kids</value></data>
+  <data name="Contacting_Title" xml:space="preserve"><value>Telephony &amp; Voice Lines</value></data>
+  <data name="Contacting_ModePool" xml:space="preserve"><value>Socratic Number</value></data>
+  <data name="Contacting_ModeTenant" xml:space="preserve"><value>Own GoIP / Android / SIP</value></data>
+  <data name="Contacting_PhoneNumber" xml:space="preserve"><value>Phone number</value></data>
+  <data name="Contacting_SipUsername" xml:space="preserve"><value>SIP login (optional)</value></data>
+  <data name="Contacting_RegisterLine" xml:space="preserve"><value>Connect line</value></data>
+  <data name="Contacting_SipServer" xml:space="preserve"><value>SIP server</value></data>
+  <data name="Contacting_JoinCall" xml:space="preserve"><value>Test WebRTC call</value></data>
+  <data name="Contacting_LeaveCall" xml:space="preserve"><value>End call</value></data>
+  <data name="Contacting_MuteMic" xml:space="preserve"><value>Mute mic</value></data>
+  <data name="Contacting_UnmuteMic" xml:space="preserve"><value>Unmute mic</value></data>
+  <data name="Contacting_SmsTitle" xml:space="preserve"><value>SMS Gateway</value></data>
+  <data name="Contacting_SmsProviderAndroid" xml:space="preserve"><value>Android SMS Gateway</value></data>
+  <data name="Contacting_SmsProviderEskiz" xml:space="preserve"><value>Eskiz.uz</value></data>
+  <data name="Contacting_SmsEndpointUrl" xml:space="preserve"><value>Gateway URL (e.g. http://100.100.139.63:8080)</value></data>
+  <data name="Contacting_SmsSenderId" xml:space="preserve"><value>Sender ID (optional)</value></data>
+  <data name="Contacting_SmsUsername" xml:space="preserve"><value>Login / Email</value></data>
+  <data name="Contacting_SmsPassword" xml:space="preserve"><value>Password / API secret</value></data>
+  <data name="Contacting_SmsSave" xml:space="preserve"><value>Save SMS gateway</value></data>
+  <data name="Contacting_SmsSaved" xml:space="preserve"><value>SMS gateway saved</value></data>
+  <data name="Contacting_SmsTestPhone" xml:space="preserve"><value>Test recipient phone (+998...)</value></data>
+  <data name="Contacting_SmsSendTest" xml:space="preserve"><value>Send test SMS</value></data>
+  <data name="Contacting_SmsTestSent" xml:space="preserve"><value>Test SMS accepted</value></data>
 </root>

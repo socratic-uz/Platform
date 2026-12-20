@@ -1,0 +1,49 @@
+@layer pages {
+  main[contacting] {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--md-sys-spacing-4);
+    align-content: start;
+    width: 100%;
+    min-width: 0;
+  }
+
+  main[contacting] > h1 {
+    margin: 0;
+    color: var(--md-sys-color-on-surface);
+  }
+
+  main[contacting] > section {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--md-sys-spacing-3);
+    padding: var(--md-sys-spacing-4);
+    border-radius: var(--md-sys-shape-corner-large);
+    background: var(--md-sys-color-surface-container-low);
+    min-width: 0;
+  }
+
+  main[contacting] > section > fieldset {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: var(--md-sys-spacing-3);
+    border: 0;
+    padding: 0;
+    margin: 0;
+    min-width: 0;
+  }
+
+  main[contacting] > section > footer {
+    display: grid;
+    grid-auto-flow: column;
+    justify-content: start;
+    gap: var(--md-sys-spacing-2);
+  }
+
+  main[contacting] > section > dl {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: var(--md-sys-spacing-1) var(--md-sys-spacing-3);
+    margin: 0;
+  }
+}

@@ -38,6 +38,7 @@
 		<Protobuf GrpcServices="Client" Include="$(OrderingProtos)Order.proto" Link="Protos\Order.proto" ProtoRoot="$(Ordering)" AdditionalImportDirs="$(SharedKernelDir)" />
 		<Protobuf GrpcServices="Client" Include="$(OrderingProtos)OrderItem.proto" Link="Protos\OrderItem.proto" ProtoRoot="$(Ordering)" AdditionalImportDirs="$(SharedKernelDir)" />
 		<Protobuf GrpcServices="Client" Include="$(PayingProtos)Payment.proto" Link="Protos\Payment.proto" ProtoRoot="$(Paying)" AdditionalImportDirs="$(SharedKernelDir)" />
+		<Protobuf GrpcServices="Client" Include="$(ContactingProtos)Contacting.proto" Link="Protos\Contacting.proto" ProtoRoot="$(Contacting)" AdditionalImportDirs="$(SharedKernelDir)" />
 
 		<Protobuf GrpcServices="Client" Include="$(ShoppingProtos)Product.proto" Link="Protos\Product.proto" ProtoRoot="$(Shopping)" AdditionalImportDirs="$(SharedKernelDir)" />
 		<Protobuf GrpcServices="Client" Include="$(ShoppingProtos)Wish.proto" Link="Protos\Wish.proto" ProtoRoot="$(Shopping)" AdditionalImportDirs="$(SharedKernelDir)" />

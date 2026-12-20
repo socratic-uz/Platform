@@ -232,6 +232,11 @@
       "hash": "sha256-4455d643250d"
     },
     {
+      "url": "_content/Assets/css/pages/contacting.css",
+      "size": 1152,
+      "hash": "sha256-34560e7a6fcd"
+    },
+    {
       "url": "_content/Assets/css/pages/detector.css",
       "size": 14240,
       "hash": "sha256-1ed58358bc4c"
@@ -318,8 +323,8 @@
     },
     {
       "url": "_content/Assets/css/styles.css",
-      "size": 5582,
-      "hash": "sha256-2748704f9686"
+      "size": 5627,
+      "hash": "sha256-5e192bc3f557"
     },
     {
       "url": "_content/Assets/css/tokens/border.css",
@@ -957,6 +962,11 @@
       "hash": "sha256-55132fb27e43"
     },
     {
+      "url": "_content/Assets/js/livekit-bridge.js",
+      "size": 1315,
+      "hash": "sha256-5c7f940ac59c"
+    },
+    {
       "url": "_content/Assets/js/pages/home.js",
       "size": 1358,
       "hash": "sha256-ad9b21655234"
@@ -968,13 +978,13 @@
     },
     {
       "url": "_content/Assets/js/pages/player.js",
-      "size": 3308,
-      "hash": "sha256-84e2fa890669"
+      "size": 4540,
+      "hash": "sha256-0226159bcb59"
     },
     {
       "url": "_content/Assets/js/scripts.js",
-      "size": 4392,
-      "hash": "sha256-89d5f71f9d18"
+      "size": 4432,
+      "hash": "sha256-9bbbbd29e8cd"
     },
     {
       "url": "_content/Assets/js/wasm-boot.js",

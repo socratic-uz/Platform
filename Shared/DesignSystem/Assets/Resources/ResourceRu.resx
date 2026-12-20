@@ -5436,4 +5436,27 @@
   <data name="Home_FilterPets" xml:space="preserve"><value>Зоомагазины</value></data>
   <data name="Home_FilterHomeGoods" xml:space="preserve"><value>Для дома</value></data>
   <data name="Home_FilterKids" xml:space="preserve"><value>Детские</value></data>
+  <data name="Contacting_Title" xml:space="preserve"><value>Телефония и голосовые линии</value></data>
+  <data name="Contacting_ModePool" xml:space="preserve"><value>Номер Socratic</value></data>
+  <data name="Contacting_ModeTenant" xml:space="preserve"><value>Свой GoIP / Android / SIP</value></data>
+  <data name="Contacting_PhoneNumber" xml:space="preserve"><value>Номер телефона</value></data>
+  <data name="Contacting_SipUsername" xml:space="preserve"><value>SIP-логин (необязательно)</value></data>
+  <data name="Contacting_RegisterLine" xml:space="preserve"><value>Подключить линию</value></data>
+  <data name="Contacting_SipServer" xml:space="preserve"><value>SIP-сервер</value></data>
+  <data name="Contacting_JoinCall" xml:space="preserve"><value>Тестовый WebRTC-звонок</value></data>
+  <data name="Contacting_LeaveCall" xml:space="preserve"><value>Завершить звонок</value></data>
+  <data name="Contacting_MuteMic" xml:space="preserve"><value>Выкл. микрофон</value></data>
+  <data name="Contacting_UnmuteMic" xml:space="preserve"><value>Вкл. микрофон</value></data>
+  <data name="Contacting_SmsTitle" xml:space="preserve"><value>SMS-шлюз</value></data>
+  <data name="Contacting_SmsProviderAndroid" xml:space="preserve"><value>Android SMS Gateway</value></data>
+  <data name="Contacting_SmsProviderEskiz" xml:space="preserve"><value>Eskiz.uz</value></data>
+  <data name="Contacting_SmsEndpointUrl" xml:space="preserve"><value>URL шлюза (напр. http://100.100.139.63:8080)</value></data>
+  <data name="Contacting_SmsSenderId" xml:space="preserve"><value>Sender ID (необязательно)</value></data>
+  <data name="Contacting_SmsUsername" xml:space="preserve"><value>Логин / Email</value></data>
+  <data name="Contacting_SmsPassword" xml:space="preserve"><value>Пароль / Секрет</value></data>
+  <data name="Contacting_SmsSave" xml:space="preserve"><value>Сохранить SMS-шлюз</value></data>
+  <data name="Contacting_SmsSaved" xml:space="preserve"><value>SMS-шлюз сохранён</value></data>
+  <data name="Contacting_SmsTestPhone" xml:space="preserve"><value>Тестовый номер (+998...)</value></data>
+  <data name="Contacting_SmsSendTest" xml:space="preserve"><value>Отправить тест SMS</value></data>
+  <data name="Contacting_SmsTestSent" xml:space="preserve"><value>Тест SMS отправлен</value></data>
 </root>
