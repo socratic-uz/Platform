@@ -81,7 +81,11 @@ export async function initPlayer(playerId = 'mediaPlayer', sourceId = 'videoSour
 
 export function redirectIfTelegramStartParam() {
     if (typeof window === 'undefined' || window.location.pathname === '/player') return;
-    let startParam = window.Telegram?.WebApp?.initDataUnsafe?.start_param || '';
+    const urlParams = new URLSearchParams(window.location.search);
+    let startParam = window.Telegram?.WebApp?.initDataUnsafe?.start_param
+        || urlParams.get('tgWebAppStartParam')
+        || urlParams.get('startapp')
+        || '';
     if (!startParam && window.location.hash) {
         const hashMatch = window.location.hash.match(/tgWebAppStartParam=([^&]+)/);
         if (hashMatch) startParam = decodeURIComponent(hashMatch[1]);

@@ -369,7 +369,11 @@ app.Use(async (context, next) =>
         }
     }
 
-    if (context.Request.Path == "/" && HttpMethods.IsGet(context.Request.Method))
+    if (HttpMethods.IsGet(context.Request.Method)
+        && !context.Request.Path.StartsWithSegments("/player")
+        && !context.Request.Path.StartsWithSegments("/api")
+        && !context.Request.Path.StartsWithSegments("/_framework")
+        && !context.Request.Path.StartsWithSegments("/_content"))
     {
         var startParam = context.Request.Query["tgWebAppStartParam"].FirstOrDefault()
             ?? context.Request.Query["startapp"].FirstOrDefault();
