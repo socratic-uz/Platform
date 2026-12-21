@@ -11,7 +11,7 @@ namespace Assets.Constants
 {
     /// <summary>
     /// Strongly-typed string keys for <see cref="Microsoft.Extensions.Localization.IStringLocalizer"/>.
-    /// Total unique keys: 1892.
+    /// Total unique keys: 1896.
     /// </summary>
     public static class Loc
     {
@@ -471,7 +471,7 @@ namespace Assets.Constants
         }
 
         /// <summary>
-        /// Domain group: Common (666 keys). Use with <c>@using static Assets.Constants.Loc.Common;</c>.
+        /// Domain group: Common (674 keys). Use with <c>@using static Assets.Constants.Loc.Common;</c>.
         /// </summary>
         public static class Common
         {
@@ -1113,6 +1113,38 @@ namespace Assets.Constants
             public const string CompletedText = "Completed";
 
             /// <summary>
+            /// Key: <c>Contacting_GatewayDisable</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Отключить&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;O'chirish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Disable&quot;
+            /// </summary>
+            public const string Contacting_GatewayDisable = "Contacting_GatewayDisable";
+
+            /// <summary>
+            /// Key: <c>Contacting_GatewayEdit</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Изменить&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Tahrirlash&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Edit&quot;
+            /// </summary>
+            public const string Contacting_GatewayEdit = "Contacting_GatewayEdit";
+
+            /// <summary>
+            /// Key: <c>Contacting_GatewayEnable</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Включить&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yoqish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Enable&quot;
+            /// </summary>
+            public const string Contacting_GatewayEnable = "Contacting_GatewayEnable";
+
+            /// <summary>
+            /// Key: <c>Contacting_GatewayNew</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Новый шлюз&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yangi shlyuz&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;New gateway&quot;
+            /// </summary>
+            public const string Contacting_GatewayNew = "Contacting_GatewayNew";
+
+            /// <summary>
             /// Key: <c>Contacting_GatewaysList</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Подключённые шлюзы&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ulangan shlyuzlar&quot;<br/>
@@ -1351,6 +1383,38 @@ namespace Assets.Constants
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Unmute mic&quot;
             /// </summary>
             public const string Contacting_UnmuteMic = "Contacting_UnmuteMic";
+
+            /// <summary>
+            /// Key: <c>Contacting_GatewayDisable</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Отключить&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;O'chirish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Disable&quot;
+            /// </summary>
+            public const string ContactingGatewayDisable = "Contacting_GatewayDisable";
+
+            /// <summary>
+            /// Key: <c>Contacting_GatewayEdit</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Изменить&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Tahrirlash&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Edit&quot;
+            /// </summary>
+            public const string ContactingGatewayEdit = "Contacting_GatewayEdit";
+
+            /// <summary>
+            /// Key: <c>Contacting_GatewayEnable</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Включить&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yoqish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Enable&quot;
+            /// </summary>
+            public const string ContactingGatewayEnable = "Contacting_GatewayEnable";
+
+            /// <summary>
+            /// Key: <c>Contacting_GatewayNew</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Новый шлюз&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yangi shlyuz&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;New gateway&quot;
+            /// </summary>
+            public const string ContactingGatewayNew = "Contacting_GatewayNew";
 
             /// <summary>
             /// Key: <c>Contacting_GatewaysList</c><br/>
@@ -43136,6 +43200,38 @@ namespace Assets.Constants
         public const string Confirm = "Confirm";
 
         /// <summary>
+        /// Key: <c>Contacting_GatewayDisable</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Отключить&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;O'chirish&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Disable&quot;
+        /// </summary>
+        public const string Contacting_GatewayDisable = "Contacting_GatewayDisable";
+
+        /// <summary>
+        /// Key: <c>Contacting_GatewayEdit</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Изменить&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Tahrirlash&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Edit&quot;
+        /// </summary>
+        public const string Contacting_GatewayEdit = "Contacting_GatewayEdit";
+
+        /// <summary>
+        /// Key: <c>Contacting_GatewayEnable</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Включить&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yoqish&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Enable&quot;
+        /// </summary>
+        public const string Contacting_GatewayEnable = "Contacting_GatewayEnable";
+
+        /// <summary>
+        /// Key: <c>Contacting_GatewayNew</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Новый шлюз&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yangi shlyuz&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;New gateway&quot;
+        /// </summary>
+        public const string Contacting_GatewayNew = "Contacting_GatewayNew";
+
+        /// <summary>
         /// Key: <c>Contacting_GatewaysList</c><br/>
         /// &#x1F1F7;&#x1F1FA; RU: &quot;Подключённые шлюзы&quot;<br/>
         /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ulangan shlyuzlar&quot;<br/>
@@ -43374,6 +43470,38 @@ namespace Assets.Constants
         /// &#x1F1EC;&#x1F1E7; EN: &quot;Unmute mic&quot;
         /// </summary>
         public const string Contacting_UnmuteMic = "Contacting_UnmuteMic";
+
+        /// <summary>
+        /// Key: <c>Contacting_GatewayDisable</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Отключить&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;O'chirish&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Disable&quot;
+        /// </summary>
+        public const string ContactingGatewayDisable = "Contacting_GatewayDisable";
+
+        /// <summary>
+        /// Key: <c>Contacting_GatewayEdit</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Изменить&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Tahrirlash&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Edit&quot;
+        /// </summary>
+        public const string ContactingGatewayEdit = "Contacting_GatewayEdit";
+
+        /// <summary>
+        /// Key: <c>Contacting_GatewayEnable</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Включить&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yoqish&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Enable&quot;
+        /// </summary>
+        public const string ContactingGatewayEnable = "Contacting_GatewayEnable";
+
+        /// <summary>
+        /// Key: <c>Contacting_GatewayNew</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Новый шлюз&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Yangi shlyuz&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;New gateway&quot;
+        /// </summary>
+        public const string ContactingGatewayNew = "Contacting_GatewayNew";
 
         /// <summary>
         /// Key: <c>Contacting_GatewaysList</c><br/>

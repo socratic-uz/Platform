@@ -5466,4 +5466,8 @@
   <data name="Contacting_SmsPrefixes" xml:space="preserve"><value>Префиксы (напр. +99890,+99891)</value></data>
   <data name="Contacting_SmsRateLimit" xml:space="preserve"><value>Лимит в минуту (0 = без лимита)</value></data>
   <data name="Contacting_GatewaysList" xml:space="preserve"><value>Подключённые шлюзы</value></data>
+  <data name="Contacting_GatewayEdit" xml:space="preserve"><value>Изменить</value></data>
+  <data name="Contacting_GatewayEnable" xml:space="preserve"><value>Включить</value></data>
+  <data name="Contacting_GatewayDisable" xml:space="preserve"><value>Отключить</value></data>
+  <data name="Contacting_GatewayNew" xml:space="preserve"><value>Новый шлюз</value></data>
 </root>

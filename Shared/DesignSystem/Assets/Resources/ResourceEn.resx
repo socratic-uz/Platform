@@ -5466,4 +5466,8 @@
   <data name="Contacting_SmsPrefixes" xml:space="preserve"><value>Prefixes (e.g. +99890,+99891)</value></data>
   <data name="Contacting_SmsRateLimit" xml:space="preserve"><value>Rate limit / min (0 = unlimited)</value></data>
   <data name="Contacting_GatewaysList" xml:space="preserve"><value>Connected Gateways</value></data>
+  <data name="Contacting_GatewayEdit" xml:space="preserve"><value>Edit</value></data>
+  <data name="Contacting_GatewayEnable" xml:space="preserve"><value>Enable</value></data>
+  <data name="Contacting_GatewayDisable" xml:space="preserve"><value>Disable</value></data>
+  <data name="Contacting_GatewayNew" xml:space="preserve"><value>New gateway</value></data>
 </root>
