@@ -5470,4 +5470,7 @@
   <data name="Contacting_GatewayEnable" xml:space="preserve"><value>Yoqish</value></data>
   <data name="Contacting_GatewayDisable" xml:space="preserve"><value>O'chirish</value></data>
   <data name="Contacting_GatewayNew" xml:space="preserve"><value>Yangi shlyuz</value></data>
+  <data name="Contacting_GatewayDelete" xml:space="preserve"><value>O'chirish</value></data>
+  <data name="Contacting_GatewayOnline" xml:space="preserve"><value>Onlayn</value></data>
+  <data name="Contacting_GatewayOffline" xml:space="preserve"><value>Oflayn</value></data>
 </root>

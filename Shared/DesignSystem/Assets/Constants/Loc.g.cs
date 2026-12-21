@@ -11,7 +11,7 @@ namespace Assets.Constants
 {
     /// <summary>
     /// Strongly-typed string keys for <see cref="Microsoft.Extensions.Localization.IStringLocalizer"/>.
-    /// Total unique keys: 1896.
+    /// Total unique keys: 1899.
     /// </summary>
     public static class Loc
     {
@@ -471,7 +471,7 @@ namespace Assets.Constants
         }
 
         /// <summary>
-        /// Domain group: Common (674 keys). Use with <c>@using static Assets.Constants.Loc.Common;</c>.
+        /// Domain group: Common (680 keys). Use with <c>@using static Assets.Constants.Loc.Common;</c>.
         /// </summary>
         public static class Common
         {
@@ -1113,6 +1113,14 @@ namespace Assets.Constants
             public const string CompletedText = "Completed";
 
             /// <summary>
+            /// Key: <c>Contacting_GatewayDelete</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Удалить&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;O'chirish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Delete&quot;
+            /// </summary>
+            public const string Contacting_GatewayDelete = "Contacting_GatewayDelete";
+
+            /// <summary>
             /// Key: <c>Contacting_GatewayDisable</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Отключить&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;O'chirish&quot;<br/>
@@ -1143,6 +1151,22 @@ namespace Assets.Constants
             /// &#x1F1EC;&#x1F1E7; EN: &quot;New gateway&quot;
             /// </summary>
             public const string Contacting_GatewayNew = "Contacting_GatewayNew";
+
+            /// <summary>
+            /// Key: <c>Contacting_GatewayOffline</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Офлайн&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Oflayn&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Offline&quot;
+            /// </summary>
+            public const string Contacting_GatewayOffline = "Contacting_GatewayOffline";
+
+            /// <summary>
+            /// Key: <c>Contacting_GatewayOnline</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Онлайн&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Onlayn&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Online&quot;
+            /// </summary>
+            public const string Contacting_GatewayOnline = "Contacting_GatewayOnline";
 
             /// <summary>
             /// Key: <c>Contacting_GatewaysList</c><br/>
@@ -1385,6 +1409,14 @@ namespace Assets.Constants
             public const string Contacting_UnmuteMic = "Contacting_UnmuteMic";
 
             /// <summary>
+            /// Key: <c>Contacting_GatewayDelete</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Удалить&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;O'chirish&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Delete&quot;
+            /// </summary>
+            public const string ContactingGatewayDelete = "Contacting_GatewayDelete";
+
+            /// <summary>
             /// Key: <c>Contacting_GatewayDisable</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Отключить&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;O'chirish&quot;<br/>
@@ -1415,6 +1447,22 @@ namespace Assets.Constants
             /// &#x1F1EC;&#x1F1E7; EN: &quot;New gateway&quot;
             /// </summary>
             public const string ContactingGatewayNew = "Contacting_GatewayNew";
+
+            /// <summary>
+            /// Key: <c>Contacting_GatewayOffline</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Офлайн&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Oflayn&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Offline&quot;
+            /// </summary>
+            public const string ContactingGatewayOffline = "Contacting_GatewayOffline";
+
+            /// <summary>
+            /// Key: <c>Contacting_GatewayOnline</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Онлайн&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Onlayn&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Online&quot;
+            /// </summary>
+            public const string ContactingGatewayOnline = "Contacting_GatewayOnline";
 
             /// <summary>
             /// Key: <c>Contacting_GatewaysList</c><br/>
@@ -43200,6 +43248,14 @@ namespace Assets.Constants
         public const string Confirm = "Confirm";
 
         /// <summary>
+        /// Key: <c>Contacting_GatewayDelete</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Удалить&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;O'chirish&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Delete&quot;
+        /// </summary>
+        public const string Contacting_GatewayDelete = "Contacting_GatewayDelete";
+
+        /// <summary>
         /// Key: <c>Contacting_GatewayDisable</c><br/>
         /// &#x1F1F7;&#x1F1FA; RU: &quot;Отключить&quot;<br/>
         /// &#x1F1FA;&#x1F1FF; UZ: &quot;O'chirish&quot;<br/>
@@ -43230,6 +43286,22 @@ namespace Assets.Constants
         /// &#x1F1EC;&#x1F1E7; EN: &quot;New gateway&quot;
         /// </summary>
         public const string Contacting_GatewayNew = "Contacting_GatewayNew";
+
+        /// <summary>
+        /// Key: <c>Contacting_GatewayOffline</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Офлайн&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Oflayn&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Offline&quot;
+        /// </summary>
+        public const string Contacting_GatewayOffline = "Contacting_GatewayOffline";
+
+        /// <summary>
+        /// Key: <c>Contacting_GatewayOnline</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Онлайн&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Onlayn&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Online&quot;
+        /// </summary>
+        public const string Contacting_GatewayOnline = "Contacting_GatewayOnline";
 
         /// <summary>
         /// Key: <c>Contacting_GatewaysList</c><br/>
@@ -43472,6 +43544,14 @@ namespace Assets.Constants
         public const string Contacting_UnmuteMic = "Contacting_UnmuteMic";
 
         /// <summary>
+        /// Key: <c>Contacting_GatewayDelete</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Удалить&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;O'chirish&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Delete&quot;
+        /// </summary>
+        public const string ContactingGatewayDelete = "Contacting_GatewayDelete";
+
+        /// <summary>
         /// Key: <c>Contacting_GatewayDisable</c><br/>
         /// &#x1F1F7;&#x1F1FA; RU: &quot;Отключить&quot;<br/>
         /// &#x1F1FA;&#x1F1FF; UZ: &quot;O'chirish&quot;<br/>
@@ -43502,6 +43582,22 @@ namespace Assets.Constants
         /// &#x1F1EC;&#x1F1E7; EN: &quot;New gateway&quot;
         /// </summary>
         public const string ContactingGatewayNew = "Contacting_GatewayNew";
+
+        /// <summary>
+        /// Key: <c>Contacting_GatewayOffline</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Офлайн&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Oflayn&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Offline&quot;
+        /// </summary>
+        public const string ContactingGatewayOffline = "Contacting_GatewayOffline";
+
+        /// <summary>
+        /// Key: <c>Contacting_GatewayOnline</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Онлайн&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Onlayn&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Online&quot;
+        /// </summary>
+        public const string ContactingGatewayOnline = "Contacting_GatewayOnline";
 
         /// <summary>
         /// Key: <c>Contacting_GatewaysList</c><br/>

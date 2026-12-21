@@ -5470,4 +5470,7 @@
   <data name="Contacting_GatewayEnable" xml:space="preserve"><value>Enable</value></data>
   <data name="Contacting_GatewayDisable" xml:space="preserve"><value>Disable</value></data>
   <data name="Contacting_GatewayNew" xml:space="preserve"><value>New gateway</value></data>
+  <data name="Contacting_GatewayDelete" xml:space="preserve"><value>Delete</value></data>
+  <data name="Contacting_GatewayOnline" xml:space="preserve"><value>Online</value></data>
+  <data name="Contacting_GatewayOffline" xml:space="preserve"><value>Offline</value></data>
 </root>
