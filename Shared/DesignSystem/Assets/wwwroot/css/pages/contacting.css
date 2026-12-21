@@ -5,6 +5,7 @@
     gap: var(--md-sys-spacing-4);
     align-content: start;
     width: 100%;
+    max-width: 960px;
     min-width: 0;
   }
 
@@ -16,16 +17,32 @@
   main[contacting] > section {
     display: grid;
     grid-template-columns: minmax(0, 1fr);
-    gap: var(--md-sys-spacing-3);
-    padding: var(--md-sys-spacing-4);
+    gap: var(--md-sys-spacing-4);
+    padding: var(--md-sys-spacing-5);
     border-radius: var(--md-sys-shape-corner-large);
     background: var(--md-sys-color-surface-container-low);
     min-width: 0;
   }
 
+  main[contacting] > section > h2 {
+    margin: 0;
+    font-size: var(--md-sys-typescale-title-large-size, 22px);
+    line-height: var(--md-sys-typescale-title-large-line-height, 28px);
+    font-weight: 500;
+    color: var(--md-sys-color-on-surface);
+  }
+
+  main[contacting] > section > h3 {
+    margin: 0;
+    font-size: var(--md-sys-typescale-title-medium-size, 16px);
+    line-height: var(--md-sys-typescale-title-medium-line-height, 24px);
+    font-weight: 500;
+    color: var(--md-sys-color-on-surface-variant);
+  }
+
   main[contacting] > section > fieldset {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
     gap: var(--md-sys-spacing-3);
     border: 0;
     padding: 0;
@@ -33,10 +50,16 @@
     min-width: 0;
   }
 
+  main[contacting] > section > fieldset > md-outlined-text-field {
+    width: 100%;
+    min-width: 0;
+  }
+
   main[contacting] > section > footer {
     display: grid;
     grid-auto-flow: column;
     justify-content: start;
+    align-items: center;
     gap: var(--md-sys-spacing-2);
   }
 
@@ -45,5 +68,24 @@
     grid-template-columns: auto minmax(0, 1fr);
     gap: var(--md-sys-spacing-1) var(--md-sys-spacing-3);
     margin: 0;
+  }
+
+  main[contacting] > section > ul {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--md-sys-spacing-2);
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  main[contacting] > section > ul > li {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto auto;
+    align-items: center;
+    gap: var(--md-sys-spacing-2) var(--md-sys-spacing-3);
+    padding: var(--md-sys-spacing-2) var(--md-sys-spacing-3);
+    border-radius: var(--md-sys-shape-corner-medium);
+    background: var(--md-sys-color-surface-container);
   }
 }
