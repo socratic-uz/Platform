@@ -5459,4 +5459,6 @@
   <data name="Contacting_SmsTestPhone" xml:space="preserve"><value>Test recipient phone (+998...)</value></data>
   <data name="Contacting_SmsSendTest" xml:space="preserve"><value>Send test SMS</value></data>
   <data name="Contacting_SmsTestSent" xml:space="preserve"><value>Test SMS accepted</value></data>
+  <data name="Contacting_SmsDeviceToken" xml:space="preserve"><value>Device token (for outbound gateway)</value></data>
+  <data name="Contacting_SmsDirectMode" xml:space="preserve"><value>Direct HTTP URL (advanced)</value></data>
 </root>

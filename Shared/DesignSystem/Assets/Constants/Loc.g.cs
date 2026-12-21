@@ -11,7 +11,7 @@ namespace Assets.Constants
 {
     /// <summary>
     /// Strongly-typed string keys for <see cref="Microsoft.Extensions.Localization.IStringLocalizer"/>.
-    /// Total unique keys: 1885.
+    /// Total unique keys: 1887.
     /// </summary>
     public static class Loc
     {
@@ -471,7 +471,7 @@ namespace Assets.Constants
         }
 
         /// <summary>
-        /// Domain group: Common (652 keys). Use with <c>@using static Assets.Constants.Loc.Common;</c>.
+        /// Domain group: Common (656 keys). Use with <c>@using static Assets.Constants.Loc.Common;</c>.
         /// </summary>
         public static class Common
         {
@@ -1185,6 +1185,22 @@ namespace Assets.Constants
             public const string Contacting_SipUsername = "Contacting_SipUsername";
 
             /// <summary>
+            /// Key: <c>Contacting_SmsDeviceToken</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Токен устройства (для исходящего шлюза)&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Qurilma tokeni (chiquvchi shlyuz uchun)&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Device token (for outbound gateway)&quot;
+            /// </summary>
+            public const string Contacting_SmsDeviceToken = "Contacting_SmsDeviceToken";
+
+            /// <summary>
+            /// Key: <c>Contacting_SmsDirectMode</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Прямой HTTP URL (дополнительно)&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;To'g'ridan-to'g'ri HTTP URL (qo'shimcha)&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Direct HTTP URL (advanced)&quot;
+            /// </summary>
+            public const string Contacting_SmsDirectMode = "Contacting_SmsDirectMode";
+
+            /// <summary>
             /// Key: <c>Contacting_SmsEndpointUrl</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;URL шлюза (напр. http://100.100.139.63:8080)&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;Shlyuz URL (mas. http://100.100.139.63:8080)&quot;<br/>
@@ -1367,6 +1383,22 @@ namespace Assets.Constants
             /// &#x1F1EC;&#x1F1E7; EN: &quot;SIP login (optional)&quot;
             /// </summary>
             public const string ContactingSipUsername = "Contacting_SipUsername";
+
+            /// <summary>
+            /// Key: <c>Contacting_SmsDeviceToken</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Токен устройства (для исходящего шлюза)&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Qurilma tokeni (chiquvchi shlyuz uchun)&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Device token (for outbound gateway)&quot;
+            /// </summary>
+            public const string ContactingSmsDeviceToken = "Contacting_SmsDeviceToken";
+
+            /// <summary>
+            /// Key: <c>Contacting_SmsDirectMode</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Прямой HTTP URL (дополнительно)&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;To'g'ridan-to'g'ri HTTP URL (qo'shimcha)&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Direct HTTP URL (advanced)&quot;
+            /// </summary>
+            public const string ContactingSmsDirectMode = "Contacting_SmsDirectMode";
 
             /// <summary>
             /// Key: <c>Contacting_SmsEndpointUrl</c><br/>
@@ -43096,6 +43128,22 @@ namespace Assets.Constants
         public const string Contacting_SipUsername = "Contacting_SipUsername";
 
         /// <summary>
+        /// Key: <c>Contacting_SmsDeviceToken</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Токен устройства (для исходящего шлюза)&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Qurilma tokeni (chiquvchi shlyuz uchun)&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Device token (for outbound gateway)&quot;
+        /// </summary>
+        public const string Contacting_SmsDeviceToken = "Contacting_SmsDeviceToken";
+
+        /// <summary>
+        /// Key: <c>Contacting_SmsDirectMode</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Прямой HTTP URL (дополнительно)&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;To'g'ridan-to'g'ri HTTP URL (qo'shimcha)&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Direct HTTP URL (advanced)&quot;
+        /// </summary>
+        public const string Contacting_SmsDirectMode = "Contacting_SmsDirectMode";
+
+        /// <summary>
         /// Key: <c>Contacting_SmsEndpointUrl</c><br/>
         /// &#x1F1F7;&#x1F1FA; RU: &quot;URL шлюза (напр. http://100.100.139.63:8080)&quot;<br/>
         /// &#x1F1FA;&#x1F1FF; UZ: &quot;Shlyuz URL (mas. http://100.100.139.63:8080)&quot;<br/>
@@ -43278,6 +43326,22 @@ namespace Assets.Constants
         /// &#x1F1EC;&#x1F1E7; EN: &quot;SIP login (optional)&quot;
         /// </summary>
         public const string ContactingSipUsername = "Contacting_SipUsername";
+
+        /// <summary>
+        /// Key: <c>Contacting_SmsDeviceToken</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Токен устройства (для исходящего шлюза)&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Qurilma tokeni (chiquvchi shlyuz uchun)&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Device token (for outbound gateway)&quot;
+        /// </summary>
+        public const string ContactingSmsDeviceToken = "Contacting_SmsDeviceToken";
+
+        /// <summary>
+        /// Key: <c>Contacting_SmsDirectMode</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Прямой HTTP URL (дополнительно)&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;To'g'ridan-to'g'ri HTTP URL (qo'shimcha)&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Direct HTTP URL (advanced)&quot;
+        /// </summary>
+        public const string ContactingSmsDirectMode = "Contacting_SmsDirectMode";
 
         /// <summary>
         /// Key: <c>Contacting_SmsEndpointUrl</c><br/>

@@ -5459,4 +5459,6 @@
   <data name="Contacting_SmsTestPhone" xml:space="preserve"><value>Тестовый номер (+998...)</value></data>
   <data name="Contacting_SmsSendTest" xml:space="preserve"><value>Отправить тест SMS</value></data>
   <data name="Contacting_SmsTestSent" xml:space="preserve"><value>Тест SMS отправлен</value></data>
+  <data name="Contacting_SmsDeviceToken" xml:space="preserve"><value>Токен устройства (для исходящего шлюза)</value></data>
+  <data name="Contacting_SmsDirectMode" xml:space="preserve"><value>Прямой HTTP URL (дополнительно)</value></data>
 </root>

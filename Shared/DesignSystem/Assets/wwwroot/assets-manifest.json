@@ -288,8 +288,8 @@
     },
     {
       "url": "_content/Assets/css/pages/player.css",
-      "size": 950,
-      "hash": "sha256-4b9bc0dcf0db"
+      "size": 1107,
+      "hash": "sha256-ef2aa2494676"
     },
     {
       "url": "_content/Assets/css/pages/product.css",
@@ -978,8 +978,8 @@
     },
     {
       "url": "_content/Assets/js/pages/player.js",
-      "size": 4540,
-      "hash": "sha256-0226159bcb59"
+      "size": 4550,
+      "hash": "sha256-497ae0d36d10"
     },
     {
       "url": "_content/Assets/js/scripts.js",
