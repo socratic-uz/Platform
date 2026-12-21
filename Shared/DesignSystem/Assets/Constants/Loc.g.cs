@@ -11,7 +11,7 @@ namespace Assets.Constants
 {
     /// <summary>
     /// Strongly-typed string keys for <see cref="Microsoft.Extensions.Localization.IStringLocalizer"/>.
-    /// Total unique keys: 1887.
+    /// Total unique keys: 1892.
     /// </summary>
     public static class Loc
     {
@@ -471,7 +471,7 @@ namespace Assets.Constants
         }
 
         /// <summary>
-        /// Domain group: Common (656 keys). Use with <c>@using static Assets.Constants.Loc.Common;</c>.
+        /// Domain group: Common (666 keys). Use with <c>@using static Assets.Constants.Loc.Common;</c>.
         /// </summary>
         public static class Common
         {
@@ -1113,6 +1113,14 @@ namespace Assets.Constants
             public const string CompletedText = "Completed";
 
             /// <summary>
+            /// Key: <c>Contacting_GatewaysList</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Подключённые шлюзы&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ulangan shlyuzlar&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Connected Gateways&quot;
+            /// </summary>
+            public const string Contacting_GatewaysList = "Contacting_GatewaysList";
+
+            /// <summary>
             /// Key: <c>Contacting_JoinCall</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Тестовый WebRTC-звонок&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;WebRTC qo'ng'iroqni sinash&quot;<br/>
@@ -1217,6 +1225,22 @@ namespace Assets.Constants
             public const string Contacting_SmsPassword = "Contacting_SmsPassword";
 
             /// <summary>
+            /// Key: <c>Contacting_SmsPrefixes</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Префиксы (напр. +99890,+99891)&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Prefikslar (mas. +99890,+99891)&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Prefixes (e.g. +99890,+99891)&quot;
+            /// </summary>
+            public const string Contacting_SmsPrefixes = "Contacting_SmsPrefixes";
+
+            /// <summary>
+            /// Key: <c>Contacting_SmsPriority</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Приоритет (меньше = выше)&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ustuvorlik (kichik = birinchi)&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Priority (lower = first)&quot;
+            /// </summary>
+            public const string Contacting_SmsPriority = "Contacting_SmsPriority";
+
+            /// <summary>
             /// Key: <c>Contacting_SmsProviderAndroid</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Android SMS Gateway&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;Android SMS Gateway&quot;<br/>
@@ -1231,6 +1255,22 @@ namespace Assets.Constants
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Eskiz.uz&quot;
             /// </summary>
             public const string Contacting_SmsProviderEskiz = "Contacting_SmsProviderEskiz";
+
+            /// <summary>
+            /// Key: <c>Contacting_SmsProviderTelegram</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Telegram Userbot&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Telegram Userbot&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Telegram Userbot&quot;
+            /// </summary>
+            public const string Contacting_SmsProviderTelegram = "Contacting_SmsProviderTelegram";
+
+            /// <summary>
+            /// Key: <c>Contacting_SmsRateLimit</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Лимит в минуту (0 = без лимита)&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Daqiqalik limit (0 = cheksiz)&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Rate limit / min (0 = unlimited)&quot;
+            /// </summary>
+            public const string Contacting_SmsRateLimit = "Contacting_SmsRateLimit";
 
             /// <summary>
             /// Key: <c>Contacting_SmsSave</c><br/>
@@ -1311,6 +1351,14 @@ namespace Assets.Constants
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Unmute mic&quot;
             /// </summary>
             public const string Contacting_UnmuteMic = "Contacting_UnmuteMic";
+
+            /// <summary>
+            /// Key: <c>Contacting_GatewaysList</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Подключённые шлюзы&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ulangan shlyuzlar&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Connected Gateways&quot;
+            /// </summary>
+            public const string ContactingGatewaysList = "Contacting_GatewaysList";
 
             /// <summary>
             /// Key: <c>Contacting_JoinCall</c><br/>
@@ -1417,6 +1465,22 @@ namespace Assets.Constants
             public const string ContactingSmsPassword = "Contacting_SmsPassword";
 
             /// <summary>
+            /// Key: <c>Contacting_SmsPrefixes</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Префиксы (напр. +99890,+99891)&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Prefikslar (mas. +99890,+99891)&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Prefixes (e.g. +99890,+99891)&quot;
+            /// </summary>
+            public const string ContactingSmsPrefixes = "Contacting_SmsPrefixes";
+
+            /// <summary>
+            /// Key: <c>Contacting_SmsPriority</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Приоритет (меньше = выше)&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ustuvorlik (kichik = birinchi)&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Priority (lower = first)&quot;
+            /// </summary>
+            public const string ContactingSmsPriority = "Contacting_SmsPriority";
+
+            /// <summary>
             /// Key: <c>Contacting_SmsProviderAndroid</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Android SMS Gateway&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;Android SMS Gateway&quot;<br/>
@@ -1431,6 +1495,22 @@ namespace Assets.Constants
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Eskiz.uz&quot;
             /// </summary>
             public const string ContactingSmsProviderEskiz = "Contacting_SmsProviderEskiz";
+
+            /// <summary>
+            /// Key: <c>Contacting_SmsProviderTelegram</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Telegram Userbot&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Telegram Userbot&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Telegram Userbot&quot;
+            /// </summary>
+            public const string ContactingSmsProviderTelegram = "Contacting_SmsProviderTelegram";
+
+            /// <summary>
+            /// Key: <c>Contacting_SmsRateLimit</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Лимит в минуту (0 = без лимита)&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Daqiqalik limit (0 = cheksiz)&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Rate limit / min (0 = unlimited)&quot;
+            /// </summary>
+            public const string ContactingSmsRateLimit = "Contacting_SmsRateLimit";
 
             /// <summary>
             /// Key: <c>Contacting_SmsSave</c><br/>
@@ -43056,6 +43136,14 @@ namespace Assets.Constants
         public const string Confirm = "Confirm";
 
         /// <summary>
+        /// Key: <c>Contacting_GatewaysList</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Подключённые шлюзы&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ulangan shlyuzlar&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Connected Gateways&quot;
+        /// </summary>
+        public const string Contacting_GatewaysList = "Contacting_GatewaysList";
+
+        /// <summary>
         /// Key: <c>Contacting_JoinCall</c><br/>
         /// &#x1F1F7;&#x1F1FA; RU: &quot;Тестовый WebRTC-звонок&quot;<br/>
         /// &#x1F1FA;&#x1F1FF; UZ: &quot;WebRTC qo'ng'iroqni sinash&quot;<br/>
@@ -43160,6 +43248,22 @@ namespace Assets.Constants
         public const string Contacting_SmsPassword = "Contacting_SmsPassword";
 
         /// <summary>
+        /// Key: <c>Contacting_SmsPrefixes</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Префиксы (напр. +99890,+99891)&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Prefikslar (mas. +99890,+99891)&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Prefixes (e.g. +99890,+99891)&quot;
+        /// </summary>
+        public const string Contacting_SmsPrefixes = "Contacting_SmsPrefixes";
+
+        /// <summary>
+        /// Key: <c>Contacting_SmsPriority</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Приоритет (меньше = выше)&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ustuvorlik (kichik = birinchi)&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Priority (lower = first)&quot;
+        /// </summary>
+        public const string Contacting_SmsPriority = "Contacting_SmsPriority";
+
+        /// <summary>
         /// Key: <c>Contacting_SmsProviderAndroid</c><br/>
         /// &#x1F1F7;&#x1F1FA; RU: &quot;Android SMS Gateway&quot;<br/>
         /// &#x1F1FA;&#x1F1FF; UZ: &quot;Android SMS Gateway&quot;<br/>
@@ -43174,6 +43278,22 @@ namespace Assets.Constants
         /// &#x1F1EC;&#x1F1E7; EN: &quot;Eskiz.uz&quot;
         /// </summary>
         public const string Contacting_SmsProviderEskiz = "Contacting_SmsProviderEskiz";
+
+        /// <summary>
+        /// Key: <c>Contacting_SmsProviderTelegram</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Telegram Userbot&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Telegram Userbot&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Telegram Userbot&quot;
+        /// </summary>
+        public const string Contacting_SmsProviderTelegram = "Contacting_SmsProviderTelegram";
+
+        /// <summary>
+        /// Key: <c>Contacting_SmsRateLimit</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Лимит в минуту (0 = без лимита)&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Daqiqalik limit (0 = cheksiz)&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Rate limit / min (0 = unlimited)&quot;
+        /// </summary>
+        public const string Contacting_SmsRateLimit = "Contacting_SmsRateLimit";
 
         /// <summary>
         /// Key: <c>Contacting_SmsSave</c><br/>
@@ -43254,6 +43374,14 @@ namespace Assets.Constants
         /// &#x1F1EC;&#x1F1E7; EN: &quot;Unmute mic&quot;
         /// </summary>
         public const string Contacting_UnmuteMic = "Contacting_UnmuteMic";
+
+        /// <summary>
+        /// Key: <c>Contacting_GatewaysList</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Подключённые шлюзы&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ulangan shlyuzlar&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Connected Gateways&quot;
+        /// </summary>
+        public const string ContactingGatewaysList = "Contacting_GatewaysList";
 
         /// <summary>
         /// Key: <c>Contacting_JoinCall</c><br/>
@@ -43360,6 +43488,22 @@ namespace Assets.Constants
         public const string ContactingSmsPassword = "Contacting_SmsPassword";
 
         /// <summary>
+        /// Key: <c>Contacting_SmsPrefixes</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Префиксы (напр. +99890,+99891)&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Prefikslar (mas. +99890,+99891)&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Prefixes (e.g. +99890,+99891)&quot;
+        /// </summary>
+        public const string ContactingSmsPrefixes = "Contacting_SmsPrefixes";
+
+        /// <summary>
+        /// Key: <c>Contacting_SmsPriority</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Приоритет (меньше = выше)&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ustuvorlik (kichik = birinchi)&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Priority (lower = first)&quot;
+        /// </summary>
+        public const string ContactingSmsPriority = "Contacting_SmsPriority";
+
+        /// <summary>
         /// Key: <c>Contacting_SmsProviderAndroid</c><br/>
         /// &#x1F1F7;&#x1F1FA; RU: &quot;Android SMS Gateway&quot;<br/>
         /// &#x1F1FA;&#x1F1FF; UZ: &quot;Android SMS Gateway&quot;<br/>
@@ -43374,6 +43518,22 @@ namespace Assets.Constants
         /// &#x1F1EC;&#x1F1E7; EN: &quot;Eskiz.uz&quot;
         /// </summary>
         public const string ContactingSmsProviderEskiz = "Contacting_SmsProviderEskiz";
+
+        /// <summary>
+        /// Key: <c>Contacting_SmsProviderTelegram</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Telegram Userbot&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Telegram Userbot&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Telegram Userbot&quot;
+        /// </summary>
+        public const string ContactingSmsProviderTelegram = "Contacting_SmsProviderTelegram";
+
+        /// <summary>
+        /// Key: <c>Contacting_SmsRateLimit</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Лимит в минуту (0 = без лимита)&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Daqiqalik limit (0 = cheksiz)&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Rate limit / min (0 = unlimited)&quot;
+        /// </summary>
+        public const string ContactingSmsRateLimit = "Contacting_SmsRateLimit";
 
         /// <summary>
         /// Key: <c>Contacting_SmsSave</c><br/>

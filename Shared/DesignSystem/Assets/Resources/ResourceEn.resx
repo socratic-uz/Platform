@@ -5461,4 +5461,9 @@
   <data name="Contacting_SmsTestSent" xml:space="preserve"><value>Test SMS accepted</value></data>
   <data name="Contacting_SmsDeviceToken" xml:space="preserve"><value>Device token (for outbound gateway)</value></data>
   <data name="Contacting_SmsDirectMode" xml:space="preserve"><value>Direct HTTP URL (advanced)</value></data>
+  <data name="Contacting_SmsProviderTelegram" xml:space="preserve"><value>Telegram Userbot</value></data>
+  <data name="Contacting_SmsPriority" xml:space="preserve"><value>Priority (lower = first)</value></data>
+  <data name="Contacting_SmsPrefixes" xml:space="preserve"><value>Prefixes (e.g. +99890,+99891)</value></data>
+  <data name="Contacting_SmsRateLimit" xml:space="preserve"><value>Rate limit / min (0 = unlimited)</value></data>
+  <data name="Contacting_GatewaysList" xml:space="preserve"><value>Connected Gateways</value></data>
 </root>

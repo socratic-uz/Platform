@@ -5461,4 +5461,9 @@
   <data name="Contacting_SmsTestSent" xml:space="preserve"><value>Тест SMS отправлен</value></data>
   <data name="Contacting_SmsDeviceToken" xml:space="preserve"><value>Токен устройства (для исходящего шлюза)</value></data>
   <data name="Contacting_SmsDirectMode" xml:space="preserve"><value>Прямой HTTP URL (дополнительно)</value></data>
+  <data name="Contacting_SmsProviderTelegram" xml:space="preserve"><value>Telegram Userbot</value></data>
+  <data name="Contacting_SmsPriority" xml:space="preserve"><value>Приоритет (меньше = выше)</value></data>
+  <data name="Contacting_SmsPrefixes" xml:space="preserve"><value>Префиксы (напр. +99890,+99891)</value></data>
+  <data name="Contacting_SmsRateLimit" xml:space="preserve"><value>Лимит в минуту (0 = без лимита)</value></data>
+  <data name="Contacting_GatewaysList" xml:space="preserve"><value>Подключённые шлюзы</value></data>
 </root>

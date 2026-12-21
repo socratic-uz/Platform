@@ -5461,4 +5461,9 @@
   <data name="Contacting_SmsTestSent" xml:space="preserve"><value>Sinov SMS yuborildi</value></data>
   <data name="Contacting_SmsDeviceToken" xml:space="preserve"><value>Qurilma tokeni (chiquvchi shlyuz uchun)</value></data>
   <data name="Contacting_SmsDirectMode" xml:space="preserve"><value>To'g'ridan-to'g'ri HTTP URL (qo'shimcha)</value></data>
+  <data name="Contacting_SmsProviderTelegram" xml:space="preserve"><value>Telegram Userbot</value></data>
+  <data name="Contacting_SmsPriority" xml:space="preserve"><value>Ustuvorlik (kichik = birinchi)</value></data>
+  <data name="Contacting_SmsPrefixes" xml:space="preserve"><value>Prefikslar (mas. +99890,+99891)</value></data>
+  <data name="Contacting_SmsRateLimit" xml:space="preserve"><value>Daqiqalik limit (0 = cheksiz)</value></data>
+  <data name="Contacting_GatewaysList" xml:space="preserve"><value>Ulangan shlyuzlar</value></data>
 </root>
