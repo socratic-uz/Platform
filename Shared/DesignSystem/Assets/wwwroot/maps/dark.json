@@ -29,7 +29,14 @@
       "id": "background",
       "type": "background",
       "paint": {
-        "background-color": "#212121"
+        "background-color": {
+          "stops": [
+            [10, "rgb(34,34,34)"],
+            [12, "rgb(35,35,35)"],
+            [13, "rgb(36,36,36)"],
+            [17, "rgb(33,33,33)"]
+          ]
+        }
       }
     },
     {
@@ -55,7 +62,7 @@
         ]
       ],
       "paint": {
-        "fill-color": "#212121"
+        "fill-color": "rgb(33,33,33)"
       }
     },
     {
@@ -73,7 +80,7 @@
         ]
       ],
       "paint": {
-        "fill-color": "#212121",
+        "fill-color": "rgb(33,33,33)",
         "fill-opacity": {
           "stops": [
             [
@@ -104,7 +111,7 @@
         ]
       ],
       "paint": {
-        "fill-color": "#212121",
+        "fill-color": "rgb(33,33,33)",
         "fill-opacity": {
           "stops": [
             [
@@ -134,7 +141,7 @@
         ]
       ],
       "paint": {
-        "fill-color": "#212121",
+        "fill-color": "rgb(33,33,33)",
         "fill-opacity": {
           "stops": [
             [
@@ -170,7 +177,7 @@
         ]
       ],
       "paint": {
-        "fill-color": "#212121",
+        "fill-color": "rgb(33,33,33)",
         "fill-opacity": {
           "stops": [
             [
@@ -199,7 +206,7 @@
         ]
       ],
       "paint": {
-        "fill-color": "#212121",
+        "fill-color": "rgb(33,33,33)",
         "fill-opacity": {
           "stops": [
             [
@@ -290,7 +297,7 @@
         ]
       ],
       "paint": {
-        "fill-color": "#212121",
+        "fill-color": "rgb(33,33,33)",
         "fill-opacity": {
           "stops": [
             [
@@ -340,7 +347,7 @@
         ]
       ],
       "paint": {
-        "fill-color": "#212121"
+        "fill-color": "rgb(33,33,33)"
       }
     },
     {
@@ -419,7 +426,7 @@
         ]
       ],
       "paint": {
-        "fill-color": "#212121",
+        "fill-color": "rgb(33,33,33)",
         "fill-opacity": {
           "stops": [
             [
@@ -449,7 +456,7 @@
         ]
       ],
       "paint": {
-        "fill-color": "#212121"
+        "fill-color": "rgb(33,33,33)"
       }
     },
     {
