@@ -178,7 +178,7 @@ export function getFallbackStyle() {
     if (isDark) {
         return {
             version: 8,
-            glyphs: "https://tiles.openfreemap.org/fonts/{fontstack}/{range}.pbf",
+            glyphs: "https://tiles.versatiles.org/assets/glyphs/{fontstack}/{range}.pbf",
             sources: {
                 "dark-base": {
                     type: "raster",
@@ -212,7 +212,7 @@ export function getFallbackStyle() {
     }
     return {
         version: 8,
-        glyphs: "https://tiles.openfreemap.org/fonts/{fontstack}/{range}.pbf",
+        glyphs: "https://tiles.versatiles.org/assets/glyphs/{fontstack}/{range}.pbf",
         sources: {
             osm: {
                 type: "raster",
@@ -282,20 +282,11 @@ export async function ensureMap(styleUrl) {
         }
     }
     if (state.ensureMapLock) {
-        return await Promise.race([
-            state.ensureMapLock,
-            new Promise((resolve) => setTimeout(() => resolve(state.map || null), 4000))
-        ]);
+        return await state.ensureMapLock;
     }
-    state.ensureMapLock = Promise.race([
-        ensureMapInternal(styleUrl),
-        new Promise((resolve) => setTimeout(() => resolve(state.map || null), 5000))
-    ]);
+    state.ensureMapLock = ensureMapInternal(styleUrl);
     try {
-        return await Promise.race([
-            state.ensureMapLock,
-            new Promise((resolve) => setTimeout(() => resolve(state.map || null), 4000))
-        ]);
+        return await state.ensureMapLock;
     } finally {
         state.ensureMapLock = null;
     }
@@ -335,8 +326,10 @@ async function ensureMapInternal(styleUrl) {
 
     if (!window.maplibregl?.Map) {
         try {
-            await loadMapboxDraw(); // ensure draw is loaded if needed, or maplibre
-            await loadMapLibre();
+            await Promise.all([
+                loadMapLibre(),
+                loadMapboxDraw().catch(() => {})
+            ]);
         } catch (loadError) {
             console.error("Failed to load MapLibre GL runtime dynamically:", loadError);
             return null;
@@ -413,7 +406,9 @@ async function ensureMapInternal(styleUrl) {
                 style,
                 center: [69.2401, 41.2995],
                 zoom: 11,
-                antialias: false,
+                antialias: true,
+                canvasContextAttributes: { antialias: true },
+                pixelRatio: Math.max(typeof window !== 'undefined' ? (window.devicePixelRatio || 1) : 1, 2),
                 fadeDuration: 150,
                 maxTileCacheSize: 64,
                 pitchWithRotate: true,
@@ -515,12 +510,15 @@ export async function setBaseMapStyle(styleUrl) {
             return true;
         }
 
-        const styleToApply = normalizedStyleUrl ? normalizedStyleUrl : getFallbackStyle();
-        state.activeStyleUrl = normalizedStyleUrl;
+        if (!state.mapReady && state.mapReadyPromise) {
+            await state.mapReadyPromise;
+        }
 
-        if (state.mapReady) {
+        const styleToApply = normalizedStyleUrl ? normalizedStyleUrl : getFallbackStyle();
+        const applyTargetStyle = () => {
             try {
                 state.map.setStyle(styleToApply);
+                state.activeStyleUrl = normalizedStyleUrl;
                 state.map.once("style.load", () => {
                     state.mapReady = true;
                     ensureSourcesAndLayers();
@@ -529,6 +527,7 @@ export async function setBaseMapStyle(styleUrl) {
                     if (state.isPolygonDrawActive) { renderEditorGrid(); renderSmartZones(); refreshZoneMarkers(); }
                 });
                 console.log("Map style applied successfully", normalizedStyleUrl || "fallback OSM");
+                return true;
             } catch (styleError) {
                 console.error("Failed to apply style:", styleError);
                 if (normalizedStyleUrl) {
@@ -547,8 +546,18 @@ export async function setBaseMapStyle(styleUrl) {
                         return false;
                     }
                 }
+                return false;
             }
+        };
+
+        if (state.mapReady) {
+            return applyTargetStyle();
         }
+
+        state.map.once("load", () => {
+            state.mapReady = true;
+            applyTargetStyle();
+        });
 
         return true;
     } catch (error) {

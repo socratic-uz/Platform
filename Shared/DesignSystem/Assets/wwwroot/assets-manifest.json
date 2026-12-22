@@ -913,13 +913,13 @@
     },
     {
       "url": "_content/Assets/js/features/map/map-libre-core.js",
-      "size": 71234,
-      "hash": "sha256-c5c63ae283cd"
+      "size": 71451,
+      "hash": "sha256-5a04d9b90668"
     },
     {
       "url": "_content/Assets/js/features/map/map-libre-layers.js",
-      "size": 58394,
-      "hash": "sha256-eaefbc2eb40e"
+      "size": 55545,
+      "hash": "sha256-5dd10aaab907"
     },
     {
       "url": "_content/Assets/js/features/map/map-libre-services.js",
@@ -1028,13 +1028,13 @@
     },
     {
       "url": "_content/Assets/maps/dark.json",
-      "size": 323128,
-      "hash": "sha256-fdd5ce9368ce"
+      "size": 325789,
+      "hash": "sha256-d17b15052511"
     },
     {
       "url": "_content/Assets/maps/light.json",
-      "size": 188742,
-      "hash": "sha256-8a5525cb1caa"
+      "size": 1113343,
+      "hash": "sha256-dd3af07ce628"
     }
   ]
 }

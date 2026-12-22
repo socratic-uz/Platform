@@ -159,7 +159,7 @@ function drawTeardropPin(width, height, topColor, bottomColor, strokeColor, inne
 
     const isSelected = innerKind === "selected";
     const isClicked = innerKind === "clicked";
-    const s = width / 48;
+    const s = (!isSelected && !isClicked) ? (width - 6) / 48 : width / 48;
     const cx = width / 2;
 
     if (isSelected || isClicked) {
@@ -199,38 +199,50 @@ function drawTeardropPin(width, height, topColor, bottomColor, strokeColor, inne
         return ctx.getImageData(0, 0, width, height);
     }
 
-    // Standard Google Maps POI & cluster lightbulb pin:
-    // True 252-deg circular bulb head + subtle inward S-curve neck + rounded narrower tip
-    const cy = 21 * s;
-    const rOut = 18.0 * s;
-    const r = 14.3 * s;
-    const tipY = cy + rOut * 1.34;
+    // Standard Google Maps POI pin:
+    // Circular head with soft, wide rounded bottom nub (not sharp) + 2-pass elevation shadow behind the whole pin
+    const cy = 22.5 * s;
+    const rOut = 18.6 * s;
+    const r = 15.5 * s;
+    const tipY = cy + rOut * 1.24;
     const startAngle = Math.PI * 0.22;
     const endAngle = Math.PI * 0.78;
     const lx = cx + rOut * Math.cos(endAngle);
     const ly = cy + rOut * Math.sin(endAngle);
 
+    const tracePinPath = () => {
+        ctx.beginPath();
+        ctx.arc(cx, cy, rOut, endAngle, startAngle, false);
+        ctx.quadraticCurveTo(
+            cx + rOut * 0.42, cy + rOut * 0.96,
+            cx + 4.2 * s, tipY - 1.5 * s
+        );
+        ctx.quadraticCurveTo(cx, tipY + 1.6 * s, cx - 4.2 * s, tipY - 1.5 * s);
+        ctx.quadraticCurveTo(
+            cx - rOut * 0.42, cy + rOut * 0.96,
+            lx, ly
+        );
+        ctx.closePath();
+    };
+
+    // Pass 1: Soft ambient elevation shadow behind the whole pin
     ctx.save();
-    ctx.shadowColor = "rgba(0, 0, 0, 0.28)";
-    ctx.shadowBlur = 3.2 * s;
+    ctx.shadowColor = "rgba(0, 0, 0, 0.24)";
+    ctx.shadowBlur = 4.5 * s;
     ctx.shadowOffsetX = 0;
-    ctx.shadowOffsetY = 1.6 * s;
+    ctx.shadowOffsetY = 1.2 * s;
+    tracePinPath();
+    ctx.fillStyle = strokeColor || "#ffffff";
+    ctx.fill();
+    ctx.restore();
 
-    ctx.beginPath();
-    ctx.arc(cx, cy, rOut, endAngle, startAngle, false);
-    ctx.bezierCurveTo(
-        cx + rOut * 0.63, ly + rOut * 0.17,
-        cx + rOut * 0.30, tipY - rOut * 0.18,
-        cx + rOut * 0.14, tipY - rOut * 0.03
-    );
-    ctx.quadraticCurveTo(cx, tipY + rOut * 0.03, cx - rOut * 0.14, tipY - rOut * 0.03);
-    ctx.bezierCurveTo(
-        cx - rOut * 0.30, tipY - rOut * 0.18,
-        lx + rOut * 0.14, ly + rOut * 0.17,
-        lx, ly
-    );
-    ctx.closePath();
-
+    // Pass 2: Tighter key shadow behind the whole pin so it clearly pops off light backgrounds
+    ctx.save();
+    ctx.shadowColor = "rgba(0, 0, 0, 0.36)";
+    ctx.shadowBlur = 2.0 * s;
+    ctx.shadowOffsetX = 0;
+    ctx.shadowOffsetY = 1.5 * s;
+    tracePinPath();
     ctx.fillStyle = strokeColor || "#ffffff";
     ctx.fill();
     ctx.restore();
@@ -251,28 +263,28 @@ function drawTeardropPin(width, height, topColor, bottomColor, strokeColor, inne
         // 3-prong fork on left + flat-bottom knife on right (matches Google Maps POI glyph)
         ctx.lineCap = "round";
         ctx.lineJoin = "round";
-        ctx.lineWidth = Math.max(1.4, r * 0.13);
-        const fx = cx - r * 0.28;
+        ctx.lineWidth = Math.max(1.6, r * 0.145);
+        const fx = cx - r * 0.27;
         ctx.beginPath();
-        ctx.moveTo(fx, cy - r * 0.04); ctx.lineTo(fx, cy + r * 0.46);
-        ctx.moveTo(fx - r * 0.16, cy - r * 0.46); ctx.lineTo(fx - r * 0.16, cy - r * 0.14);
-        ctx.moveTo(fx, cy - r * 0.46); ctx.lineTo(fx, cy - r * 0.14);
-        ctx.moveTo(fx + r * 0.16, cy - r * 0.46); ctx.lineTo(fx + r * 0.16, cy - r * 0.14);
+        ctx.moveTo(fx, cy - r * 0.04); ctx.lineTo(fx, cy + r * 0.54);
+        ctx.moveTo(fx - r * 0.18, cy - r * 0.54); ctx.lineTo(fx - r * 0.18, cy - r * 0.16);
+        ctx.moveTo(fx, cy - r * 0.54); ctx.lineTo(fx, cy - r * 0.16);
+        ctx.moveTo(fx + r * 0.18, cy - r * 0.54); ctx.lineTo(fx + r * 0.18, cy - r * 0.16);
         ctx.stroke();
         ctx.beginPath();
-        ctx.arc(fx, cy - r * 0.14, r * 0.16, 0, Math.PI, false);
+        ctx.arc(fx, cy - r * 0.16, r * 0.18, 0, Math.PI, false);
         ctx.stroke();
 
         // Knife blade + stem
-        const kx = cx + r * 0.28;
+        const kx = cx + r * 0.29;
         ctx.beginPath();
-        ctx.moveTo(kx + r * 0.06, cy - r * 0.48);
-        ctx.lineTo(kx + r * 0.06, cy + r * 0.46);
-        ctx.lineTo(kx - r * 0.08, cy + r * 0.46);
-        ctx.lineTo(kx - r * 0.08, cy + r * 0.06);
-        ctx.lineTo(kx - r * 0.18, cy + r * 0.06);
-        ctx.lineTo(kx - r * 0.18, cy - r * 0.28);
-        ctx.quadraticCurveTo(kx - r * 0.18, cy - r * 0.48, kx + r * 0.06, cy - r * 0.48);
+        ctx.moveTo(kx + r * 0.07, cy - r * 0.55);
+        ctx.lineTo(kx + r * 0.07, cy + r * 0.54);
+        ctx.lineTo(kx - r * 0.09, cy + r * 0.54);
+        ctx.lineTo(kx - r * 0.09, cy + r * 0.07);
+        ctx.lineTo(kx - r * 0.20, cy + r * 0.07);
+        ctx.lineTo(kx - r * 0.20, cy - r * 0.32);
+        ctx.quadraticCurveTo(kx - r * 0.20, cy - r * 0.55, kx + r * 0.07, cy - r * 0.55);
         ctx.closePath();
         ctx.fill();
     } else if (innerKind === "store") {
@@ -406,17 +418,17 @@ function ensurePinImages() {
     if (!state.map || typeof state.map.hasImage !== "function" || typeof state.map.addImage !== "function") return;
 
     const defs = [
-        ["pin-org", () => drawTeardropPin(64, 78, "#ea4335", "#ea4335", "#ffffff", "org")],
-        ["pin-org-restaurant", () => drawTeardropPin(64, 78, "#f97316", "#f97316", "#ffffff", "restaurant")],
-        ["pin-org-store", () => drawTeardropPin(64, 78, "#1a73e8", "#1a73e8", "#ffffff", "store")],
-        ["pin-org-pharmacy", () => drawTeardropPin(64, 78, "#d93025", "#d93025", "#ffffff", "pharmacy")],
-        ["pin-org-flower", () => drawTeardropPin(64, 78, "#188038", "#188038", "#ffffff", "flower")],
-        ["pin-org-cosmetics", () => drawTeardropPin(64, 78, "#e52592", "#e52592", "#ffffff", "cosmetics")],
-        ["pin-org-pets", () => drawTeardropPin(64, 78, "#8e24aa", "#8e24aa", "#ffffff", "pets")],
-        ["pin-org-home-goods", () => drawTeardropPin(64, 78, "#3f51b5", "#3f51b5", "#ffffff", "home-goods")],
-        ["pin-org-kids", () => drawTeardropPin(64, 78, "#00897b", "#00897b", "#ffffff", "kids")],
-        ["pin-cluster", () => drawTeardropPin(72, 88, "#ea4335", "#ea4335", "#ffffff", "cluster")],
-        ["pin-osm", () => drawTeardropPin(54, 66, "#0284c7", "#0284c7", "#ffffff", "osm")],
+        ["pin-org", () => drawTeardropPin(72, 86, "#ea4335", "#ea4335", "#ffffff", "org")],
+        ["pin-org-restaurant", () => drawTeardropPin(72, 86, "#f97316", "#f97316", "#ffffff", "restaurant")],
+        ["pin-org-store", () => drawTeardropPin(72, 86, "#1a73e8", "#1a73e8", "#ffffff", "store")],
+        ["pin-org-pharmacy", () => drawTeardropPin(72, 86, "#d93025", "#d93025", "#ffffff", "pharmacy")],
+        ["pin-org-flower", () => drawTeardropPin(72, 86, "#188038", "#188038", "#ffffff", "flower")],
+        ["pin-org-cosmetics", () => drawTeardropPin(72, 86, "#e52592", "#e52592", "#ffffff", "cosmetics")],
+        ["pin-org-pets", () => drawTeardropPin(72, 86, "#8e24aa", "#8e24aa", "#ffffff", "pets")],
+        ["pin-org-home-goods", () => drawTeardropPin(72, 86, "#3f51b5", "#3f51b5", "#ffffff", "home-goods")],
+        ["pin-org-kids", () => drawTeardropPin(72, 86, "#00897b", "#00897b", "#ffffff", "kids")],
+        ["pin-cluster", () => drawTeardropPin(78, 94, "#ea4335", "#ea4335", "#ffffff", "cluster")],
+        ["pin-osm", () => drawTeardropPin(66, 80, "#0284c7", "#0284c7", "#ffffff", "osm")],
         ["pin-selected", () => drawTeardropPin(74, 96, "#ea4335", "#ea4335", "#b31412", "selected")],
         ["pin-clicked", () => drawTeardropPin(72, 94, "#2b7de9", "#2b7de9", "#ffffff", "clicked")],
         ["pin-user", () => drawUserBlueDot(44)],
@@ -531,7 +543,7 @@ export function ensureSourcesAndLayers() {
                 type: "geojson",
                 data: { type: "FeatureCollection", features: [] },
                 cluster: true,
-                clusterMaxZoom: 14,
+                clusterMaxZoom: 12,
                 clusterRadius: 48
             });
         }
@@ -675,45 +687,6 @@ export function ensureSourcesAndLayers() {
                     ]
                 }
             }, "route-casing");
-
-            // Dynamic colorful background circles behind labels for dark mode
-            addLayerIfMissing({
-                id: "colorful-places-bg-openmaptiles",
-                type: "circle",
-                source: "openmaptiles",
-                "source-layer": "place",
-                filter: ["in", "class", "city", "town", "suburb", "neighbourhood"],
-                paint: {
-                    "circle-radius": [
-                        "interpolate", ["linear"], ["zoom"],
-                        4, ["match", ["get", "class"], "city", 3.5, "town", 2, 0],
-                        8, ["match", ["get", "class"], "city", 6.5, "town", 5, "suburb", 3.5, 0],
-                        12, ["match", ["get", "class"], "city", 11, "town", 9, "suburb", 7.5, "neighbourhood", 5, 0],
-                        16, ["match", ["get", "class"], "city", 15, "town", 13, "suburb", 11.5, "neighbourhood", 9.5, 0]
-                    ],
-                    "circle-color": [
-                        "match", ["get", "class"],
-                        "city", "#ec4899",       // pink
-                        "town", "#f97316",       // orange
-                        "suburb", "#10b981",     // green
-                        "neighbourhood", "#3b82f6", // blue
-                        "#94a3b8"
-                    ],
-                    "circle-opacity": [
-                        "interpolate", ["linear"], ["zoom"],
-                        4, 0.15,
-                        8, 0.35,
-                        12, 0.45,
-                        16, 0.55
-                    ],
-                    "circle-stroke-color": "#ffffff",
-                    "circle-stroke-width": [
-                        "interpolate", ["linear"], ["zoom"],
-                        4, 0.5,
-                        12, 1.5
-                    ]
-                }
-            }, "route-casing");
         }
 
         if (state.map.getSource("versatiles-shortbread")) {
@@ -761,46 +734,6 @@ export function ensureSourcesAndLayers() {
                         8, 1.5,
                         10, 1,
                         1
-                    ]
-                }
-            }, "route-casing");
-
-            // Dynamic colorful background circles behind labels for light mode
-            addLayerIfMissing({
-                id: "colorful-places-bg-shortbread",
-                type: "circle",
-                source: "versatiles-shortbread",
-                "source-layer": "place_labels",
-                filter: ["in", "kind", "city", "town", "village", "suburb", "quarter", "neighbourhood"],
-                paint: {
-                    "circle-radius": [
-                        "interpolate", ["linear"], ["zoom"],
-                        4, ["match", ["get", "kind"], "city", 3.5, "town", 2, 0],
-                        8, ["match", ["get", "kind"], "city", 6.5, "town", 5, "suburb", 3.5, 0],
-                        12, ["match", ["get", "kind"], "city", 11, "town", 9, "suburb", 7.5, "quarter", 6, "neighbourhood", 5, 0],
-                        16, ["match", ["get", "kind"], "city", 15, "town", 13, "suburb", 11.5, "quarter", 10.5, "neighbourhood", 9.5, 0]
-                    ],
-                    "circle-color": [
-                        "match", ["get", "kind"],
-                        "city", "#ec4899",       // pink
-                        "town", "#f97316",       // orange
-                        "suburb", "#10b981",     // green (district)
-                        "quarter", "#14b8a6",    // teal
-                        "neighbourhood", "#3b82f6", // blue (neighborhood)
-                        "#94a3b8"
-                    ],
-                    "circle-opacity": [
-                        "interpolate", ["linear"], ["zoom"],
-                        4, 0.15,
-                        8, 0.35,
-                        12, 0.45,
-                        16, 0.55
-                    ],
-                    "circle-stroke-color": "#ffffff",
-                    "circle-stroke-width": [
-                        "interpolate", ["linear"], ["zoom"],
-                        4, 0.5,
-                        12, 1.5
                     ]
                 }
             }, "route-casing");
@@ -958,7 +891,7 @@ export function ensureSourcesAndLayers() {
             paint: {
                 "text-color": labelColor,
                 "text-halo-color": labelHalo,
-                "text-halo-width": 1.6,
+                "text-halo-width": 1.8,
                 "text-opacity": ["step", ["zoom"], 0, 15, 1]
             }
         });
@@ -992,9 +925,9 @@ export function ensureSourcesAndLayers() {
                 "text-offset": [
                     "step",
                     ["get", "point_count"],
-                    ["literal", [0, -2.36]],
-                    15, ["literal", [0, -2.58]],
-                    50, ["literal", [0, -2.82]]
+                    ["literal", [0, -2.52]],
+                    15, ["literal", [0, -2.75]],
+                    50, ["literal", [0, -3.01]]
                 ],
                 "text-allow-overlap": true,
                 "text-ignore-placement": true
@@ -1024,20 +957,34 @@ export function ensureSourcesAndLayers() {
                     "pin-org"
                 ],
                 "icon-anchor": "bottom",
-                "icon-allow-overlap": true,
+                "icon-allow-overlap": false,
+                "icon-padding": 2,
                 "icon-size": 1,
                 "text-field": ["step", ["zoom"], "", 14, ["coalesce", ["get", "title"], ""]],
                 "text-font": ["noto_sans_bold"],
                 "text-size": 11.5,
-                "text-variable-anchor": ["left", "right"],
-                "text-radial-offset": 0.85,
+                "text-variable-anchor-offset": ["left", [1.35, -2.0], "right", [-1.35, -2.0]],
                 "text-max-width": 11,
                 "text-optional": true
             },
             paint: {
-                "text-color": ["coalesce", ["get", "color"], labelColor],
+                "text-color": darkTheme
+                    ? ["coalesce", ["get", "color"], labelColor]
+                    : [
+                        "match",
+                        ["coalesce", ["get", "tag"], "default"],
+                        "restaurant", "#b05b00",
+                        "store", "#1967d2",
+                        "pharmacy", "#c5221f",
+                        "flower", "#137333",
+                        "cosmetics", "#c2185b",
+                        "pets", "#7b1fa2",
+                        "home-goods", "#3949ab",
+                        "kids", "#00796b",
+                        labelColor
+                    ],
                 "text-halo-color": labelHalo,
-                "text-halo-width": 1.6
+                "text-halo-width": 1.8
             }
         });
 
