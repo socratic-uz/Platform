@@ -5439,6 +5439,7 @@
   <data name="Contacting_Title" xml:space="preserve"><value>Telefoniya va ovozli liniyalar</value></data>
   <data name="Contacting_ModePool" xml:space="preserve"><value>Socratic raqami</value></data>
   <data name="Contacting_ModeTenant" xml:space="preserve"><value>O'z GoIP / Android / SIP</value></data>
+  <data name="Contacting_ModeSipEndpoint" xml:space="preserve"><value>SIP / Linphone</value></data>
   <data name="Contacting_PhoneNumber" xml:space="preserve"><value>Telefon raqami</value></data>
   <data name="Contacting_SipUsername" xml:space="preserve"><value>SIP login (ixtiyoriy)</value></data>
   <data name="Contacting_RegisterLine" xml:space="preserve"><value>Liniyani ulash</value></data>
@@ -5465,7 +5466,8 @@
   <data name="Contacting_SmsPriority" xml:space="preserve"><value>Ustuvorlik (kichik = birinchi)</value></data>
   <data name="Contacting_SmsPrefixes" xml:space="preserve"><value>Prefikslar (mas. +99890,+99891)</value></data>
   <data name="Contacting_SmsRateLimit" xml:space="preserve"><value>Daqiqalik limit (0 = cheksiz)</value></data>
-  <data name="Contacting_GatewaysList" xml:space="preserve"><value>Ulangan shlyuzlar</value></data>
+  <data name="Contacting_GatewaysList" xml:space="preserve"><value>Ulangan shlyuzlar va tranklar</value></data>
+  <data name="Contacting_SipEndpointsList" xml:space="preserve"><value>Operator SIP qurilmalari (Linphone)</value></data>
   <data name="Contacting_GatewayEdit" xml:space="preserve"><value>Tahrirlash</value></data>
   <data name="Contacting_GatewayEnable" xml:space="preserve"><value>Yoqish</value></data>
   <data name="Contacting_GatewayDisable" xml:space="preserve"><value>O'chirish</value></data>

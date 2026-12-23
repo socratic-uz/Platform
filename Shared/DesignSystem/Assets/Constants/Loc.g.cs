@@ -11,7 +11,7 @@ namespace Assets.Constants
 {
     /// <summary>
     /// Strongly-typed string keys for <see cref="Microsoft.Extensions.Localization.IStringLocalizer"/>.
-    /// Total unique keys: 1899.
+    /// Total unique keys: 1901.
     /// </summary>
     public static class Loc
     {
@@ -471,7 +471,7 @@ namespace Assets.Constants
         }
 
         /// <summary>
-        /// Domain group: Common (680 keys). Use with <c>@using static Assets.Constants.Loc.Common;</c>.
+        /// Domain group: Common (684 keys). Use with <c>@using static Assets.Constants.Loc.Common;</c>.
         /// </summary>
         public static class Common
         {
@@ -1170,9 +1170,9 @@ namespace Assets.Constants
 
             /// <summary>
             /// Key: <c>Contacting_GatewaysList</c><br/>
-            /// &#x1F1F7;&#x1F1FA; RU: &quot;Подключённые шлюзы&quot;<br/>
-            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ulangan shlyuzlar&quot;<br/>
-            /// &#x1F1EC;&#x1F1E7; EN: &quot;Connected Gateways&quot;
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Подключённые шлюзы и транки&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ulangan shlyuzlar va tranklar&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Connected Gateways &amp;amp; Trunks&quot;
             /// </summary>
             public const string Contacting_GatewaysList = "Contacting_GatewaysList";
 
@@ -1199,6 +1199,14 @@ namespace Assets.Constants
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Socratic Number&quot;
             /// </summary>
             public const string Contacting_ModePool = "Contacting_ModePool";
+
+            /// <summary>
+            /// Key: <c>Contacting_ModeSipEndpoint</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;SIP / Linphone&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;SIP / Linphone&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;SIP / Linphone&quot;
+            /// </summary>
+            public const string Contacting_ModeSipEndpoint = "Contacting_ModeSipEndpoint";
 
             /// <summary>
             /// Key: <c>Contacting_ModeTenant</c><br/>
@@ -1231,6 +1239,14 @@ namespace Assets.Constants
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Connect line&quot;
             /// </summary>
             public const string Contacting_RegisterLine = "Contacting_RegisterLine";
+
+            /// <summary>
+            /// Key: <c>Contacting_SipEndpointsList</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;SIP-устройства операторов (Linphone)&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Operator SIP qurilmalari (Linphone)&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Operator SIP Devices (Linphone)&quot;
+            /// </summary>
+            public const string Contacting_SipEndpointsList = "Contacting_SipEndpointsList";
 
             /// <summary>
             /// Key: <c>Contacting_SipServer</c><br/>
@@ -1466,9 +1482,9 @@ namespace Assets.Constants
 
             /// <summary>
             /// Key: <c>Contacting_GatewaysList</c><br/>
-            /// &#x1F1F7;&#x1F1FA; RU: &quot;Подключённые шлюзы&quot;<br/>
-            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ulangan shlyuzlar&quot;<br/>
-            /// &#x1F1EC;&#x1F1E7; EN: &quot;Connected Gateways&quot;
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;Подключённые шлюзы и транки&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ulangan shlyuzlar va tranklar&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Connected Gateways &amp;amp; Trunks&quot;
             /// </summary>
             public const string ContactingGatewaysList = "Contacting_GatewaysList";
 
@@ -1495,6 +1511,14 @@ namespace Assets.Constants
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Socratic Number&quot;
             /// </summary>
             public const string ContactingModePool = "Contacting_ModePool";
+
+            /// <summary>
+            /// Key: <c>Contacting_ModeSipEndpoint</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;SIP / Linphone&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;SIP / Linphone&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;SIP / Linphone&quot;
+            /// </summary>
+            public const string ContactingModeSipEndpoint = "Contacting_ModeSipEndpoint";
 
             /// <summary>
             /// Key: <c>Contacting_ModeTenant</c><br/>
@@ -1527,6 +1551,14 @@ namespace Assets.Constants
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Connect line&quot;
             /// </summary>
             public const string ContactingRegisterLine = "Contacting_RegisterLine";
+
+            /// <summary>
+            /// Key: <c>Contacting_SipEndpointsList</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;SIP-устройства операторов (Linphone)&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Operator SIP qurilmalari (Linphone)&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;Operator SIP Devices (Linphone)&quot;
+            /// </summary>
+            public const string ContactingSipEndpointsList = "Contacting_SipEndpointsList";
 
             /// <summary>
             /// Key: <c>Contacting_SipServer</c><br/>
@@ -43305,9 +43337,9 @@ namespace Assets.Constants
 
         /// <summary>
         /// Key: <c>Contacting_GatewaysList</c><br/>
-        /// &#x1F1F7;&#x1F1FA; RU: &quot;Подключённые шлюзы&quot;<br/>
-        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ulangan shlyuzlar&quot;<br/>
-        /// &#x1F1EC;&#x1F1E7; EN: &quot;Connected Gateways&quot;
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Подключённые шлюзы и транки&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ulangan shlyuzlar va tranklar&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Connected Gateways &amp;amp; Trunks&quot;
         /// </summary>
         public const string Contacting_GatewaysList = "Contacting_GatewaysList";
 
@@ -43334,6 +43366,14 @@ namespace Assets.Constants
         /// &#x1F1EC;&#x1F1E7; EN: &quot;Socratic Number&quot;
         /// </summary>
         public const string Contacting_ModePool = "Contacting_ModePool";
+
+        /// <summary>
+        /// Key: <c>Contacting_ModeSipEndpoint</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;SIP / Linphone&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;SIP / Linphone&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;SIP / Linphone&quot;
+        /// </summary>
+        public const string Contacting_ModeSipEndpoint = "Contacting_ModeSipEndpoint";
 
         /// <summary>
         /// Key: <c>Contacting_ModeTenant</c><br/>
@@ -43366,6 +43406,14 @@ namespace Assets.Constants
         /// &#x1F1EC;&#x1F1E7; EN: &quot;Connect line&quot;
         /// </summary>
         public const string Contacting_RegisterLine = "Contacting_RegisterLine";
+
+        /// <summary>
+        /// Key: <c>Contacting_SipEndpointsList</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;SIP-устройства операторов (Linphone)&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Operator SIP qurilmalari (Linphone)&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Operator SIP Devices (Linphone)&quot;
+        /// </summary>
+        public const string Contacting_SipEndpointsList = "Contacting_SipEndpointsList";
 
         /// <summary>
         /// Key: <c>Contacting_SipServer</c><br/>
@@ -43601,9 +43649,9 @@ namespace Assets.Constants
 
         /// <summary>
         /// Key: <c>Contacting_GatewaysList</c><br/>
-        /// &#x1F1F7;&#x1F1FA; RU: &quot;Подключённые шлюзы&quot;<br/>
-        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ulangan shlyuzlar&quot;<br/>
-        /// &#x1F1EC;&#x1F1E7; EN: &quot;Connected Gateways&quot;
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;Подключённые шлюзы и транки&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Ulangan shlyuzlar va tranklar&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Connected Gateways &amp;amp; Trunks&quot;
         /// </summary>
         public const string ContactingGatewaysList = "Contacting_GatewaysList";
 
@@ -43630,6 +43678,14 @@ namespace Assets.Constants
         /// &#x1F1EC;&#x1F1E7; EN: &quot;Socratic Number&quot;
         /// </summary>
         public const string ContactingModePool = "Contacting_ModePool";
+
+        /// <summary>
+        /// Key: <c>Contacting_ModeSipEndpoint</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;SIP / Linphone&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;SIP / Linphone&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;SIP / Linphone&quot;
+        /// </summary>
+        public const string ContactingModeSipEndpoint = "Contacting_ModeSipEndpoint";
 
         /// <summary>
         /// Key: <c>Contacting_ModeTenant</c><br/>
@@ -43662,6 +43718,14 @@ namespace Assets.Constants
         /// &#x1F1EC;&#x1F1E7; EN: &quot;Connect line&quot;
         /// </summary>
         public const string ContactingRegisterLine = "Contacting_RegisterLine";
+
+        /// <summary>
+        /// Key: <c>Contacting_SipEndpointsList</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;SIP-устройства операторов (Linphone)&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Operator SIP qurilmalari (Linphone)&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;Operator SIP Devices (Linphone)&quot;
+        /// </summary>
+        public const string ContactingSipEndpointsList = "Contacting_SipEndpointsList";
 
         /// <summary>
         /// Key: <c>Contacting_SipServer</c><br/>
