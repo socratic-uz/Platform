@@ -26,7 +26,9 @@ using System.Text.Json.Serialization;
 using Domain.Interfaces;
 using Aspire.Qdrant.Client;
 
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Components.Authorization;
+using SharedKernel.Authorization;
 using Microsoft.AspNetCore.WebUtilities;
 using Microsoft.Extensions.AI;
 using OpenAI;
@@ -255,6 +257,9 @@ builder.Services.AddLocalization().AddScoped<IStringLocalizer, StringLocalizer>(
 
 
 builder.AddAuthentication();
+builder.Services.AddAuthorization();
+builder.Services.AddSingleton<IAuthorizationPolicyProvider, PermissionPolicyProvider>();
+builder.Services.AddSingleton<IAuthorizationHandler, PermissionAuthorizationHandler>();
 
 
 builder.Services.AddGrpcClients(builder.Configuration);
