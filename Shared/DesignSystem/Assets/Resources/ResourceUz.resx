@@ -5468,6 +5468,7 @@
   <data name="Contacting_SmsRateLimit" xml:space="preserve"><value>Daqiqalik limit (0 = cheksiz)</value></data>
   <data name="Contacting_GatewaysList" xml:space="preserve"><value>Ulangan shlyuzlar va tranklar</value></data>
   <data name="Contacting_SipEndpointsList" xml:space="preserve"><value>Operator SIP qurilmalari (Linphone)</value></data>
+  <data name="Contacting_AccessDenied" xml:space="preserve"><value>Sizda ushbu tashkilot telefoniya va shlyuz sozlamalariga kirish huquqi yo'q.</value></data>
   <data name="Contacting_GatewayEdit" xml:space="preserve"><value>Tahrirlash</value></data>
   <data name="Contacting_GatewayEnable" xml:space="preserve"><value>Yoqish</value></data>
   <data name="Contacting_GatewayDisable" xml:space="preserve"><value>O'chirish</value></data>

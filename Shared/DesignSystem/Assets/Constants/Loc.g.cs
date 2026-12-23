@@ -11,7 +11,7 @@ namespace Assets.Constants
 {
     /// <summary>
     /// Strongly-typed string keys for <see cref="Microsoft.Extensions.Localization.IStringLocalizer"/>.
-    /// Total unique keys: 1901.
+    /// Total unique keys: 1902.
     /// </summary>
     public static class Loc
     {
@@ -471,7 +471,7 @@ namespace Assets.Constants
         }
 
         /// <summary>
-        /// Domain group: Common (684 keys). Use with <c>@using static Assets.Constants.Loc.Common;</c>.
+        /// Domain group: Common (686 keys). Use with <c>@using static Assets.Constants.Loc.Common;</c>.
         /// </summary>
         public static class Common
         {
@@ -1113,6 +1113,14 @@ namespace Assets.Constants
             public const string CompletedText = "Completed";
 
             /// <summary>
+            /// Key: <c>Contacting_AccessDenied</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;У вас нет доступа к настройкам телефонии и шлюзов этой организации.&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Sizda ushbu tashkilot telefoniya va shlyuz sozlamalariga kirish huquqi yo'q.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;You do not have access to manage contacting settings of this organization.&quot;
+            /// </summary>
+            public const string Contacting_AccessDenied = "Contacting_AccessDenied";
+
+            /// <summary>
             /// Key: <c>Contacting_GatewayDelete</c><br/>
             /// &#x1F1F7;&#x1F1FA; RU: &quot;Удалить&quot;<br/>
             /// &#x1F1FA;&#x1F1FF; UZ: &quot;O'chirish&quot;<br/>
@@ -1423,6 +1431,14 @@ namespace Assets.Constants
             /// &#x1F1EC;&#x1F1E7; EN: &quot;Unmute mic&quot;
             /// </summary>
             public const string Contacting_UnmuteMic = "Contacting_UnmuteMic";
+
+            /// <summary>
+            /// Key: <c>Contacting_AccessDenied</c><br/>
+            /// &#x1F1F7;&#x1F1FA; RU: &quot;У вас нет доступа к настройкам телефонии и шлюзов этой организации.&quot;<br/>
+            /// &#x1F1FA;&#x1F1FF; UZ: &quot;Sizda ushbu tashkilot telefoniya va shlyuz sozlamalariga kirish huquqi yo'q.&quot;<br/>
+            /// &#x1F1EC;&#x1F1E7; EN: &quot;You do not have access to manage contacting settings of this organization.&quot;
+            /// </summary>
+            public const string ContactingAccessDenied = "Contacting_AccessDenied";
 
             /// <summary>
             /// Key: <c>Contacting_GatewayDelete</c><br/>
@@ -43280,6 +43296,14 @@ namespace Assets.Constants
         public const string Confirm = "Confirm";
 
         /// <summary>
+        /// Key: <c>Contacting_AccessDenied</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;У вас нет доступа к настройкам телефонии и шлюзов этой организации.&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Sizda ushbu tashkilot telefoniya va shlyuz sozlamalariga kirish huquqi yo'q.&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;You do not have access to manage contacting settings of this organization.&quot;
+        /// </summary>
+        public const string Contacting_AccessDenied = "Contacting_AccessDenied";
+
+        /// <summary>
         /// Key: <c>Contacting_GatewayDelete</c><br/>
         /// &#x1F1F7;&#x1F1FA; RU: &quot;Удалить&quot;<br/>
         /// &#x1F1FA;&#x1F1FF; UZ: &quot;O'chirish&quot;<br/>
@@ -43590,6 +43614,14 @@ namespace Assets.Constants
         /// &#x1F1EC;&#x1F1E7; EN: &quot;Unmute mic&quot;
         /// </summary>
         public const string Contacting_UnmuteMic = "Contacting_UnmuteMic";
+
+        /// <summary>
+        /// Key: <c>Contacting_AccessDenied</c><br/>
+        /// &#x1F1F7;&#x1F1FA; RU: &quot;У вас нет доступа к настройкам телефонии и шлюзов этой организации.&quot;<br/>
+        /// &#x1F1FA;&#x1F1FF; UZ: &quot;Sizda ushbu tashkilot telefoniya va shlyuz sozlamalariga kirish huquqi yo'q.&quot;<br/>
+        /// &#x1F1EC;&#x1F1E7; EN: &quot;You do not have access to manage contacting settings of this organization.&quot;
+        /// </summary>
+        public const string ContactingAccessDenied = "Contacting_AccessDenied";
 
         /// <summary>
         /// Key: <c>Contacting_GatewayDelete</c><br/>
