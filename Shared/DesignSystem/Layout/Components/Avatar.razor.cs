@@ -519,7 +519,31 @@ namespace Shared.Components
 
             if (Roles.Any()) return;
 
-            Roles = await ClientFactory.GetClient<Role>().Read(new());
+            var loaded = await ClientFactory.GetClient<Role>().Read(new());
+            Roles = loaded
+                .GroupBy(r => (r.UserId, r.OrganizationId, r.Name))
+                .Select(g => g.FirstOrDefault(r => r.Id.ToString() == roleId) ?? g.First())
+                .ToList();
+        }
+
+        private string GetRoleLabel(Role role)
+        {
+            var distinctOrgs = Roles
+                .Where(r => r.UserId == role.UserId)
+                .Select(r => r.OrganizationId)
+                .Distinct()
+                .Count();
+
+            if (distinctOrgs <= 1)
+                return role.Name;
+
+            if (role.OrganizationId == ObjectIdExtension.SocraticId)
+                return $"{role.Name} (Socratic)";
+            if (role.OrganizationId == ObjectIdExtension.DemoId)
+                return $"{role.Name} (Demo)";
+
+            var orgStr = role.OrganizationId.ToString();
+            return $"{role.Name} (..{orgStr[^4..]})";
         }
 
 

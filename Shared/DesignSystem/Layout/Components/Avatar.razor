@@ -86,7 +86,7 @@
 													   Checked=@(role.Id.ToString() == roleId)
 													   OnChange=@(async () => await Switch(role.Id.ToString()))
 													   touch-target="wrapper" />
-												<span aria-hidden="true">@role.Name</span>
+												<span aria-hidden="true">@GetRoleLabel(role)</span>
 											</label>
 										}
 									}
