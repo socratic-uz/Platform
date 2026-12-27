@@ -40,7 +40,7 @@ public static class MauiProgram
                 .Where(e => e.Key is string && e.Value is string)
                 .Select(e => new KeyValuePair<string, string?>(((string)e.Key).Replace("__", ":"), e.Value as string)));
 
-        MinIOUrl = builder.Configuration[MINIO_URL] ?? MinIOUrl;
+        MinIOUrl = builder.Configuration[S3_URL] ?? MinIOUrl;
 
         builder.Services.AddCompositionServices(builder.Configuration);
         builder.Services.AddHttpClient(Options.DefaultName, client =>

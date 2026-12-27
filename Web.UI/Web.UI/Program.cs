@@ -71,7 +71,7 @@ Console.OutputEncoding = Encoding.UTF8;
 WebApplicationBuilder builder = WebApplication.CreateBuilder(args);
 builder.AddServiceDefaults();
 
-MinIOUrl = builder.Configuration[MINIO_URL] ?? MinIOUrl;
+MinIOUrl = builder.Configuration[S3_URL] ?? MinIOUrl;
 
 builder.Services.AddRazorComponents()
                 .AddInteractiveServerComponents().AddHubOptions(o => o.MaximumReceiveMessageSize = 100_000_000)

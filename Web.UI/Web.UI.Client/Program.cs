@@ -28,7 +28,7 @@ using static Shared.Helpers.FileHelper;
 
 
 var builder = WebAssemblyHostBuilder.CreateDefault(args);
-MinIOUrl = builder.Configuration[MINIO_URL] ?? MinIOUrl;
+MinIOUrl = builder.Configuration[S3_URL] ?? MinIOUrl;
 
 var baseAddress = builder.HostEnvironment.BaseAddress;
 var isStandaloneWasm = Environment.GetEnvironmentVariable("STANDALONE_WASM") == "1"
