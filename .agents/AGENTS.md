@@ -55,17 +55,17 @@
 - **Application**: команды (Commands), запросы (Queries), обработчики (Handlers), DTO, интерфейсы.
 - **Infrastructure**: репозитории ScyllaDB, Kafka продюсеры/консьюмеры, Redis кэш, клиенты MinIO, внешние сервисы.
 - **Presentation**: gRPC сервисы (Protobuf), вебхуки (REST только для внешних PSP).
-- **CQRS**: разделение потоков Command и Query для обеспечения максимальной пропускной способности.
+- **CQRS & RBAC**: разделение потоков Command и Query; авторизация в UseCases через `AccessContext` / `RoleScope` и `AuthorizeAsync` (fail-closed IDOR-проверки).
 - **Ubiquitous Language & Онтология перспектив**: строгое разделение терминологии по трем перспективам взаимодействия: Покупатель (`Customer`), Продавец (`Seller`), Наблюдатель/Сделка (`Interaction`).
 - Подробности: [rules/commerce-ontology.md](rules/commerce-ontology.md).
 
 ---
 
-## 6. 📨 Messaging (Kafka), Кеширование (Redis) & Хранилище (MinIO)
+## 6. 📨 Messaging (Kafka), Кеширование (Redis) & Хранилище (S3 / MinIO)
 
-- **Kafka**: шина событий и streaming интеграция микросервисов. Обязательны идемпотентные консьюмеры, retry policies, dead letter queues (DLQ), партиционирование по ключу сущности.
-- **Redis**: оперативные горячие данные, распределенный кэш с явным TTL, распределенные блокировки и rate limiting.
-- **MinIO (S3)**: объектное хранилище для всех бинарных ассетов (медиа, фото, документы, аватары, бэкапы).
+- **Kafka**: шина событий и streaming интеграция микросервисов. Обязательны идемпотентные консьюмеры, неблокирующие ретраи (`non-blocking retries`), dead letter queues (DLQ), партиционирование по ключу сущности.
+- **Redis**: оперативные горячие данные, распределенный кэш с явным TTL, распределенные блокировки, rate limiting и изоляция сред (`db 5` для shared dev).
+- **S3 (MinIO)**: объектное хранилище для всех бинарных ассетов (медиа, фото, документы, аватары, снапшоты `S3SnapshotStore`, бэкапы) через `S3-URL`, `S3-BUCKET`, `S3-SNAPSHOT-BUCKET` с изоляцией dev/prod бакетов.
 - Подробности: [rules/messaging-and-caching.md](rules/messaging-and-caching.md).
 
 ---

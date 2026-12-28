@@ -1,4 +1,4 @@
-﻿# Архитектура фронтенда: 2. Интерактив и логика в *.razor.cs файлах
+# Архитектура фронтенда: 2. Интерактив и логика в *.razor.cs файлах
 
 ## 1. 🏛️ Золотой стандарт: Чистый C# Code-Behind
 
@@ -329,9 +329,10 @@ public partial class UniversalCheckoutPanel : ComponentBase, IAsyncDisposable
 Перед сдачей любого компонента с кодом агент обязан проверить:
 1. **0 Build Errors & Warnings**: `dotnet build <affected csproj> -c Debug` проходит с нулевым количеством ошибок и предупреждений компилятора.
 2. **Чистый Code-Behind**: Вся логика, внедрение зависимостей (`[Inject]`), параметры (`[Parameter]`, `EventCallback`) и состояние вынесены в `*.razor.cs`.
-3. **Zero Aliases — только `using static`**: В `*.razor.cs` категорически запрещены поля-алиасы констант дизайн-системы (`public const string Alias = global::Assets.***`). Все константы иконок, локализации, ассетов и перечислений подключаются через `using static Icons`, `using static Loc.<Domain>`, `using static Assets.<Group>`, `using static <EnumName>`. Кодогенераторы классов ликвидированы. Объявляются только уникальные технические константы компонента (DOM ID, storage key и т.п.).
-4. **PersistentComponentState**: Для страниц и виджетов в режиме Auto Rendering реализована защита от двойной загрузки данных при гидратации.
-5. **Безопасное освобождение (Dispose/DisposeAsync)**: Все подписки на события сервисов, таймеры и стримы корректно отписываются в `IDisposable` или `IAsyncDisposable`.
-6. **Потокобезопасность UI**: Вызовы `StateHasChanged()` из фоновых потоков или аппаратных событий обернуты в `await InvokeAsync(StateHasChanged)`.
-7. **Zero Reflection & Native AOT**: Отсутствуют вызовы `dynamic`, reflection, runtime emit; все DTO сериализуются через source-generated JSON-контексты.
-8. **Universal Lifecycle Integration**: Для клиентских JS-компонентов обеспечена автономная регистрация через `registerComponent` в `scripts.js` без создания изолированных `*.razor.js` или собственных разрозненных `MutationObserver`.
+3. **RBAC & Маршрутизация**: `[Route]` и `[Authorize]` размещены в `*.razor.cs`; в `Web.UI` используются `PermissionPolicyProvider` и `PermissionAuthorizationHandler` (имена `Permission` enum), а для статических/особых экранов — `ExcludeFromInteractiveRouting` и корректная обработка `ReturnUrl` (включая `file://` для MAUI и Telegram Mini App `startapp`).
+4. **Zero Aliases — только `using static`**: В `*.razor.cs` категорически запрещены поля-алиасы констант дизайн-системы (`public const string Alias = global::Assets.***`). Все константы иконок, локализации, ассетов и перечислений подключаются через `using static Icons`, `using static Loc.<Domain>`, `using static Assets.<Group>`, `using static <EnumName>`. Кодогенераторы классов ликвидированы. Объявляются только уникальные технические константы компонента (DOM ID, storage key и т.п.).
+5. **PersistentComponentState**: Для страниц и виджетов в режиме Auto Rendering реализована защита от двойной загрузки данных при гидратации.
+6. **Безопасное освобождение (Dispose/DisposeAsync)**: Все подписки на события сервисов, таймеры и стримы корректно отписываются в `IDisposable` или `IAsyncDisposable`.
+7. **Потокобезопасность UI**: Вызовы `StateHasChanged()` из фоновых потоков или аппаратных событий обернуты в `await InvokeAsync(StateHasChanged)`.
+8. **Zero Reflection & Native AOT**: Отсутствуют вызовы `dynamic`, reflection, runtime emit; все DTO сериализуются через source-generated JSON-контексты.
+9. **Universal Lifecycle Integration**: Для клиентских JS-компонентов обеспечена автономная регистрация через `registerComponent` в `scripts.js` без создания изолированных `*.razor.js` или собственных разрозненных `MutationObserver`.

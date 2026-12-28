@@ -18,6 +18,7 @@
   - **Мультиарендность**: обязательное присутствие `organization_id` в partition key (`WHERE organization_id = ? AND id = ?`).
   - Обязательный учет clustering keys, размера partition (не более 100MB на партицию), write amplification, consistency level и eventual consistency.
   - Все запросы должны использовать `PreparedStatement` с кешированием на время жизни сервиса.
+  - Подключение к кластеру должно использовать `ScyllaServiceCollectionExtensions.BuildResilientCluster` и fail-fast при отсутствии `SCYLLA-NODES` (без silent fallback на `localhost`).
   - Никаких SQL relational joins — только денормализация или параллельные точечные асинхронные запросы.
 
 ---
@@ -48,9 +49,10 @@
 
 ---
 
-## 5. Объектное хранилище: MinIO (S3 Compatible)
-- MinIO используется как S3 object storage:
-  - Изображения товаров, баннеры, видео, аудио, аватары пользователей, документы, логи и бэкапы.
+## 5. Объектное хранилище: S3-совместимое хранилище (MinIO)
+- S3-совместимое хранилище используется для:
+  - Изображения товаров, баннеры, видео, аудио, аватары пользователей, документы, логи, снапшоты (`S3SnapshotStore`) и бэкапы.
+  - Конфигурация задаётся через `S3-URL`, `S3-BUCKET` и `S3-SNAPSHOT-BUCKET` (`S3Options`) с обязательной изоляцией dev/prod бакетов (`dev-img`, `dev-snapshots`).
 - **Критическое правило**: **Никогда не хранить большие бинарные данные (BLOB > 64KB) в ScyllaDB.**
 
 ---

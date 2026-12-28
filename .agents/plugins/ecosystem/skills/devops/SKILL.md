@@ -29,9 +29,14 @@ The generated manifests and Helm charts are stored in `infrastructure/` and depl
 
 ---
 
-## 2. 🚀 Argo Workflows & ArgoCD CI/CD
+## 2. 🚀 Argo Workflows, Helm & Vault CLI
 
 - CI/CD pipelines, build workflows, and event-driven triggers are managed via **Argo Workflows**, **Argo Events**, and **ArgoCD** (`infrastructure/kubernetes/infrastructure/base/charts/argo-workflows`).
+- **Helm & Vault**: Base `socratic` chart (`values.yaml`) centralizes shared defaults under `config.common` / YAML anchor `common_config`; S3 (`S3-URL`, `S3-BUCKET`, `S3-SNAPSHOT-BUCKET`) and LiveKit secrets are injected from Vault (`secret/infrastructure`, `VaultPathRoutingOptions` / `SecretFlags`).
+- **Unified Tools CLI (`tools/tools.csproj`)**: Operational utilities (`vault-sync`, `s3-upload`, `telegram-session`, `marketplace-import`) run via:
+  ```powershell
+  dotnet run --project tools/tools.csproj -- <command> [options]
+  ```
 - Standard build configurations across all solutions and projects: `Debug`, `Release`.
 
 ---

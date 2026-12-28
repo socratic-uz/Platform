@@ -1,11 +1,11 @@
 ---
 name: backend
-description: "Comprehensive backend architecture guide for Socratic microservices (Identifying, Shopping, Ordering, Paying, Map). USE FOR: authoring ScyllaDB NoSQL models, CQL queries, prepared statements, and repositories using Cassandra.ISession; authoring/modifying gRPC Protobuf (.proto) contracts, streaming RPCs, and gRPC-Web clients; configuring .NET Aspire orchestration, AppHost.cs, ServiceDefaults, OpenTelemetry, and container bindings; managing MinIO S3 media buckets and Qdrant vector biometrics/embeddings. DO NOT USE FOR: Entity Framework Core, SQL relational joins, or client-side Blazor UI styling."
+description: "Comprehensive backend architecture guide for Socratic microservices (Identifying, Shopping, Ordering, Paying, Contacting). USE FOR: authoring ScyllaDB NoSQL models, CQL queries, prepared statements, and repositories using Cassandra.ISession; authoring/modifying gRPC Protobuf (.proto) contracts, streaming RPCs, and gRPC-Web clients; configuring .NET Aspire orchestration, AppHost.cs, ServiceDefaults, OpenTelemetry, and container bindings; managing S3 (MinIO) media buckets, Vault/AccessContext RBAC, and Qdrant vector biometrics/embeddings. DO NOT USE FOR: Entity Framework Core, SQL relational joins, or client-side Blazor UI styling."
 ---
 
-# Socratic Backend Architecture: ScyllaDB, gRPC, Aspire, MinIO & Qdrant
+# Socratic Backend Architecture: ScyllaDB, gRPC, Aspire, S3 & Qdrant
 
-All backend services in Socratic reside in `src/Backend/` (`Identifying`, `Shopping`, `Ordering`, `Paying`, `Map`) and inherit shared infrastructure from `src/Shared/` (`SharedKernel`, `AppHost`, `ServiceDefaults`).
+All backend services in Socratic reside in `src/Backend/` (`Identifying`, `Shopping`, `Ordering`, `Paying`, `Contacting`) and inherit shared infrastructure from `src/Shared/` (`SharedKernel`, `AppHost`, `ServiceDefaults`).
 
 ---
 
@@ -82,11 +82,12 @@ public static async Task EnsureSchemaAsync(ISession session, string keyspace)
 Remote procedure calls between microservices and client apps use **gRPC** and **gRPC-Web**.
 
 ### Proto File Locations
-- `src/Shared/SharedKernel/Protos/`: `File.proto`, `Options.proto`, `Name.proto`, `Address.proto`
+- `src/Shared/SharedKernel/Protos/`: `File.proto`, `Options.proto`, `Name.proto`, `Address.proto`, `Contacting.proto`
 - `src/Backend/Identifying/Identifying.Application/Protos/`: `Auth.proto`, `User.proto`, `Profile.proto`
 - `src/Backend/Shopping/Shopping.Application/Protos/`: `Product.proto`, `Organization.proto`, `Layout.proto`
 - `src/Backend/Ordering/Ordering.Application/Protos/`: `Order.proto`, `OrderItem.proto`
 - `src/Backend/Paying/Paying.Application/Protos/`: `Payment.proto`
+- `src/Backend/Contacting/Contacting.Application/Protos/`: `Contacting.proto`
 
 ### Contract Example
 ```protobuf
@@ -189,10 +190,11 @@ app.MapDefaultEndpoints(); // Exposes /health, /alive, and OpenTelemetry OTLP
 
 ---
 
-## 4. 🗄️ MinIO (Object Storage) & Qdrant (Vector DB)
+## 4. 🗄️ S3 Object Storage (MinIO), RBAC & Qdrant (Vector DB)
 
 Unstructured media and AI embeddings are kept outside the transactional ScyllaDB:
-- **MinIO**: S3-compatible storage for product images, logos, avatars, and audio (`products`, `organizations`, `avatars`, `biometrics` buckets).
+- **S3 (MinIO)**: Configured via `S3Options` (`S3-URL`, `S3-BUCKET`, `S3-SNAPSHOT-BUCKET`) with isolated dev buckets (`dev-img`, `dev-snapshots`) and `S3SnapshotStore`.
+- **RBAC (`AccessContext`)**: Use `SharedKernel.Authorization.AccessContext` and `RoleScope` in UseCases (`AuthorizeAsync`) for fail-closed tenant/ownership checks.
 - **Qdrant**: Vector database for AI Face ID matching (512-dim ArcFace embeddings, Cosine distance) and product semantic search.
 
 ```csharp

@@ -10,7 +10,7 @@ Each microservice has an associated test project:
 - `src/Backend/Shopping/Shopping.Test/`
 - `src/Backend/Ordering/Ordering.Test/`
 - `src/Backend/Paying/Paying.Test/`
-- `src/Backend/Map/Map.Test/`
+- `src/Backend/Contacting/Contacting.Test/`
 
 ### Решения в формате .slnx:
 Socratic использует современный формат решений **`.slnx`** (XML-based solution):

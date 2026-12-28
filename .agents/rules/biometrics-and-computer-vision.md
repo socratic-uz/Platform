@@ -1,12 +1,12 @@
 # Socratic Computer Vision & Biometrics Architecture Rules
 
-## 1. Потоковая передача кадров и захват лица (CameraStreamer)
-- **Компонент**: `CameraStreamer.razor` взаимодействует с веб-камерой кассы или терминала самообслуживания.
+## 1. Потоковая передача кадров, WebRTC и Zero-LOH инференс (CameraStreamer & Yolo26)
+- **Компонент**: `CameraStreamer.razor` взаимодействует с веб-камерой кассы или терминала самообслуживания, поддерживая `BinaryEndpoint` и интеграцию с `WebRtc` (`SIPSorceryMedia.Encoders`).
 - **SSR-изоляция**: Обязательно `@rendermode="new InteractiveServerRenderMode(prerender: false)"` или `InteractiveAutoRenderMode(prerender: false)` для предотвращения обращений к `navigator.mediaDevices` во время prerendering на сервере.
+- **Zero-LOH инференс (`Yolo26`)**: Детекция объектов в модуле `Vision` (`Yolo26.cs`) должна выполняться без аллокаций в Large Object Heap (пулинг буферов и `Span<T>`).
 - **Оптимизация сетевого трафика**:
   - Захват кадра производить в разрешении **не более 720p (1280x720)** или 480p для снижения задержки и экономии памяти.
-  - Формат сжатия перед отправкой на бекенд: `JPEG (quality: 0.82)` или `WebP`.
-  - Отправка кадров в бекенд через **gRPC bidirectional stream** с zero-copy буферизацией.
+  - Формат сжатия перед отправкой по бинарному/gRPC каналу: `JPEG (quality: 0.82)` или `WebP` (либо WebRTC-видеопоток для детектора реального времени).
 
 ---
 
